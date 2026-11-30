@@ -604,7 +604,7 @@ var min2phase = (function() {
 
 	Search.prototype.initSearch = function() {
 		this.conjMask = (TRY_INVERSE ? 0 : 0x38) | (TRY_THREE_AXES ? 0 : 0x36);
-		this.maxPreMoves = this.conjMask > 7 ? 0 : MAX_PRE_MOVES;
+		this.maxPreMoves = this.conjMask > 7 ? 0 : (this.preMoveLimit ?? MAX_PRE_MOVES);
 
 		for (var i = 0; i < 6; i++) {
 			this.urfCubieCube[i].init(this.cc.ca, this.cc.ea);
@@ -672,7 +672,8 @@ var min2phase = (function() {
 			this.phase1Cubie[0].init(cc.ca, cc.ea) /* = cc*/ ;
 			this.allowShorter = this.depth1 == MIN_P1LENGTH_PRE && this.preMoveLen != 0;
 
-			if (this.nodeUD[this.depth1 + 1].setWithPrun(cc, this.depth1) &&
+			if (this.phase1FromCubie ? this.phase1FromCubie(cc, this.depth1) == 0 :
+				this.nodeUD[this.depth1 + 1].setWithPrun(cc, this.depth1) &&
 				this.phase1(this.nodeUD[this.depth1 + 1], this.depth1, -1) == 0) {
 				return 0;
 			}

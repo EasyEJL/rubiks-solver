@@ -3,5 +3,6 @@ https://github.com/cs0x7f/min2phase.js
 Upstream commit 0ba83a6177d816f72af1a45c9015349da597456a.
 The upstream JavaScript source is distributed under GNU GPL version 3.
 Modified 2026-11-30 to expose cubie operations and symmetry tables for
-the solver's runtime-generated pruning database.
+the solver's runtime-generated pruning database, and to support a phase-one
+search callback using that database.
 See LICENSE for the complete license text.

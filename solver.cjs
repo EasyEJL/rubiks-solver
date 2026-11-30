@@ -1,9 +1,12 @@
 'use strict';
 
 const min2phase = require('./vendor/min2phase.cjs');
+const {phaseOne} = require('./phase-one.cjs');
+let phase1FromCubie;
 
-function initialize() {
+function initialize(tables, tailLength = 0) {
   min2phase.initFull();
+  if (tables) phase1FromCubie = phaseOne(tables, tailLength);
 }
 
 function parseSolution(result) {
@@ -14,6 +17,7 @@ function parseSolution(result) {
 
 function start(facelets) {
   const search = new min2phase.Search();
+  if (phase1FromCubie) search.phase1FromCubie = phase1FromCubie;
   // Start with a loose upper bound so every cube gets an answer before refinement.
   const result = search.solution(facelets, 30, 1000000, 0, 0);
   const moves = parseSolution(result);
@@ -23,6 +27,7 @@ function start(facelets) {
 
 function improve(session, probes, targetLength = 0) {
   if (session.finished || session.moves.length <= targetLength || probes <= 0) return session.moves;
+  if (phase1FromCubie) session.search.phase1FromCubie = phase1FromCubie;
   // Each probe is a deterministic phase-two attempt, independent of CPU speed.
   const result = session.search.next(probes, probes, 0);
   const candidate = parseSolution(result);
