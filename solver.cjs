@@ -61,4 +61,4 @@ function improve(session, probes, targetLength = 0, maxWork = 0x7fffffff) {
   return session.moves;
 }
 
-module.expo
+module.exports = { initialize, start, improve };

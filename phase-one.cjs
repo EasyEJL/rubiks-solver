@@ -44,7 +44,9 @@ function phaseOne(tables, tailLength = 0) {
 
   function phase1FromCubie(cube, depth) {
     const tw = cube.getTwst(), fl = cube.getFlip(), sl = cube.getSlice();
-    return h(tw, fl, sl) > depth ? 1 : visit(this, tw, fl, sl, depth, -1);
+    if (h(tw, fl, sl) > depth) return 1;
+    this.phase1Cubie[0].init(cube.ca, cube.ea);
+    return visit(this, tw, fl, sl, depth, -1);
   }
   return { phase1FromCubie, visitPhase1: visit, phase1Bound: h };
 }

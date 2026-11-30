@@ -366,7 +366,10 @@ var min2phase = (function() {
 		setComb(this.ea, 494 - idx, 8);
 	}
 	CubieCube.prototype.getMPerm = function() {
-		return getNPermFull(this.ea, 12) % 24;
+		// The rank modulo 4! depends only on the order of the last four edges.
+		var a = this.ea[8] & 15, b = this.ea[9] & 15;
+		var c = this.ea[10] & 15, d = this.ea[11] & 15;
+		return 6 * ((a > b) + (a > c) + (a > d)) + 2 * ((b > c) + (b > d)) + (c > d);
 	}
 	CubieCube.prototype.setMPerm = function(idx) {
 		setNPermFull(this.ea, idx, 12);
@@ -671,7 +674,7 @@ var min2phase = (function() {
 		if (this.isRec ? (this.depth1 == this.length1 - this.preMoveLen) :
 			(this.preMoveLen == 0 || (0x36FB7 >> lm & 1) == 0)) {
 			this.depth1 = this.length1 - this.preMoveLen;
-			this.phase1Cubie[0].init(cc.ca, cc.ea) /* = cc*/ ;
+			if (!this.phase1FromCubie) this.phase1Cubie[0].init(cc.ca, cc.ea);
 			this.allowShorter = this.depth1 == MIN_P1LENGTH_PRE && this.preMoveLen != 0;
 
 			if (this.phase1FromCubie ? this.phase1FromCubie(cc, this.depth1) == 0 :
