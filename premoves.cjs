@@ -99,4 +99,4 @@ function flatPreMoves(maxl, last, initial) {
   return 1;
 }
 
-module.exports = {flatPreMoves};
+module.exports = {flatPreMoves, rightAction};

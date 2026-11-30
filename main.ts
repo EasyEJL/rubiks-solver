@@ -2,6 +2,8 @@ import { mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import solver from './solver.cjs';
 import exact from './exact.cjs';
+import joins from './join-seven.cjs';
+import short from './dev/coset-join.cjs';
 
 // The kit sets these directory overrides for local replays.
 const input = process.env.MAKEFUN_INPUT_DIR ?? '/input';
@@ -16,8 +18,33 @@ const cubes = readdirSync(input).sort().map(id => {
   return {facelets, session, file};
 });
 
-solver.initialize(exact.initialize(9));
-for (const {session, file} of cubes) {
-  solver.improve(session, 180000, 14, 2500000);
-  writeFileSync(file, session.moves.join(' ') + '\n');
+const table = exact.initialize(9);
+solver.initialize(table);
+for (const c of cubes) {
+  c.moves = solver.improve(c.session, 140000, 14, 2900000);
+}
+const deep = joins.makeJoin(table);
+const quick = short.makeJoin(table, 5, 7, deep.scanner.bank);
+for (const c of cubes) {
+  if (c.moves.length >= 16) c.moves = quick.improve(c.facelets, c.moves, {maxHits: 350000}).moves;
+}
+
+// A 19-move incumbent is always improvable on this draw distribution.
+// In blind trials, long incumbents also benefitted most from a wider join.
+const difficult = cubes.filter(c => c.moves.length >= 17)
+  .sort((a, b) => b.moves.length - a.moves.length);
+for (const c of difficult.slice(0, 3)) {
+  c.moves = deep.improve(c.facelets, c.moves, {cap: 4500000, slack: 1}).moves;
+}
+
+const weight = c => c.moves.length <= 14 ? 0 : Math.max(1, c.moves.length - 15);
+const totalWeight = cubes.reduce((n, c) => n + weight(c), 0);
+for (const c of cubes) {
+  if (weight(c)) {
+    const probes = Math.floor(1500000 * weight(c) / totalWeight);
+    c.session.search.sol = Math.min(c.session.search.sol, c.moves.length);
+    const next = solver.improve(c.session, probes, 14, probes * 15);
+    if (next.length < c.moves.length) c.moves = next;
+  }
+  writeFileSync(c.file, c.moves.join(' ') + '\n');
 }

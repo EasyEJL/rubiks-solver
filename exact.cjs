@@ -233,8 +233,8 @@ function improve(facelets, incumbent, budget, options = {}) {
         }
         ++nodes;
         const remaining = left - 1;
-        const mask = dualMask && idx <= 6 && left <= table.depth + 1
-            ? dualMask(idx,path[0],code0,code1,code2,left) : 0x3ffff;
+        const mask = dualMask && idx <= 7 && left <= table.depth + 1
+            ? dualMask(idx,path,code0,code1,code2,left) : 0x3ffff;
         if (!mask) return false;
         for (let face = 0; face < 6; ++face) {
             if (face === last || face === last - 3) continue;
@@ -262,9 +262,9 @@ function improve(facelets, incumbent, budget, options = {}) {
                 if (h48 && h48.distance(nc,ne) > remaining) continue;
                 path[idx] = m;
                 // Only the latest five moves index the inverse-word table.
-                const c0 = idx < 6 ? (code0 * 18 + m) % dual.width : 0;
-                const c1 = idx < 6 ? (code1 * 18 + m1) % dual.width : 0;
-                const c2 = idx < 6 ? (code2 * 18 + m2) % dual.width : 0;
+                const c0 = idx < 7 ? (code0 * 18 + m) % dual.width : 0;
+                const c1 = idx < 7 ? (code1 * 18 + m1) % dual.width : 0;
+                const c2 = idx < 7 ? (code2 * 18 + m2) % dual.width : 0;
                 if (search(remaining,face,a,b,c,d,e,f,g,i,j,c0,c1,c2,nc,ne)) return true;
             }
         }
