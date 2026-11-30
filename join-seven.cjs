@@ -114,6 +114,6 @@ function makeJoin(tables) {
     }
     return { moves: best, trials, survivors, matched, considered };
   }
-  return { improve, scanner };
+  return { improve, scanner, corners };
 }
 module.exports = { makeJoin };

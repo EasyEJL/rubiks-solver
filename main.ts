@@ -5,6 +5,9 @@ import database from './phase-database.cjs';
 import joins from './join-seven.cjs';
 import short from './coset-join.cjs';
 import extended from './extend-coset.cjs';
+import probes from './research2/permutation-probes.cjs';
+import likelihood from './research2/policy-final.cjs';
+import perimeter from './research2/perimeter-join.cjs';
 
 // The kit sets these directory overrides for local replays.
 const input = process.env.MAKEFUN_INPUT_DIR ?? '/input';
@@ -23,6 +26,7 @@ const cubes = readdirSync(input)
 
 const table = database.initialize(9);
 solver.initialize(table);
+probes.install(2);
 for (const c of cubes) {
   c.moves = solver.improve(c.session, 140000, 14, 2900000);
 }
@@ -65,6 +69,27 @@ if (unresolved.length) {
       bank: outerNine,
       maxHits: 250000
     }).moves;
+  }
+}
+// Budget the extra search across the whole draw. Each pass only accepts
+// shorter solutions, and the order depends only on the input and incumbents.
+const ranked = cubes.filter(c => c.moves.length >= 17)
+  .sort((a, b) => b.moves.length - a.moves.length);
+if (ranked.length) {
+  const refine = likelihood.makeCandidateRefiner(table);
+  for (const [index, c] of ranked.entries()) {
+    c.moves = refine(c.facelets, c.moves, {
+      candidates: index < 2 ? 48 : 4, probes: index < 2 ? 2800 : 900,
+      shortCandidates: 4, joint: index === 0
+    });
+  }
+}
+const remaining = ranked.filter(c => c.moves.length >= 18)
+  .sort((a, b) => b.moves.length - a.moves.length).slice(0, 2);
+if (remaining.length) {
+  const shell = perimeter.makePerimeter(table, deep.scanner.bank, deep.corners, 6);
+  for (const c of remaining) {
+    c.moves = shell.improve(c.facelets, c.moves, {radius: 8, maxPairs: 900000, maxTails: 8}).moves;
   }
 }
 for (const c of cubes) writeFileSync(c.file, c.moves.join(' ') + '\n');
