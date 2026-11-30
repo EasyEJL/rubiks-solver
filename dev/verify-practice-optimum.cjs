@@ -51,7 +51,7 @@ async function audit() {
     const kit=path.resolve(kitArg), out=path.resolve(outputArg);
     const samples=bench.practiceSet(kit);
     const index = new Map(samples.map(s=>[s.id,s]));
-    const docs = ['exact.cjs','dual.cjs','vendor/min2phase.cjs','solver.cjs','phase-one.cjs','dev/bench.cjs','dev/verify-practice-optimum.cjs'];
+    const docs = ['phase-database.cjs','exact.cjs','dual.cjs','vendor/min2phase.cjs','solver.cjs','phase-one.cjs','dev/bench.cjs','dev/verify-practice-optimum.cjs'];
     const report={method:'Uncapped canonical HTM iterative deepening using all three axis-preserving subgroup bounds and verified inverse-prefix pruning. Independently replayed using sticker cycles.',
         kitManifestSha256:hash(fs.readFileSync(path.join(kit,'kit.json'))),
         sourceDigests:Object.fromEntries(docs.map(f=>[f,hash(fs.readFileSync(path.join(__dirname,'..',f)))])),
