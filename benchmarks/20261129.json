@@ -1,0 +1,498 @@
+{
+  "competition": "rubiks-cube-solver-01-run-20261129",
+  "source": "27ebd784bada2749742686d833b9f644b17461e1",
+  "submission": "01a22ea7-ba3a-7166-8e14-e4b895672af8",
+  "commit": "de2e53334fa44a77c3f94b3f2b15ff31ac453287",
+  "snapshot": {
+    "source": "de2e53334fa44a77c3f94b3f2b15ff31ac453287",
+    "sha256": "fbf44c05f80e0126cde45a4a6e7013e4165d808278957be99a39b0e63fb30561",
+    "files": 5,
+    "bytes": 78949
+  },
+  "image": "node@sha256:de170b39439eb0e5a3444ad7d60b015614a381e10fecae2e30ec9e735122f38d",
+  "officialScorer": true,
+  "limits": {
+    "wallMs": 60000,
+    "logicalCpu": 1,
+    "memoryMiB": 512,
+    "pids": 64
+  },
+  "repeatsPerDraw": 2,
+  "hostedPractice": {
+    "score": 828887,
+    "answered": 10,
+    "prizeEligible": true,
+    "aggregateRunMs": 80420,
+    "executions": 2,
+    "flags": "wall_budget_over_half"
+  },
+  "practice": {
+    "set": 0,
+    "score": 828887,
+    "solutionLengths": [
+      16,
+      17,
+      16,
+      15,
+      17,
+      16,
+      16,
+      18,
+      18,
+      17
+    ],
+    "scrambleLengths": [
+      16,
+      17,
+      16,
+      16,
+      18,
+      16,
+      16,
+      17,
+      18,
+      17
+    ],
+    "wallMs": [
+      30015,
+      31334
+    ],
+    "outputSha256": "dd460a95a6133b35979e9d4e7f5e0a18a6c753192199684d0c7ac61e6cb1a18c",
+    "optimumLengths": [
+      16,
+      17,
+      16,
+      15,
+      17,
+      16,
+      16,
+      17,
+      17,
+      17
+    ],
+    "ceiling": 843270,
+    "proofNodes": 273710929
+  },
+  "holdout": {
+    "seed": "holdout-v1",
+    "sets": 12,
+    "instances": 120,
+    "solved": 120,
+    "meanScore": 832981,
+    "houseMeanScore": 584562,
+    "meanMoves": 16.75,
+    "meanRunMs": 30444,
+    "maxRunMs": 36706,
+    "deterministic": true,
+    "draws": [
+      {
+        "set": 0,
+        "score": 809540,
+        "solutionLengths": [
+          18,
+          16,
+          16,
+          17,
+          18,
+          18,
+          16,
+          18,
+          17,
+          17
+        ],
+        "scrambleLengths": [
+          18,
+          16,
+          16,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17
+        ],
+        "wallMs": [
+          33372,
+          33840
+        ],
+        "outputSha256": "217f091fcb96579da6a433b666f0b3a9378e3fc71f5b2e7267aa98f45840ac35",
+        "houseScore": 583000
+      },
+      {
+        "set": 1,
+        "score": 812900,
+        "solutionLengths": [
+          18,
+          17,
+          16,
+          18,
+          16,
+          17,
+          16,
+          17,
+          17,
+          16
+        ],
+        "scrambleLengths": [
+          17,
+          17,
+          16,
+          18,
+          16,
+          17,
+          16,
+          17,
+          17,
+          16
+        ],
+        "wallMs": [
+          27933,
+          27178
+        ],
+        "outputSha256": "897211f470fe36c46d8eded762d168e4d20c8052c303cb5eb88e39d164db2dc6",
+        "houseScore": 561010
+      },
+      {
+        "set": 2,
+        "score": 830170,
+        "solutionLengths": [
+          18,
+          17,
+          17,
+          17,
+          16,
+          17,
+          17,
+          18,
+          16,
+          16
+        ],
+        "scrambleLengths": [
+          18,
+          17,
+          17,
+          17,
+          16,
+          17,
+          18,
+          18,
+          16,
+          16
+        ],
+        "wallMs": [
+          29540,
+          31291
+        ],
+        "outputSha256": "87cb52012d9fdd46bb103cb103a9d0eb5f4e4d470a2763fe51331d96c4718ff7",
+        "houseScore": 591556
+      },
+      {
+        "set": 3,
+        "score": 827504,
+        "solutionLengths": [
+          16,
+          17,
+          17,
+          18,
+          19,
+          17,
+          18,
+          17,
+          16,
+          18
+        ],
+        "scrambleLengths": [
+          16,
+          18,
+          17,
+          18,
+          18,
+          18,
+          18,
+          17,
+          16,
+          17
+        ],
+        "wallMs": [
+          29116,
+          36706
+        ],
+        "outputSha256": "1a88c83ba26d714aa7e13dd2e7ff1bd7a05d729ceddb76c6e12c800f89e8d0f3",
+        "houseScore": 608698
+      },
+      {
+        "set": 4,
+        "score": 857947,
+        "solutionLengths": [
+          18,
+          17,
+          16,
+          17,
+          18,
+          18,
+          13,
+          16,
+          16,
+          14
+        ],
+        "scrambleLengths": [
+          18,
+          17,
+          16,
+          17,
+          18,
+          18,
+          18,
+          16,
+          16,
+          16
+        ],
+        "wallMs": [
+          29483,
+          31081
+        ],
+        "outputSha256": "880238814e08ed975c0ad7ac066ea59a753321fd83448b205ddd49ad4a3e56e1",
+        "houseScore": 590456
+      },
+      {
+        "set": 5,
+        "score": 858839,
+        "solutionLengths": [
+          17,
+          18,
+          15,
+          17,
+          17,
+          17,
+          16,
+          18,
+          16,
+          15
+        ],
+        "scrambleLengths": [
+          17,
+          18,
+          18,
+          17,
+          17,
+          17,
+          16,
+          17,
+          18,
+          16
+        ],
+        "wallMs": [
+          30473,
+          29904
+        ],
+        "outputSha256": "6bf13390626d575cbf89fa792e48963e69aaf8165d2186e6052fd529656d7755",
+        "houseScore": 602208
+      },
+      {
+        "set": 6,
+        "score": 871670,
+        "solutionLengths": [
+          17,
+          17,
+          18,
+          17,
+          16,
+          17,
+          16,
+          16,
+          16,
+          16
+        ],
+        "scrambleLengths": [
+          18,
+          18,
+          18,
+          18,
+          16,
+          18,
+          16,
+          16,
+          18,
+          16
+        ],
+        "wallMs": [
+          29910,
+          29149
+        ],
+        "outputSha256": "415c0e4f66e1c47ae80d4c7ec512bc7856f6ec6d584af89c5d9970d4d3756a06",
+        "houseScore": 591723
+      },
+      {
+        "set": 7,
+        "score": 837575,
+        "solutionLengths": [
+          15,
+          17,
+          17,
+          17,
+          16,
+          16,
+          16,
+          17,
+          18,
+          18
+        ],
+        "scrambleLengths": [
+          16,
+          17,
+          17,
+          18,
+          16,
+          16,
+          16,
+          17,
+          18,
+          18
+        ],
+        "wallMs": [
+          31191,
+          36283
+        ],
+        "outputSha256": "4d46499b88db4fd6b3fcafa740db04d1aaa711dc5d87f64a90c7cd9e60267cdc",
+        "houseScore": 579510
+      },
+      {
+        "set": 8,
+        "score": 817669,
+        "solutionLengths": [
+          16,
+          16,
+          16,
+          16,
+          17,
+          17,
+          17,
+          17,
+          16,
+          17
+        ],
+        "scrambleLengths": [
+          16,
+          16,
+          16,
+          16,
+          17,
+          17,
+          17,
+          17,
+          16,
+          17
+        ],
+        "wallMs": [
+          26383,
+          27796
+        ],
+        "outputSha256": "f1469a55267d4bdabac40cb84745ee96c711924498d6577c69b69a1ddb6eaf4f",
+        "houseScore": 555186
+      },
+      {
+        "set": 9,
+        "score": 822515,
+        "solutionLengths": [
+          16,
+          18,
+          18,
+          17,
+          16,
+          17,
+          17,
+          17,
+          17,
+          16
+        ],
+        "scrambleLengths": [
+          16,
+          17,
+          18,
+          17,
+          16,
+          18,
+          17,
+          17,
+          17,
+          16
+        ],
+        "wallMs": [
+          29775,
+          29015
+        ],
+        "outputSha256": "26e3e37d17c70e6ff24541545c6e17e3756d3d340b3310f7e542cf484ab2d512",
+        "houseScore": 597136
+      },
+      {
+        "set": 10,
+        "score": 826661,
+        "solutionLengths": [
+          17,
+          17,
+          16,
+          16,
+          15,
+          17,
+          16,
+          16,
+          17,
+          17
+        ],
+        "scrambleLengths": [
+          17,
+          18,
+          16,
+          16,
+          16,
+          17,
+          16,
+          16,
+          16,
+          17
+        ],
+        "wallMs": [
+          27522,
+          28182
+        ],
+        "outputSha256": "411578bce81573322ffdd868b9a91756323d3f8c831bdc5acbcf2ce9723c0eaa",
+        "houseScore": 555068
+      },
+      {
+        "set": 11,
+        "score": 822781,
+        "solutionLengths": [
+          18,
+          18,
+          16,
+          16,
+          17,
+          16,
+          16,
+          18,
+          18,
+          16
+        ],
+        "scrambleLengths": [
+          18,
+          18,
+          16,
+          16,
+          17,
+          16,
+          17,
+          17,
+          18,
+          16
+        ],
+        "wallMs": [
+          32733,
+          32811
+        ],
+        "outputSha256": "a86f3ebf0ca1aabeaa71e0bbf0fbd82ad811e62b2f495f843aafc1f38bb32ca8",
+        "houseScore": 599192
+      }
+    ]
+  }
+}

@@ -1,15 +1,14 @@
 'use strict';
 
 const min2phase = require('./vendor/min2phase.cjs');
-const {phaseOne} = require('./phase-one.cjs');
+const { phaseOne } = require('./phase-one.cjs');
 let phaseSearch;
 const workLimitSignal = Symbol('two-phase work budget');
 
-function initialize(tables, tailLength = 0, flat = false) {
+function initialize(tables) {
   min2phase.initFull();
   if (tables) {
-    phaseSearch = phaseOne(tables, tailLength);
-    if (flat) phaseSearch.phase1PreMoves = require('./premoves.cjs').flatPreMoves;
+    phaseSearch = phaseOne(tables);
   }
 }
 
@@ -19,7 +18,7 @@ function parseSolution(result) {
   return text.startsWith('Error') ? null : text.split(/\s+/);
 }
 
-function start(facelets, {maxPreMoves} = {}) {
+function start(facelets, { maxPreMoves } = {}) {
   const search = new min2phase.Search();
   if (maxPreMoves !== undefined) {
     if (!Number.isInteger(maxPreMoves) || maxPreMoves < 0 || maxPreMoves > 20) {
@@ -44,6 +43,7 @@ function improve(session, probes, targetLength = 0, maxWork = 0x7fffffff) {
   const search = session.search;
   search.targetLength = targetLength;
   search.workLeft = maxWork;
+  search.phase2Work = 100000;
   let result;
   try {
     result = search.next(probes, probes, 0);

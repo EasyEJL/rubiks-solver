@@ -7,4 +7,7 @@ the solver's runtime-generated pruning database, and to support a phase-one
 search callback using that database, deterministic work limits, and a configurable
 maximum number of premoves. The modified code ranks the middle edges directly
 and defers cubie copies until a phase-one prefix can fit its search depth.
+The competition driver also caps recursive phase-two work during refinement.
+All other search modules and the independent sticker benchmark are original
+code for this entry. The combined work is licensed under GPL-3.0.
 See LICENSE for the complete license text.

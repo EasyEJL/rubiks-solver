@@ -1,23 +1,70 @@
 import { mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import solver from './solver.cjs';
-import exact from './exact.cjs';
+import database from './phase-database.cjs';
+import joins from './join-seven.cjs';
+import short from './coset-join.cjs';
+import extended from './extend-coset.cjs';
 
 // The kit sets these directory overrides for local replays.
 const input = process.env.MAKEFUN_INPUT_DIR ?? '/input';
 const output = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 solver.initialize();
-const cubes = readdirSync(input).sort().map(id => {
-  const facelets = readFileSync(join(input, id, 'cube.txt'), 'utf8').trim();
-  const session = solver.start(facelets, {maxPreMoves: 4});
-  mkdirSync(join(output, id), {recursive: true});
-  const file = join(output, id, 'solution.txt');
-  writeFileSync(file, session.moves.join(' ') + '\n');
-  return {facelets, session, file};
-});
+const cubes = readdirSync(input)
+  .sort()
+  .map((id) => {
+    const facelets = readFileSync(join(input, id, 'cube.txt'), 'utf8').trim();
+    const session = solver.start(facelets, { maxPreMoves: 4 });
+    mkdirSync(join(output, id), { recursive: true });
+    const file = join(output, id, 'solution.txt');
+    writeFileSync(file, session.moves.join(' ') + '\n');
+    return { facelets, session, file };
+  });
 
-solver.initialize(exact.initialize(9));
-for (const {session, file} of cubes) {
-  solver.improve(session, 180000, 14, 2500000);
-  writeFileSync(file, session.moves.join(' ') + '\n');
+const table = database.initialize(9);
+solver.initialize(table);
+for (const c of cubes) {
+  c.moves = solver.improve(c.session, 140000, 14, 2900000);
 }
+const deep = joins.makeJoin(table);
+const quick = short.makeJoin(table, 5, 9, extended.extendCoset(table, deep.scanner.bank, 8, 6));
+for (const c of cubes) {
+  if (c.moves.length > 14) {
+    const rightDepth = c.moves.length >= 18 ? 8 : 7;
+    c.moves = quick.improve(c.facelets, c.moves, { rightDepth, maxHits: 350000 }).moves;
+  }
+}
+
+// A 19-move incumbent is always improvable on this draw distribution.
+// In blind trials, long incumbents also benefitted most from a wider join.
+const difficult = cubes
+  .filter((c) => c.moves.length >= 17)
+  .sort((a, b) => b.moves.length - a.moves.length);
+for (const c of difficult.slice(0, 4)) {
+  c.moves = deep.improve(c.facelets, c.moves, { cap: 4500000, slack: 1 }).moves;
+}
+
+const weight = (c) => (c.moves.length <= 14 ? 0 : Math.max(1, c.moves.length - 15));
+const totalWeight = cubes.reduce((n, c) => n + weight(c), 0);
+for (const c of cubes) {
+  if (weight(c)) {
+    const probes = Math.floor((1600000 * weight(c)) / totalWeight);
+    c.session.search.sol = Math.min(c.session.search.sol, c.moves.length);
+    const next = solver.improve(c.session, probes, 14, probes * 15);
+    if (next.length < c.moves.length) c.moves = next;
+  }
+}
+const unresolved = cubes
+  .filter((c) => c.moves.length >= 18)
+  .sort((a, b) => b.moves.length - a.moves.length);
+if (unresolved.length) {
+  const outerNine = extended.extendCoset(table, deep.scanner.bank, 9, 4, 9);
+  for (const c of unresolved.slice(0, 2)) {
+    c.moves = quick.improve(c.facelets, c.moves, {
+      rightDepth: 9,
+      bank: outerNine,
+      maxHits: 250000
+    }).moves;
+  }
+}
+for (const c of cubes) writeFileSync(c.file, c.moves.join(' ') + '\n');

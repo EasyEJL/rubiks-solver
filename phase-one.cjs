@@ -2,10 +2,11 @@
 
 // Use the same subgroup distances for min2phase's prefix enumeration and
 // for the three-axis optimal search. The callback runs with a Search receiver.
-function phaseOne(tables, tailLength = 0) {
+function phaseOne(tables) {
   const { h, twist, flip, slice } = tables;
-  const tm = twist.moves, fm = flip.moves, sm = slice.moves;
-  const visitTails = tailLength ? require('./phase-tails.cjs').makeTails(tables, tailLength) : null;
+  const tm = twist.moves,
+    fm = flip.moves,
+    sm = slice.moves;
 
   function visit(search, tw, fl, sl, left, previousFace) {
     if (--search.workLeft < 0) throw search.workLimitSignal;
@@ -17,9 +18,6 @@ function phaseOne(tables, tailLength = 0) {
       return result;
     }
     const offset = search.depth1 - left;
-    if (left === tailLength && visitTails && !search.allowShorter) {
-      return visitTails(search, tw, fl, sl, offset, previousFace);
-    }
     for (let face = 0; face < 6; ++face) {
       if (face === previousFace || face === previousFace - 3) continue;
       for (let power = 0; power < 3; ++power) {
@@ -43,7 +41,9 @@ function phaseOne(tables, tailLength = 0) {
   }
 
   function phase1FromCubie(cube, depth) {
-    const tw = cube.getTwst(), fl = cube.getFlip(), sl = cube.getSlice();
+    const tw = cube.getTwst(),
+      fl = cube.getFlip(),
+      sl = cube.getSlice();
     if (h(tw, fl, sl) > depth) return 1;
     this.phase1Cubie[0].init(cube.ca, cube.ea);
     return visit(this, tw, fl, sl, depth, -1);

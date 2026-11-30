@@ -31,35 +31,71 @@ function inverseWords(tables) {
     return words;
 }
 
+let coordinateMaps;
+
+function mapTables() {
+    if (coordinateMaps) return coordinateMaps;
+    const up = [], down = [];
+    const masks = new Uint16Array(495), rank = new Uint16Array(4096);
+    const a = new CubieCube();
+    for (let slot = 0; slot < 8; ++slot) {
+        const p = 3 ** (6-slot);
+        const u = new Uint16Array(2187), d = new Uint16Array(2187);
+        for (let t = 0; t < 2187; ++t) {
+            const digit = Math.floor(t / p) % 3;
+            u[t] = slot === 7 ? t : digit === 2 ? t - 2*p : t + p;
+            d[t] = slot === 7 ? t : digit === 0 ? t + 2*p : t - p;
+        }
+        up.push(u);
+        down.push(d);
+    }
+    for (let s = 0; s < 495; ++s) {
+        a.setSlice(s);
+        let m = 0;
+        for (let i = 0; i < 12; ++i) if ((a.ea[i] & 12) === 8) m |= 1 << i;
+        masks[s] = m;
+        rank[m] = s;
+    }
+    coordinateMaps = {up,down,masks,rank};
+    return coordinateMaps;
+}
+
 function mapsFor(root) {
     const inv = new CubieCube().invFrom(root);
     const projected = [];
-    const a = new CubieCube(), b = new CubieCube();
+    const {up,down,masks,rank} = mapTables();
     for (let axis = 0; axis < 3; ++axis) {
-        const tw = new Uint16Array(2187);
-        const fl = new Uint16Array(2048);
-        const sl = new Uint16Array(495);
-        for (let i = 0; i < tw.length; ++i) {
-            a.setTwst(i);
-            CubieCube.CornMult(a, inv, b);
-            tw[i] = b.getTwst();
+        const tw = new Uint16Array(2187), fl = new Uint16Array(2048), sl = new Uint16Array(495);
+        const corner = new Uint8Array(8), edge = new Uint8Array(12);
+        for (let i = 0; i < 8; ++i) corner[inv.ca[i] & 15] = i;
+        for (let i = 0; i < 12; ++i) edge[inv.ea[i] & 15] = i;
+        // Incrementing a free twist forces the opposite change in the parity
+        // corner. Right multiplication transports those two slots independently.
+        tw[0] = inv.getTwst();
+        for (let n = 1, slot = 6; slot >= 0; --slot, n *= 3) {
+            const inc = up[corner[slot]], dec = down[corner[7]];
+            for (let i = 0; i < n*2; ++i) tw[i+n] = dec[inc[tw[i]]];
         }
-        for (let i = 0; i < fl.length; ++i) {
-            a.setFlip(i);
-            CubieCube.EdgeMult(a, inv, b);
-            fl[i] = b.getFlip();
+        fl[0] = inv.getFlip();
+        for (let n = 1, slot = 10; slot >= 0; --slot, n *= 2) {
+            const p = edge[slot], q = edge[11];
+            const delta = (p === 11 ? 0 : 1 << (10-p)) ^ (q === 11 ? 0 : 1 << (10-q));
+            for (let i = 0; i < n; ++i) fl[i+n] = fl[i] ^ delta;
         }
-        for (let i = 0; i < sl.length; ++i) {
-            a.setSlice(i);
-            CubieCube.EdgeMult(a, inv, b);
-            sl[i] = b.getSlice();
+        const lo = new Uint16Array(64), hi = new Uint16Array(64);
+        for (let slot = 0; slot < 6; ++slot) {
+            const bit = 1 << slot;
+            for (let i = 0; i < bit; ++i) {
+                lo[i + bit] = lo[i] | (1 << edge[slot]);
+                hi[i + bit] = hi[i] | (1 << edge[slot+6]);
+            }
         }
+        for (let i = 0; i < 495; ++i) sl[i] = rank[lo[masks[i]&63] | hi[masks[i]>>6]];
         projected.push({tw,fl,sl});
         inv.URFConjugate();
     }
     return projected;
 }
-
 // After the prefix P and a short word W, the inverse position is W^-1 P^-1.
 // Right multiplication by fixed P^-1 induces three independent coordinate
 // maps. All paths with this prefix can reuse the same maps, with no cubie
@@ -68,7 +104,7 @@ function forCube(root, tables) {
     const {tw,fl,sl,axisMove} = inverseWords(tables);
     const {h} = tables;
     const maps = mapsFor(root);
-    const children = [];
+    const children = [], pairs = [];
     function forFirst(m) {
         if (!children[m]) {
             const cube = new CubieCube();
@@ -89,9 +125,22 @@ function forCube(root, tables) {
         }
         masks.push(mask);
     }
-    return function allowed(depth, firstMove, c0, c1, c2, remaining) {
-        if (depth > 6 || remaining > tables.depth + 1) return 0x3ffff;
-        const base = depth === 6 ? forFirst(firstMove) : maps;
+    return function allowed(depth, path, c0, c1, c2, remaining) {
+        if (depth > 7 || remaining > tables.depth + 1) return 0x3ffff;
+        let base = maps;
+        if (depth === 6) base = forFirst(path[0]);
+        if (depth === 7) {
+            const prefix = path[0] * 18 + path[1];
+            if (!pairs[prefix]) {
+                const a = new CubieCube(), b = new CubieCube();
+                CubieCube.EdgeMult(root, moveCube[path[0]], a);
+                CubieCube.CornMult(root, moveCube[path[0]], a);
+                CubieCube.EdgeMult(a, moveCube[path[1]], b);
+                CubieCube.CornMult(a, moveCube[path[1]], b);
+                pairs[prefix] = mapsFor(b);
+            }
+            base = pairs[prefix];
+        }
         const off = levels[Math.min(depth,5)];
         let mask = 0x3ffff;
         for (let axis = 0; axis < 3; ++axis) {

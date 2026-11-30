@@ -36,21 +36,7 @@ function words() {
 
 // Prepending W to C costs three table reads: H(W*C) depends only on the coset
 // H*W and C. Build C's right action separately on the three raw coordinates.
-function rightAction(cube) {
-  const left = new CubieCube(), result = new CubieCube();
-  function map(count, set, get, multiply) {
-    const table = new Uint16Array(count);
-    for (let i = 0; i < count; ++i) {
-      left[set](i);
-      multiply(left, cube, result);
-      table[i] = result[get]();
-    }
-    return table;
-  }
-  return {twists: map(2187, 'setTwst', 'getTwst', CubieCube.CornMult),
-    flips: map(2048, 'setFlip', 'getFlip', CubieCube.EdgeMult),
-    slices: map(495, 'setSlice', 'getSlice', CubieCube.EdgeMult)};
-}
+const {rightAction}=require('./right-action.cjs');
 
 function flatPreMoves(maxl, last, initial) {
   const limit = Math.max(0, Math.min(this.maxPreMoves, this.length1 - 7));
@@ -99,4 +85,4 @@ function flatPreMoves(maxl, last, initial) {
   return 1;
 }
 
-module.exports = {flatPreMoves};
+module.exports = {flatPreMoves, rightAction};

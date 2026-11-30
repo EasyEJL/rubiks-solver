@@ -15,6 +15,7 @@ var min2phase = (function() {
 	var INVERSE_SOLUTION = 0x2;
 
 	function Search() {
+		this.phase2Work = Infinity;
 		this.workLeft = Infinity;
 		this.move = [];
 		this.moveSol = [];
@@ -879,6 +880,7 @@ var min2phase = (function() {
 		this.moveSol.push(curMove);
 	}
 	Search.prototype.phase2 = function(edge, esym, corn, csym, mid, maxl, depth, lm) {
+		if (this.phase2Work-- <= 0) return -1;
 		if (this.depth1 == 0 && depth == 1 && (this.firstFilter >> ud2std[lm] & 1) != 0) {
 			return -1;
 		}
