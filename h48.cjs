@@ -132,7 +132,28 @@ function initialize(radius = 8) {
   let frontier = Uint32Array.of(goal);
   const sizes = [1];
   for (let depth = 1; depth <= radius; ++depth) {
-    const keep = depth < radius;
+    if (depth >= 10) {
+      // At high density, each unknown cell only needs one neighbour in the
+      // preceding layer. Reading a few contiguous edge rows fits the cache.
+      let added = 0;
+      for (let row = 0; row < reps.length; ++row) {
+        const base = row*EDGES;
+        for (let e = 0; e < EDGES; ++e) {
+          if (pdb[base+e]) continue;
+          for (let m = 0; m < 18; ++m) {
+            const code = rowMove[row*18+m];
+            const dst = (code >> 6)*EDGES + edgeSym[edgeMove[e*18+m]*48+(code&63)];
+            if (pdb[dst] !== depth) continue;
+            pdb[base+e] = depth+1;
+            ++added;
+            break;
+          }
+        }
+      }
+      sizes.push(added);
+      continue;
+    }
+    const keep = depth < Math.min(radius,9);
     const next = keep ? new Uint32Array(Math.max(32,frontier.length*18)) : null;
     let n = 0;
     for (const key of frontier) {
@@ -150,7 +171,11 @@ function initialize(radius = 8) {
       }
     }
     sizes.push(n);
-    if (keep) frontier = next.subarray(0,n);
+    if (keep) {
+      const active = next.subarray(0,n);
+      if (n > 10000) active.sort();
+      frontier = active;
+    }
   }
   function distance(c,e) { return (pdb[tableIndex(c,e)] || radius+2)-1; }
   return { cornerCoord, edgeCoord, cornerMove, edgeMove, distance, sizes, rows:reps.length };

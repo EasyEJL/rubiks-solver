@@ -15,6 +15,7 @@ var min2phase = (function() {
 	var INVERSE_SOLUTION = 0x2;
 
 	function Search() {
+		this.workLeft = Infinity;
 		this.move = [];
 		this.moveSol = [];
 
@@ -662,6 +663,7 @@ var min2phase = (function() {
 	}
 
 	Search.prototype.phase1PreMoves = function(maxl, lm, cc) {
+		if (--this.workLeft < 0) throw this.workLimitSignal;
 		if (maxl == this.maxPreMoves - 1 && (this.lastFilter >> lm & 1) != 0) {
 			return 1;
 		}
@@ -786,7 +788,7 @@ var min2phase = (function() {
 			this.moveSol = this.solutionToString();
 		}
 		if (depth2 != maxDep2 - 1) { //At least one solution has been found.
-			return this.probe >= this.probeMin ? 0 : 1;
+			return this.probe >= this.probeMin || this.sol <= this.targetLength ? 0 : 1;
 		} else {
 			return 1;
 		}

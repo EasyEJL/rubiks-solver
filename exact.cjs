@@ -203,6 +203,9 @@ function improve(facelets, incumbent, budget, options = {}) {
     const corner0 = h48 ? h48.cornerCoord(start) : 0;
     const edge0 = h48 ? h48.edgeCoord(start) : 0;
     const path = new Uint8Array(24);
+    const resume = options.cursor;
+    let replay = resume ? resume.path : null;
+    let cursor = null;
     let nodes = 0, goalDepth = 0, found = null;
     const nextCube = new CubieCube();
     function check() {
@@ -222,15 +225,21 @@ function improve(facelets, incumbent, budget, options = {}) {
     }
     function search(left, last, t0, f0, s0, t1, f1, s1, t2, f2, s2, code0, code1, code2, corner, edge) {
         if (left === 0) return check();
-        if (++nodes > budget) return true;
-        const remaining = left - 1;
         const idx = goalDepth - left;
+        if (replay && idx === replay.length) replay = null;
+        if (nodes >= budget) {
+            cursor = {depth: goalDepth, path: Array.from(path.subarray(0, idx))};
+            return true;
+        }
+        ++nodes;
+        const remaining = left - 1;
         const mask = dualMask && idx <= 6 && left <= table.depth + 1
             ? dualMask(idx,path[0],code0,code1,code2,left) : 0x3ffff;
         if (!mask) return false;
         for (let face = 0; face < 6; ++face) {
             if (face === last || face === last - 3) continue;
             for (let m = face * 3; m < face * 3 + 3; ++m) {
+                if (replay && m < replay[idx]) continue;
                 if (!(mask & (1 << m))) continue;
                 const a = tm[t0 * 18 + m], b = fm[f0 * 18 + m], c = sm[s0 * 18 + m];
                 const h0 = h(a,b,c);
@@ -262,12 +271,12 @@ function improve(facelets, incumbent, budget, options = {}) {
         return false;
     }
     const initial = Math.max(h(...root.slice(0,3)),h(...root.slice(3,6)),h(...root.slice(6,9)));
-    let proven = Math.max(initial, options.lowerBound || 0);
+    let proven = Math.max(initial, options.lowerBound || 0, resume ? resume.depth : 0);
     for (goalDepth = proven; goalDepth < incumbent.length && goalDepth <= 18; ++goalDepth) {
         if (search(goalDepth, -1, ...root,0,0,0,corner0,edge0)) break;
         proven = goalDepth + 1;
     }
-    return {moves: found || incumbent, nodes, lowerBound: proven, optimal: Boolean(found) || proven === incumbent.length};
+    return {moves: found || incumbent, nodes, lowerBound: proven, cursor, optimal: Boolean(found) || proven === incumbent.length};
 }
 
 module.exports = {initialize, improve};

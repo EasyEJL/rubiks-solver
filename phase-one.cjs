@@ -8,6 +8,7 @@ function phaseOne(tables, tailLength = 0) {
   const visitTails = tailLength ? require('./phase-tails.cjs').makeTails(tables, tailLength) : null;
 
   function visit(search, tw, fl, sl, left, previousFace) {
+    if (--search.workLeft < 0) throw search.workLimitSignal;
     if ((tw | fl | sl) === 0 && left < 5) {
       if (!search.allowShorter && left !== 0) return 1;
       search.depth1 -= left;
@@ -41,10 +42,11 @@ function phaseOne(tables, tailLength = 0) {
     return 1;
   }
 
-  return function phase1FromCubie(cube, depth) {
+  function phase1FromCubie(cube, depth) {
     const tw = cube.getTwst(), fl = cube.getFlip(), sl = cube.getSlice();
     return h(tw, fl, sl) > depth ? 1 : visit(this, tw, fl, sl, depth, -1);
-  };
+  }
+  return { phase1FromCubie, visitPhase1: visit, phase1Bound: h };
 }
 
 module.exports = { phaseOne };
