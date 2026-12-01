@@ -7,13 +7,15 @@ const path = require('node:path');
 const { spawn } = require('node:child_process');
 const [
   manifestFile,
-  seed,
+  seedOrDraw,
   out,
   parallel = '3',
   setList = '0,1,2,3,4,5,6,7,8,9,10,11',
   repeat = '2',
 ] = process.argv.slice(2);
-const manifest = JSON.parse(fs.readFileSync(manifestFile));
+const draw = seedOrDraw.endsWith('.json') ? JSON.parse(fs.readFileSync(seedOrDraw)) : null;
+const manifest = draw ? require('./freeze.cjs').verify(manifestFile,draw) : JSON.parse(fs.readFileSync(manifestFile));
+const seed=draw ? draw.seed : seedOrDraw;
 const root = path.resolve(__dirname, '..'),
   dir = path.resolve(out);
 const sets = setList.split(',').map(Number);
@@ -41,7 +43,9 @@ async function worker() {
       if (
         old.snapshot.source !== job.package ||
         old.summary.seed !== seed ||
-        old.summary.repeat !== +repeat
+        old.summary.repeat !== +repeat ||
+        !old.summary.recordOutcomes ||
+        old.results[0].attempts?.length !== +repeat
       )
         throw Error('Mismatched saved job ' + stem);
       continue;
@@ -58,6 +62,7 @@ async function worker() {
       '--repeat',
       repeat,
       '--official',
+      '--record-outcomes',
       '--json',
       temp,
     ];
@@ -74,28 +79,8 @@ async function worker() {
     });
     fs.writeFileSync(stem + '.log', log);
     if (code !== 0) {
-      const timeout =
-        /solver sandbox failed:.*(?:ETIMEDOUT|OOMKilled":true)/s.test(log);
-      if (!timeout) {
-        queue.length = 0;
-        throw Error('Unclassified failure in ' + stem + '.log\n' + log);
-      }
-      fs.writeFileSync(
-        temp,
-        JSON.stringify({
-          snapshot: { source: job.package },
-          summary: { seed, repeat: +repeat },
-          results: [
-            {
-              set: job.set,
-              score: 0,
-              times: [],
-              rows: [],
-              failure: 'solver timeout or memory limit',
-            },
-          ],
-        }),
-      );
+      queue.length = 0;
+      throw Error('Benchmark infrastructure or verification failure in ' + stem + '.log\n' + log);
     }
     fs.renameSync(temp, stem + '.json');
     console.log(new Date().toISOString(), job.name, job.set, 'completed');

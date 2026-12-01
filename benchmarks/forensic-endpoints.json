@@ -1,0 +1,170 @@
+[
+  {
+    "index": 24,
+    "side": "first",
+    "turn": "U",
+    "incumbent": 18,
+    "shortestWithEnd": 18
+  },
+  {
+    "index": 24,
+    "side": "first",
+    "turn": "D",
+    "incumbent": 18,
+    "shortestWithEnd": 18
+  },
+  {
+    "index": 24,
+    "side": "last",
+    "turn": "U",
+    "incumbent": 18,
+    "shortestWithEnd": 18
+  },
+  {
+    "index": 25,
+    "side": "first",
+    "turn": "R'",
+    "incumbent": 17,
+    "shortestWithEnd": 17
+  },
+  {
+    "index": 25,
+    "side": "first",
+    "turn": "L2",
+    "incumbent": 17,
+    "shortestWithEnd": 17
+  },
+  {
+    "index": 25,
+    "side": "last",
+    "turn": "D2",
+    "incumbent": 17,
+    "shortestWithEnd": 16
+  },
+  {
+    "index": 26,
+    "side": "first",
+    "turn": "F'",
+    "incumbent": 19,
+    "shortestWithEnd": 19
+  },
+  {
+    "index": 26,
+    "side": "last",
+    "turn": "U",
+    "incumbent": 19,
+    "shortestWithEnd": 19
+  },
+  {
+    "index": 44,
+    "side": "first",
+    "turn": "B2",
+    "incumbent": 18,
+    "shortestWithEnd": 18
+  },
+  {
+    "index": 44,
+    "side": "last",
+    "turn": "L2",
+    "incumbent": 18,
+    "shortestWithEnd": 18
+  },
+  {
+    "index": 45,
+    "side": "first",
+    "turn": "D",
+    "incumbent": 18,
+    "shortestWithEnd": 18
+  },
+  {
+    "index": 45,
+    "side": "last",
+    "turn": "D",
+    "incumbent": 18,
+    "shortestWithEnd": 18
+  },
+  {
+    "index": 63,
+    "side": "first",
+    "turn": "B'",
+    "incumbent": 18,
+    "shortestWithEnd": 16
+  },
+  {
+    "index": 63,
+    "side": "last",
+    "turn": "B2",
+    "incumbent": 18,
+    "shortestWithEnd": 18
+  },
+  {
+    "index": 66,
+    "side": "first",
+    "turn": "R",
+    "incumbent": 18,
+    "shortestWithEnd": 18
+  },
+  {
+    "index": 66,
+    "side": "last",
+    "turn": "B2",
+    "incumbent": 18,
+    "shortestWithEnd": 18
+  },
+  {
+    "index": 72,
+    "side": "first",
+    "turn": "U'",
+    "incumbent": 18,
+    "shortestWithEnd": 18
+  },
+  {
+    "index": 72,
+    "side": "last",
+    "turn": "B'",
+    "incumbent": 18,
+    "shortestWithEnd": 17
+  },
+  {
+    "index": 74,
+    "side": "first",
+    "turn": "B'",
+    "incumbent": 18,
+    "shortestWithEnd": 18
+  },
+  {
+    "index": 74,
+    "side": "last",
+    "turn": "R2",
+    "incumbent": 18,
+    "shortestWithEnd": 18
+  },
+  {
+    "index": 103,
+    "side": "first",
+    "turn": "U",
+    "incumbent": 17,
+    "shortestWithEnd": 17
+  },
+  {
+    "index": 103,
+    "side": "last",
+    "turn": "F2",
+    "incumbent": 17,
+    "shortestWithEnd": 17
+  },
+  {
+    "index": 111,
+    "side": "first",
+    "turn": "L2",
+    "incumbent": 17,
+    "shortestWithEnd": 17
+  },
+  {
+    "index": 111,
+    "side": "last",
+    "turn": "L",
+    "incumbent": 17,
+    "shortestWithEnd": 17
+  }
+]
