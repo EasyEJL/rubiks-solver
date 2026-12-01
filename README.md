@@ -6,7 +6,9 @@ A deterministic Node 22 solver for ten 16–18 turn scrambles, developed for the
 
 The new solver ranks three-turn prefixes using random-walk counts for small groups of pieces, then tries bounded continuations. A second pass joins six-turn and eight-turn sequences around a subgroup solution. Both passes allocate most of their work to the longest current answers. The program first writes a valid answer for every cube and replays new refinements before accepting them.
 
-On twelve previously unseen draws, the first frozen revision improved the mean from **830,770 to 834,104**. An independent optimal solver placed the ceiling at **841,660** on these same 120 cubes. The new strategy found shortest solutions on **109 cubes**, up from 104. It improved five cubes, matched the other 115 and scored higher on four of the twelve draws. A subsequent speed revision preserves the physical move order while tracking phase-one coordinates in a symmetry representative. [November 30 research ledger](research2/README.md) · [Korf reproduction](research2/KORF.md)
+On twelve previously unseen draws, the new submission improved the mean from **830,770 to 834,104**. An independent optimal solver placed the ceiling at **841,660** on these same 120 cubes. The new strategy found shortest solutions on **109 cubes**, up from 104. It improved five cubes, matched the other 115 and scored higher on four of the twelve draws. On twenty more fresh cubes both solvers were already optimal.
+
+The signed [November 30 entry](https://make.fun/s/01a22ef2-1297-715d-9c14-b550e5cc4dcc) uses commit `9cab790`. All 24 official-container confirmation runs passed. They averaged 37.25 seconds per draw and peaked at 47.48 seconds. Two runs per draw returned byte-identical solutions. The deliberately hard stress draw finished in 32.27 seconds using the final resource guard. [Per-draw results](benchmarks/20261130.json) · [Research ledger](research2/README.md) · [Korf reproduction](research2/KORF.md)
 
 ## Previous entry, November 29
 

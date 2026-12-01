@@ -25,9 +25,15 @@ With one CPU and 512 MiB, the native h0 table built in 2.5 seconds using about 2
 
 ## Held-out result and stress test
 
-The first frozen search raised the mean official score from 830,770 to 834,104. The gain was 3,334, with a descriptive paired draw-level bootstrap interval of 561–7,200 points. Five cubes improved, including one by two turns, and 115 retained their length. An independent exact solver verified that each improvement reached optimal length. The result recovered 30.6% of the available point gap. The house baseline averaged 586,701 and lost on each draw.
+The first frozen search raised the mean official score from 830,770 to 834,104. The gain was 3,334, with a descriptive paired draw-level bootstrap interval of 561–7,200 points. Five cubes improved, including one by two turns, and 115 retained their length. An independent exact solver verified that each improvement reached optimal length. The result recovered 30.6% of the available point gap and attained the mathematical score ceiling on six of twelve draws. The previous entry attained it on four. The house baseline averaged 586,701 and lost on each draw.
+
+After the stress guard was frozen, both releases also ran on two additional fresh draws using seed `replication-hour-v3`. All twenty outputs matched byte for byte. The independent h6 solver certified every one as shortest. Both averaged 834,211 points and 16.8 moves there. Across the full fourteen fresh draws the previous entry averaged 831,262 and the new entry averaged 834,120. The new release was optimal on 129 of 140 cubes, up from 124. Eight of fourteen whole draws reached the mathematical ceiling.
+
+The public board at 23:54 UTC on November 30 showed 184 entrants tied at the certified practice ceiling of 843,270. The 717-byte leader's title described a practice cache and a general fallback. Its withheld source and practice result provide no estimate of its fresh-draw performance. The final top-50 cutoff depends on other entrants' unseen results. [Practice leaderboard](https://make.fun/api/competitions/rubiks-cube-solver-01-run-20261129/leaderboard)
 
 Two early calibration runs under concurrent load hit the 60-second wall. The speed revision used symmetry representatives in the main recursive search and a permutation lookup for corner composition. A synthetic set cycling four known hard positions still took 57.04 seconds. The final guard switches to the cheaper prefix search if at least three incumbents exceed the generator's 18-turn bound. The same stress finished in 32.27 seconds with byte-identical solutions. The guard did not activate on any of the 12 representative confirmation draws. Local timings vary with host load. [Independent audit](../AUDIT.md)
+
+The remaining score opportunity is concentrated in eleven nonoptimal answers across the fourteen fresh draws. The cost of identifying those cases matters as much as shortening one. The short-join optimization saved 12.8% of that component in a twenty-cube comparison. Its effect on the complete release is still unmeasured. No competing solver's fresh-draw outputs are public yet.
 
 ## Reproduction
 
