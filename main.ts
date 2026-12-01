@@ -9,6 +9,8 @@ import probes from './research2/permutation-probes.cjs';
 import canonical from './research2/ru-fast-one.cjs';
 import likelihood from './research2/policy-final.cjs';
 import perimeter from './research2/perimeter-join.cjs';
+import detours from './research3/detour-join.cjs';
+import budget from './forensic/budget/candidate.cjs';
 
 // The kit sets these directory overrides for local replays.
 const input = process.env.MAKEFUN_INPUT_DIR ?? '/input';
@@ -96,4 +98,6 @@ if (!crowded && remaining.length) {
     c.moves = shell.improve(c.facelets, c.moves, {radius: 8, maxPairs: 900000, maxTails: 8}).moves;
   }
 }
+detours.refineSet(cubes, table, quick, deep);
+if (!crowded) budget.resumeSet(cubes, table, deep);
 for (const c of cubes) writeFileSync(c.file, c.moves.join(' ') + '\n');
