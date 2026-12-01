@@ -10,6 +10,7 @@ import canonical from './research2/ru-fast-one.cjs';
 import likelihood from './research2/policy-final.cjs';
 import perimeter from './research2/perimeter-join.cjs';
 import detours from './research3/detour-join.cjs';
+import budget from './forensic/budget/candidate.cjs';
 
 // The kit sets these directory overrides for local replays.
 const input = process.env.MAKEFUN_INPUT_DIR ?? '/input';
@@ -98,4 +99,5 @@ if (!crowded && remaining.length) {
   }
 }
 detours.refineSet(cubes, table, quick, deep);
+if (!crowded) budget.resumeSet(cubes, table, deep);
 for (const c of cubes) writeFileSync(c.file, c.moves.join(' ') + '\n');
