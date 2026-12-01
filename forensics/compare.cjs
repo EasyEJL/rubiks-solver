@@ -92,8 +92,11 @@ const runs = Object.fromEntries(
           assert.equal(row.par,inputs[i][j].par);
           assert.equal(typeof row.solved,'boolean');
           assert.equal(typeof row.valid,'boolean');
-          if(row.valid) assert(Number.isSafeInteger(row.length) && row.length>=0);
-          else assert.equal(row.length,null);
+          if(row.valid) {
+            assert(Number.isSafeInteger(row.length) && row.length>=0);
+            const {word,id,par,...verdict}=row;
+            assert.deepEqual(checkSolution(inputs[i][j].cube,par,Buffer.from(word)),verdict);
+          } else assert.equal(row.length,null);
           if(row.solved) {
             assert(row.valid && row.length>=optimal[i].rows[j].optimal);
             const share=row.length===0?1:Math.min(1,row.par/row.length);
@@ -109,6 +112,7 @@ const runs = Object.fromEntries(
         passed:s.passed,answered:s.answered,deterministic:s.deterministic,
         times: s.times,
         lengths: s.rows.map((x) => x.solved ? x.length : null),
+        words: s.rows.map(x=>x.word??null),
         digest: s.digest,
         bytes: r.snapshot.bytes, sizeBytes:r.snapshot.sizeBytes,
         attempts:s.attempts.map(({rows,...a})=>({...a,

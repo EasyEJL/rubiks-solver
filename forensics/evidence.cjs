@@ -82,6 +82,13 @@ for (const [i, c] of counts.entries()) {
     verify(dev[i].cube, dev[i].par, s.moves, c.optimal),
   );
 }
+if(process.argv[2]==='witnesses') {
+  const data=misses.map(index=>({index,set:Math.floor(index/10),i:index%10,id:dev[index].id,
+    cube:dev[index].cube,par:dev[index].par,old:detail[index].candidate,optimal:counts[index].optimal,
+    words:counts[index].solutions.map(s=>s.moves.split(' '))}));
+  fs.writeFileSync(path.join(dir,'all-optimal.json'),JSON.stringify(data)+'\n');
+  return;
+}
 const subset = windows(),
   raw = lines('windows.jsonl')
     .filter((x) => x.type === 'solved')

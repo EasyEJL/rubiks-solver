@@ -20,8 +20,12 @@ const seed = randomBytes(32).toString('hex');
 const draws = Array.from({ length: 12 }, (_, set) =>
   generateSet(seed, set).map((c) => c.cube),
 );
+const development = new Set(Array.from({length:12},(_,set)=>
+  generateSet('confirmation-hour-v2',set).map(c=>c.cube)).flat());
 const record = {
   seed,
+  distinctCubes:new Set(draws.flat()).size,
+  positionsRepeatedFromDevelopment:draws.flat().filter(c=>development.has(c)).length,
   freezeCommit: execFileSync('git', ['rev-parse', 'HEAD'], {
     cwd: root,
     encoding: 'utf8',

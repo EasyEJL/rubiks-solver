@@ -219,6 +219,11 @@ function main() {
             execution.status='output-violation';execution.detail=manifest.violation;
           } else {
             result=readResults(output,cases);
+            if (o['record-outcomes']) {
+              for (const row of result.rows) if (row.valid) {
+                row.word=fs.readFileSync(path.join(output,row.id,'solution.txt'),'utf8').trim();
+              }
+            }
             execution.outputDigest=manifest.outputDigest;
           }
         }
