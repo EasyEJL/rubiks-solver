@@ -11,14 +11,14 @@ Indices below are zero-based in the original ordered corpus. “Tried” is the 
 | 24 | 18 → 17 | 4 | 1 / 299 | Forward rank 1 was tried and returned 22. Forcing reverse rank 299 returned 17. More ordinary probes also recovered 17. |
 | 25 | 17 → 16 | 4 | 2067 / 181 | Both openings fell outside the shortlist. The forward opening finished in 16 once forced. A longer ordinary search also reached 16. |
 | 26 | 19 → 17 | 48 | 1038 / 59 | Reverse missed the cutoff by eleven positions. Forcing either direction returned 17. The detour join alone found an intermediate 18. |
-| 44 | 18 → 17 | 48 | 1203 / 1494 | Both openings ranked far below the cutoff. Either returned 17 immediately under the signed finishing allowance when forced. |
+| 44 | 18 → 17 | 48 | 1203 / 1494 | Both openings ranked far below the cutoff. Either returned 17 within the signed finishing allowance when forced. |
 | 45 | 18 → 17 | 48 | 1285 / 147 | The reverse opening finished in 17 when forced. The forward opening returned 25 at the same allowance. |
 | 63 | 18 → 16 | 4 | 22 / 165 | Forward returned 21 when forced, reverse returned 16. A detour outside the original monotone subgroup approach also reached 16. |
 | 66 | 18 → 17 | 4 | 915 / 519 | There are two distinct shortest words. The successful forward opening ranked 2138. A balanced seven-plus-seven subgroup split was possible, but this cube missed that pass's per-draw selection. |
 | 72 | 18 → 17 | 48 | 2 / 150 | Forward rank 2 was actually tried and returned 22. The reverse opening finished in 17 when forced. A bounded exact continuation succeeded on the already-ranked opening. |
 | 74 | 18 → 17 | 4 | 621 / 3059 | Both openings were excluded and both returned 24 when forced. Even giving the endpoint solver the correct first and last turns and 90,000 probes left its incumbent at 18. |
 | 103 | 17 → 16 | 4 | 2469 / 219 | Both directions had a forced opening that finished in 16. The ordinary shortlist missed them all. The deeper detour join independently reached 16. |
-| 111 | 17 → 16 | 4 | 234 / 240 | Forcing either opening at the signed allowance returned 23 or 22. A five-plus-nine subgroup split existed, but the signed nine-turn stage only selected two cubes and excluded this one. |
+| 111 | 17 → 16 | 4 | 234 / 240 | Forcing either opening at the signed allowance returned 23 or 22. A five-plus-nine split existed and its nine-turn tail ranked third, inside the four-tail cap. An earlier pass had already found 17, so the cube failed the nine-turn stage's 18-move eligibility threshold. |
 
 Nine misses had a shortest opening that the ordinary continuation could finish at the existing cap. On two of those nine, the stage had already tried a shortest opening in the opposite direction. Across all eleven cubes, a separate exact continuation with the correct three-turn opening **and the correct remaining depth supplied** solved all 26 orientation-specific openings under a one-million-node allowance each. This is a diagnostic of what the continuation can reach. The deployable candidates receive neither oracle hint.
 

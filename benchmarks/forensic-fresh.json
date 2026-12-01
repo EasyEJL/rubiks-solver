@@ -1,0 +1,4572 @@
+{
+  "seed": "fb8f7b6472ae3d7db9fe5c3bdabaead3ef5ebcd01f344659960f09844fca3f99",
+  "primary": "portfolio",
+  "studyScoring": "Unranked executions have no official score and receive zero for the numerical paired study. Partial draws retain their official score. Conditional rates use the cubes in scored draws. Ranking W/T/L also considers passed status and snapshot size; equal size and score ties do not model receipt time.",
+  "meanCeiling": 846209,
+  "stats": {
+    "signed": {
+      "meanScore": 833241,
+      "delta": 0,
+      "pairedDrawBootstrap95": [
+        0,
+        0
+      ],
+      "drawWTL": [
+        0,
+        12,
+        0
+      ],
+      "conditionalCubeWTL": [
+        0,
+        120,
+        0
+      ],
+      "rankTierScoreSizeWTL": [
+        0,
+        12,
+        0
+      ],
+      "passedDraws": 12,
+      "partialDraws": [],
+      "validCubes": 120,
+      "solvedCubes": 120,
+      "conditionalAnsweredRate": 1,
+      "conditionalSolvedRate": 1,
+      "optimalCount": 101,
+      "meanMoves": 16.966666666666665,
+      "meanMs": 28762,
+      "maxMs": 32942,
+      "failedDraws": []
+    },
+    "prefix": {
+      "meanScore": 833241,
+      "delta": 0,
+      "pairedDrawBootstrap95": [
+        0,
+        0
+      ],
+      "drawWTL": [
+        0,
+        12,
+        0
+      ],
+      "conditionalCubeWTL": [
+        0,
+        120,
+        0
+      ],
+      "rankTierScoreSizeWTL": [
+        0,
+        0,
+        12
+      ],
+      "passedDraws": 12,
+      "partialDraws": [],
+      "validCubes": 120,
+      "solvedCubes": 120,
+      "conditionalAnsweredRate": 1,
+      "conditionalSolvedRate": 1,
+      "optimalCount": 101,
+      "meanMoves": 16.966666666666665,
+      "meanMs": 29939,
+      "maxMs": 33970,
+      "failedDraws": []
+    },
+    "joins": {
+      "meanScore": 836618,
+      "delta": 3377,
+      "pairedDrawBootstrap95": [
+        1596,
+        5245
+      ],
+      "drawWTL": [
+        6,
+        6,
+        0
+      ],
+      "conditionalCubeWTL": [
+        6,
+        114,
+        0
+      ],
+      "rankTierScoreSizeWTL": [
+        6,
+        0,
+        6
+      ],
+      "passedDraws": 12,
+      "partialDraws": [],
+      "validCubes": 120,
+      "solvedCubes": 120,
+      "conditionalAnsweredRate": 1,
+      "conditionalSolvedRate": 1,
+      "optimalCount": 106,
+      "meanMoves": 16.916666666666668,
+      "meanMs": 31666,
+      "maxMs": 37730,
+      "failedDraws": []
+    },
+    "portfolio": {
+      "meanScore": 837256,
+      "delta": 4015,
+      "pairedDrawBootstrap95": [
+        2157,
+        5874
+      ],
+      "drawWTL": [
+        7,
+        5,
+        0
+      ],
+      "conditionalCubeWTL": [
+        7,
+        113,
+        0
+      ],
+      "rankTierScoreSizeWTL": [
+        7,
+        0,
+        5
+      ],
+      "passedDraws": 12,
+      "partialDraws": [],
+      "validCubes": 120,
+      "solvedCubes": 120,
+      "conditionalAnsweredRate": 1,
+      "conditionalSolvedRate": 1,
+      "optimalCount": 106,
+      "meanMoves": 16.908333333333335,
+      "meanMs": 34636,
+      "maxMs": 42344,
+      "failedDraws": []
+    },
+    "lean": {
+      "meanScore": 836026,
+      "delta": 2786,
+      "pairedDrawBootstrap95": [
+        949,
+        4640
+      ],
+      "drawWTL": [
+        6,
+        5,
+        1
+      ],
+      "conditionalCubeWTL": [
+        7,
+        111,
+        2
+      ],
+      "rankTierScoreSizeWTL": [
+        11,
+        0,
+        1
+      ],
+      "passedDraws": 12,
+      "partialDraws": [],
+      "validCubes": 120,
+      "solvedCubes": 120,
+      "conditionalAnsweredRate": 1,
+      "conditionalSolvedRate": 1,
+      "optimalCount": 104,
+      "meanMoves": 16.925,
+      "meanMs": 24959,
+      "maxMs": 28762,
+      "failedDraws": []
+    }
+  },
+  "runs": {
+    "signed": [
+      {
+        "set": 0,
+        "status": "scored",
+        "officialScore": 873631,
+        "score": 873631,
+        "passed": true,
+        "answered": 10,
+        "deterministic": true,
+        "times": [
+          30341,
+          31213
+        ],
+        "lengths": [
+          16,
+          17,
+          16,
+          18,
+          17,
+          18,
+          16,
+          16,
+          16,
+          16
+        ],
+        "words": [
+          "D' F L2 B' D' L' B' U' R2 B R2 D L2 D' F' D2",
+          "R U B D U2 B' D' B U D L2 B2 L F' B R U",
+          "R2 U R2 U2 D' R B U' R2 B' L2 B D2 L B D",
+          "L2 U2 B R' U2 L' D U2 R2 F B2 D B F D2 L U2 R2",
+          "L' B2 D F' B' L2 B2 R' F' U B' U2 F' L2 F2 D' B2",
+          "L2 U B2 D L2 R' B D' B R' B L F2 D2 R2 D F' D2",
+          "L' U2 B D L U' B' L2 B R' L U2 L F' B U2",
+          "U2 R2 B' F' R2 D L B R U' F2 R U L D U",
+          "L F D' L B' R' U R2 U2 R U2 F2 U B' L' D'",
+          "D' B' F2 U2 B' F' U L2 F U' F' D2 U2 L B R2"
+        ],
+        "digest": "ec4c23f9f1d708d75c581b9fde46bfd910a87730d3db62af70473ed2fcbc714c",
+        "bytes": 103231,
+        "sizeBytes": 103231,
+        "attempts": [
+          {
+            "status": "ok",
+            "ms": 30341,
+            "outputDigest": "a1de5e76bc7e80d3864c5b3ec11ac59017b7998e6f76b47118b8952f44938317",
+            "digest": "ec4c23f9f1d708d75c581b9fde46bfd910a87730d3db62af70473ed2fcbc714c",
+            "score": 873631,
+            "answered": 10,
+            "solved": 10
+          },
+          {
+            "status": "ok",
+            "ms": 31213,
+            "outputDigest": "a1de5e76bc7e80d3864c5b3ec11ac59017b7998e6f76b47118b8952f44938317",
+            "digest": "ec4c23f9f1d708d75c581b9fde46bfd910a87730d3db62af70473ed2fcbc714c",
+            "score": 873631,
+            "answered": 10,
+            "solved": 10
+          }
+        ]
+      },
+      {
+        "set": 1,
+        "status": "scored",
+        "officialScore": 837165,
+        "score": 837165,
+        "passed": true,
+        "answered": 10,
+        "deterministic": true,
+        "times": [
+          29864,
+          25928
+        ],
+        "lengths": [
+          16,
+          16,
+          16,
+          17,
+          18,
+          17,
+          16,
+          18,
+          16,
+          17
+        ],
+        "words": [
+          "U F' D2 L U2 D' F2 U' L' F L' R2 D2 B2 U2 D'",
+          "F' L' F R' D' F' D B U' L2 U D' B2 R2 B' D'",
+          "B2 U2 R' B2 F2 U2 R2 D' F D U L B R2 B L2",
+          "B2 D' B L' U B R2 U' L2 U' F' L' F D2 B' R2 U2",
+          "R2 L2 B2 U2 L B' D R F' U' F L2 F B' R2 B' D2 F",
+          "L' D' B D' B2 U2 R2 U' B' D R' U2 F L' F' R2 D'",
+          "L' D R' D R' B' D2 R B L' U' B' L D2 L2 F'",
+          "L F2 L' F2 U F' L2 B2 U' L2 D2 L' D' L' R D F D",
+          "B2 L2 D' R' B' U R L U' F2 L2 U' F2 L2 B' R'",
+          "F B D2 B D' L B2 D' B L2 B D2 B2 U2 R2 L B2"
+        ],
+        "digest": "50e750528a37291e0f3c07ab51b0f4cf00a87b6580bcabfc38d1a02b71837943",
+        "bytes": 103231,
+        "sizeBytes": 103231,
+        "attempts": [
+          {
+            "status": "ok",
+            "ms": 29864,
+            "outputDigest": "7aa658d39775ef2fabdb6d51d545fc1f7fedfa6c9a099bbd01941b7e761de94f",
+            "digest": "50e750528a37291e0f3c07ab51b0f4cf00a87b6580bcabfc38d1a02b71837943",
+            "score": 837165,
+            "answered": 10,
+            "solved": 10
+          },
+          {
+            "status": "ok",
+            "ms": 25928,
+            "outputDigest": "7aa658d39775ef2fabdb6d51d545fc1f7fedfa6c9a099bbd01941b7e761de94f",
+            "digest": "50e750528a37291e0f3c07ab51b0f4cf00a87b6580bcabfc38d1a02b71837943",
+            "score": 837165,
+            "answered": 10,
+            "solved": 10
+          }
+        ]
+      },
+      {
+        "set": 2,
+        "status": "scored",
+        "officialScore": 830991,
+        "score": 830991,
+        "passed": true,
+        "answered": 10,
+        "deterministic": true,
+        "times": [
+          26632,
+          26174
+        ],
+        "lengths": [
+          16,
+          16,
+          16,
+          17,
+          16,
+          16,
+          16,
+          19,
+          17,
+          16
+        ],
+        "words": [
+          "B L' F2 U' R D B' R D2 R2 D' R F2 B2 D2 R2",
+          "D' B2 R2 L' U2 R' F' R' L D' L' U' L2 U R2 U",
+          "L U2 F2 U2 F D2 F' D' B' R B D2 R' B' R2 B2",
+          "R' F R' U' D B L2 U' D' R B' D' L' B2 L2 U' R2",
+          "D' U' F2 D2 F U2 F2 D R2 U2 L D B' D2 B' U'",
+          "U' L2 R' D2 F' R F2 L' R' B2 U' D L F' R' B",
+          "D R U B2 L F' U B' R2 U2 R B2 L2 D' B' D2",
+          "B2 U2 B' L2 F' D2 R2 B2 R2 B' U' B R2 U R U2 R' D R2",
+          "B U2 R2 F' L2 B' L2 U' F' D L' D2 U B' L2 B L'",
+          "F2 U F2 L' R' D2 L D' R2 U2 L B2 L2 F' D U2"
+        ],
+        "digest": "07664b447050c348f4d7576166a9844f4f55ad678b60a5d653d703f93a7e0669",
+        "bytes": 103231,
+        "sizeBytes": 103231,
+        "attempts": [
+          {
+            "status": "ok",
+            "ms": 26632,
+            "outputDigest": "830cbb292ddef534c3d49a2c71feca0ed20a2269321afc1b884cab796a4ebf8d",
+            "digest": "07664b447050c348f4d7576166a9844f4f55ad678b60a5d653d703f93a7e0669",
+            "score": 830991,
+            "answered": 10,
+            "solved": 10
+          },
+          {
+            "status": "ok",
+            "ms": 26174,
+            "outputDigest": "830cbb292ddef534c3d49a2c71feca0ed20a2269321afc1b884cab796a4ebf8d",
+            "digest": "07664b447050c348f4d7576166a9844f4f55ad678b60a5d653d703f93a7e0669",
+            "score": 830991,
+            "answered": 10,
+            "solved": 10
+          }
+        ]
+      },
+      {
+        "set": 3,
+        "status": "scored",
+        "officialScore": 827024,
+        "score": 827024,
+        "passed": true,
+        "answered": 10,
+        "deterministic": true,
+        "times": [
+          32942,
+          32191
+        ],
+        "lengths": [
+          19,
+          17,
+          16,
+          17,
+          18,
+          16,
+          16,
+          16,
+          18,
+          18
+        ],
+        "words": [
+          "B' R2 D2 B' D2 F' L2 D2 B' R U2 B2 U F2 R' B' R' B' L",
+          "L' B2 R2 U' F2 U B2 U F U L B2 U2 R' L' D R2",
+          "R D' B2 D B L' F2 L2 B D F' U' L2 F U2 L",
+          "F' D' R U' L D B L D2 R2 F L2 U2 F U' L' F'",
+          "R F B' D' R2 F B' U D2 L' F2 D2 R' U2 F' R F2 U2",
+          "U' D B' R' F' B' L' D B L' B' R' L' D L2 U",
+          "L B L' D2 U2 L U2 L' R2 U' R D' R2 D2 U R",
+          "R D' L F2 L D' R' U B U2 R B2 L B2 R' F",
+          "D R2 U R2 L B' U F2 U2 B U L2 B2 D R2 L2 B2 D",
+          "L' D2 R2 B' R' U D R' F2 L2 D2 R2 L2 F R2 L' U2 R2"
+        ],
+        "digest": "29483807ff8ecf2803c5534ed613d06f021789d3f74c005c23d03fa9732c3e9d",
+        "bytes": 103231,
+        "sizeBytes": 103231,
+        "attempts": [
+          {
+            "status": "ok",
+            "ms": 32942,
+            "outputDigest": "54ef29ab4eeae46046c25ab36769293dcdd16a1f83d559d378b6bd11f82c2563",
+            "digest": "29483807ff8ecf2803c5534ed613d06f021789d3f74c005c23d03fa9732c3e9d",
+            "score": 827024,
+            "answered": 10,
+            "solved": 10
+          },
+          {
+            "status": "ok",
+            "ms": 32191,
+            "outputDigest": "54ef29ab4eeae46046c25ab36769293dcdd16a1f83d559d378b6bd11f82c2563",
+            "digest": "29483807ff8ecf2803c5534ed613d06f021789d3f74c005c23d03fa9732c3e9d",
+            "score": 827024,
+            "answered": 10,
+            "solved": 10
+          }
+        ]
+      },
+      {
+        "set": 4,
+        "status": "scored",
+        "officialScore": 807528,
+        "score": 807528,
+        "passed": true,
+        "answered": 10,
+        "deterministic": true,
+        "times": [
+          29433,
+          28944
+        ],
+        "lengths": [
+          18,
+          17,
+          15,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18
+        ],
+        "words": [
+          "U L2 U' D' L U' F D' R' B2 L2 F2 U2 L F D2 R L",
+          "D' L2 B2 F2 L' D2 F R L' F2 L2 D' U F U' L2 B",
+          "D B R2 F D2 R F2 R F B2 U2 D2 L2 U2 F",
+          "L' D' U2 F' D B2 U2 L2 B2 U R F2 U B U2 L D2 R2",
+          "B2 U F L B U R2 U' F L2 F L2 F' L' B' L' F' U2",
+          "R2 F R2 F L2 F2 L2 R2 F D' L B' R' U' B' R' F2 L",
+          "F2 D R B L2 F2 L2 U2 R D2 B' F D F' D2 B' U L'",
+          "B2 D R2 D2 U' L2 D2 L' D' U2 B2 D2 F R2 F U' B2 U'",
+          "R B D2 B R' D2 B2 R2 D' U2 F2 L' U' L2 U' F R F",
+          "B2 U F D R L F U D2 B2 D' L2 U' D2 B' D R F'"
+        ],
+        "digest": "980ac8736364f3236a832873999d19bc265d718c77b956f6d32a251a70bb39d0",
+        "bytes": 103231,
+        "sizeBytes": 103231,
+        "attempts": [
+          {
+            "status": "ok",
+            "ms": 29433,
+            "outputDigest": "84eef9ec653f15390ee438cdfdef90aa24106d4069f10dedc2f2fec818b437b8",
+            "digest": "980ac8736364f3236a832873999d19bc265d718c77b956f6d32a251a70bb39d0",
+            "score": 807528,
+            "answered": 10,
+            "solved": 10
+          },
+          {
+            "status": "ok",
+            "ms": 28944,
+            "outputDigest": "84eef9ec653f15390ee438cdfdef90aa24106d4069f10dedc2f2fec818b437b8",
+            "digest": "980ac8736364f3236a832873999d19bc265d718c77b956f6d32a251a70bb39d0",
+            "score": 807528,
+            "answered": 10,
+            "solved": 10
+          }
+        ]
+      },
+      {
+        "set": 5,
+        "status": "scored",
+        "officialScore": 819895,
+        "score": 819895,
+        "passed": true,
+        "answered": 10,
+        "deterministic": true,
+        "times": [
+          28097,
+          27129
+        ],
+        "lengths": [
+          16,
+          16,
+          18,
+          16,
+          17,
+          16,
+          18,
+          17,
+          16,
+          16
+        ],
+        "words": [
+          "R B' R2 F' L2 F' R2 F' U2 B L F' U F2 L2 F2",
+          "L F2 B2 L F' B' L' U D F U D' R2 L2 D2 B",
+          "F2 U B2 D2 L' D' R U2 D' B U2 F2 L' B2 U2 R D2 L'",
+          "U2 L2 F2 R' B2 D2 U L' R2 U' F2 U2 L F2 D U2",
+          "U R2 U2 R2 U R F D L B' F' D U' B2 L F2 R'",
+          "D' L2 F2 D2 R2 F D' F2 U' L B D2 U' R F2 L'",
+          "D F U' R U' F2 R2 D F2 U2 L2 R' U' B U2 B F D2",
+          "F' R D2 B' L' B' R2 U' L' F2 U2 B' L F2 B2 R' D2",
+          "D2 L' F' R U' B2 R' D2 B2 L' D' B2 R2 F' L' B'",
+          "B' U2 L2 B2 D' F2 D' F2 R' D F L' D' R' U' F'"
+        ],
+        "digest": "c09d831773ae4780c3d09e466de2a113fdcab7a46ad3d91f4ddf39a735643b38",
+        "bytes": 103231,
+        "sizeBytes": 103231,
+        "attempts": [
+          {
+            "status": "ok",
+            "ms": 28097,
+            "outputDigest": "e5fb0a658597ae44ef1c69f16cc891df8e62b33c6de0d6cb38a562f5d5aa336d",
+            "digest": "c09d831773ae4780c3d09e466de2a113fdcab7a46ad3d91f4ddf39a735643b38",
+            "score": 819895,
+            "answered": 10,
+            "solved": 10
+          },
+          {
+            "status": "ok",
+            "ms": 27129,
+            "outputDigest": "e5fb0a658597ae44ef1c69f16cc891df8e62b33c6de0d6cb38a562f5d5aa336d",
+            "digest": "c09d831773ae4780c3d09e466de2a113fdcab7a46ad3d91f4ddf39a735643b38",
+            "score": 819895,
+            "answered": 10,
+            "solved": 10
+          }
+        ]
+      },
+      {
+        "set": 6,
+        "status": "scored",
+        "officialScore": 827468,
+        "score": 827468,
+        "passed": true,
+        "answered": 10,
+        "deterministic": true,
+        "times": [
+          27163,
+          25471
+        ],
+        "lengths": [
+          17,
+          18,
+          18,
+          18,
+          17,
+          18,
+          17,
+          17,
+          17,
+          18
+        ],
+        "words": [
+          "U2 F' R L2 B U2 B2 D' B U B' R' B2 R' U' B2 L2",
+          "D B' R2 B' L2 U2 B' F L2 D' L2 R2 D L2 D2 R B' R",
+          "D' F' D' R' U R D' L' B2 U L2 D2 L2 U D2 F' D R'",
+          "R' U R B' U2 D2 F D2 L U' L' D2 R2 U2 R U2 F2 L2",
+          "F L F2 R2 D L2 U' B2 F2 D F' D2 L2 D' B R' U",
+          "R2 B' R' L' D2 R' B' L F2 D2 B2 U' D' B U L' U L",
+          "B2 D L2 R' D U R D B2 U F2 D' L F U' L' U2",
+          "U' F' B2 R F R2 L D' L U2 R2 F2 U2 B2 L F D'",
+          "D L2 B2 D U2 B' R2 D F D2 R F U2 B L F2 U",
+          "B2 U2 D' R B' U2 R U D' R2 U F2 D' R' F' U2 D' F'"
+        ],
+        "digest": "15c05d2a4100e1a36a9cacbab06a3c7736cc75170b6cebf68ea8c1ac0ca7c884",
+        "bytes": 103231,
+        "sizeBytes": 103231,
+        "attempts": [
+          {
+            "status": "ok",
+            "ms": 27163,
+            "outputDigest": "f63ab0ed039e45c8fb46a3ce6a0c2e81c5d342cf1fd2e33f35d7fd8977c67f4b",
+            "digest": "15c05d2a4100e1a36a9cacbab06a3c7736cc75170b6cebf68ea8c1ac0ca7c884",
+            "score": 827468,
+            "answered": 10,
+            "solved": 10
+          },
+          {
+            "status": "ok",
+            "ms": 25471,
+            "outputDigest": "f63ab0ed039e45c8fb46a3ce6a0c2e81c5d342cf1fd2e33f35d7fd8977c67f4b",
+            "digest": "15c05d2a4100e1a36a9cacbab06a3c7736cc75170b6cebf68ea8c1ac0ca7c884",
+            "score": 827468,
+            "answered": 10,
+            "solved": 10
+          }
+        ]
+      },
+      {
+        "set": 7,
+        "status": "scored",
+        "officialScore": 827504,
+        "score": 827504,
+        "passed": true,
+        "answered": 10,
+        "deterministic": true,
+        "times": [
+          32681,
+          32202
+        ],
+        "lengths": [
+          17,
+          17,
+          17,
+          16,
+          16,
+          17,
+          18,
+          18,
+          19,
+          18
+        ],
+        "words": [
+          "D' B2 R2 D2 F2 R2 B D2 L' B R2 B F' D' L2 U' B'",
+          "L2 D' F' B D F2 U' R2 D2 B' R2 F2 B' D F2 R2 L2",
+          "F' D F D' R U2 D B R' L2 D' F' U R B2 R2 L'",
+          "F2 U L' F' D2 L2 D' R2 B' R B2 U R' L2 D2 B2",
+          "F2 U L2 F2 L2 D2 F2 L' B L2 F2 L2 F R' D U'",
+          "R B' F' L U F' D R2 D' F2 D2 B D B' L2 U' D'",
+          "D F' L' B R B' D R B L2 F R2 B' R' B D' F B'",
+          "D2 R U' F2 U D2 R2 F R U' L R2 D2 R2 U2 B U L2",
+          "R F2 D B R F' D' R L2 B2 U D' L' U2 R2 L F2 L F2",
+          "D2 F B2 U B' R2 L' U2 R B U L2 U2 D B2 L D2 B"
+        ],
+        "digest": "c98c11fa1432c2c8c4857b874560380b1f5e18dfc190b72501146db8bab497ce",
+        "bytes": 103231,
+        "sizeBytes": 103231,
+        "attempts": [
+          {
+            "status": "ok",
+            "ms": 32681,
+            "outputDigest": "efdfeb127c28d56500ee466dc1c953ffeb7c5692970063649babc37570a24927",
+            "digest": "c98c11fa1432c2c8c4857b874560380b1f5e18dfc190b72501146db8bab497ce",
+            "score": 827504,
+            "answered": 10,
+            "solved": 10
+          },
+          {
+            "status": "ok",
+            "ms": 32202,
+            "outputDigest": "efdfeb127c28d56500ee466dc1c953ffeb7c5692970063649babc37570a24927",
+            "digest": "c98c11fa1432c2c8c4857b874560380b1f5e18dfc190b72501146db8bab497ce",
+            "score": 827504,
+            "answered": 10,
+            "solved": 10
+          }
+        ]
+      },
+      {
+        "set": 8,
+        "status": "scored",
+        "officialScore": 838199,
+        "score": 838199,
+        "passed": true,
+        "answered": 10,
+        "deterministic": true,
+        "times": [
+          27897,
+          24653
+        ],
+        "lengths": [
+          17,
+          18,
+          16,
+          17,
+          16,
+          17,
+          16,
+          18,
+          17,
+          16
+        ],
+        "words": [
+          "D F L2 F B2 L' B' L B' D2 F R2 U2 D' B2 L2 D'",
+          "L' F' L2 U' B2 L' U B U D' F2 R2 U' B2 R2 U' F2 R",
+          "L2 F' R' F2 L' U R' L B2 U' L2 B' L' U2 B2 U2",
+          "R2 F' R L' F' L2 U' L D' F2 R L B2 U2 B' R2 U2",
+          "R' D' L D' B D' U' R2 U R2 F B' D' B' R2 D2",
+          "F2 B2 D' L U2 L2 F' R B' U' B2 R2 L' U2 R D2 B",
+          "D B U' D' B' U' B R2 D F2 B R F U L' R2",
+          "R' B F2 R2 D2 L2 R2 B F2 R D' R U B' D B2 L' F2",
+          "L2 F' U2 R2 B2 R2 D L2 D' B2 U' F2 L F' U2 L2 R2",
+          "D2 F2 L2 D' L' F2 L2 U' B' R' F R2 L2 U2 L' D2"
+        ],
+        "digest": "bbcfb11f7a525b93374c97def1a4db7339ebb27b3818c01e3d60fb2f1f1b4c46",
+        "bytes": 103231,
+        "sizeBytes": 103231,
+        "attempts": [
+          {
+            "status": "ok",
+            "ms": 27897,
+            "outputDigest": "008f3a6012b624e8fae1b2d1f6c33d0032d7b0d84a4fb7de15bd0444c2ff7640",
+            "digest": "bbcfb11f7a525b93374c97def1a4db7339ebb27b3818c01e3d60fb2f1f1b4c46",
+            "score": 838199,
+            "answered": 10,
+            "solved": 10
+          },
+          {
+            "status": "ok",
+            "ms": 24653,
+            "outputDigest": "008f3a6012b624e8fae1b2d1f6c33d0032d7b0d84a4fb7de15bd0444c2ff7640",
+            "digest": "bbcfb11f7a525b93374c97def1a4db7339ebb27b3818c01e3d60fb2f1f1b4c46",
+            "score": 838199,
+            "answered": 10,
+            "solved": 10
+          }
+        ]
+      },
+      {
+        "set": 9,
+        "status": "scored",
+        "officialScore": 833128,
+        "score": 833128,
+        "passed": true,
+        "answered": 10,
+        "deterministic": true,
+        "times": [
+          31649,
+          30294
+        ],
+        "lengths": [
+          18,
+          18,
+          17,
+          16,
+          16,
+          19,
+          16,
+          17,
+          16,
+          16
+        ],
+        "words": [
+          "U2 L D L2 F2 U' L U2 D2 R2 U F D F' D' R D B'",
+          "R U2 L2 R2 B R2 F' L U B D' F' U' B2 L2 F' L2 R'",
+          "D' L' B' D' R' D' F' U' B L' R2 D2 B' D2 L2 F L",
+          "F2 R B' R2 B' R' U F2 R' L' U2 B2 R' D L2 D",
+          "B2 L R2 U' R2 F U' R' F D2 R D F' L' U2 F2",
+          "L U' R2 F2 B D' F' U R F' B' U2 L2 U2 F R2 F' U2 R2",
+          "R' L2 D2 B2 U B' U' L F' R2 B F' U R B2 F2",
+          "F' L B2 L D2 L' U' B F2 L2 U R' B' D2 U2 B2 D",
+          "D2 B2 L U' F2 D2 L' D B' D L R2 U2 D2 F2 B",
+          "F' L2 B' D F D B2 R D B2 D2 B2 U' L2 B L"
+        ],
+        "digest": "446051a53d9d26f47808bce8f0e6cf31b4cd973246bfb579efeb1717e6b31e51",
+        "bytes": 103231,
+        "sizeBytes": 103231,
+        "attempts": [
+          {
+            "status": "ok",
+            "ms": 31649,
+            "outputDigest": "816099e987695f30e2f31d4b22c548b608d733b55b0104888c06347d8d75437b",
+            "digest": "446051a53d9d26f47808bce8f0e6cf31b4cd973246bfb579efeb1717e6b31e51",
+            "score": 833128,
+            "answered": 10,
+            "solved": 10
+          },
+          {
+            "status": "ok",
+            "ms": 30294,
+            "outputDigest": "816099e987695f30e2f31d4b22c548b608d733b55b0104888c06347d8d75437b",
+            "digest": "446051a53d9d26f47808bce8f0e6cf31b4cd973246bfb579efeb1717e6b31e51",
+            "score": 833128,
+            "answered": 10,
+            "solved": 10
+          }
+        ]
+      },
+      {
+        "set": 10,
+        "status": "scored",
+        "officialScore": 841818,
+        "score": 841818,
+        "passed": true,
+        "answered": 10,
+        "deterministic": true,
+        "times": [
+          29004,
+          26202
+        ],
+        "lengths": [
+          17,
+          16,
+          18,
+          18,
+          17,
+          18,
+          16,
+          17,
+          15,
+          17
+        ],
+        "words": [
+          "D L U2 F L2 D B L2 U2 D L' D2 B' U2 B2 D2 U'",
+          "F2 R U2 L2 F' L D' R' B2 U R2 D2 R' L2 B' D'",
+          "F' R' B' D' L B' F2 D2 R2 L' D2 B2 D' B F' R' D R'",
+          "R2 U2 R F2 D' F B L D L' U2 L2 D2 B2 D2 F U2 L'",
+          "L2 B2 D2 L R' U' R' F' U2 L2 F' D2 F2 L' B2 U R",
+          "B2 U2 L2 B' R U2 F2 L2 U' B' D' B' L2 D L F' R' U'",
+          "R2 F' D' B' D2 L B' R2 L F2 L D F2 L' B D2",
+          "L F2 L B' L2 D2 U' B2 L2 U2 R B D' R U B L'",
+          "U2 B U R2 D U2 L F L2 D L' D' L' D' L'",
+          "D F2 L2 D' U F' U R2 B D B' R D' F' L B2 L2"
+        ],
+        "digest": "8c3f0169c0e0ac6d3dc1a9a3a14d9b3ea8ebf41d36325dfee39f122ef6674d64",
+        "bytes": 103231,
+        "sizeBytes": 103231,
+        "attempts": [
+          {
+            "status": "ok",
+            "ms": 29004,
+            "outputDigest": "bafd621ec64043199a0188aa0c1c77da9b075561ef3bc52b5299ad3a3b1d4c12",
+            "digest": "8c3f0169c0e0ac6d3dc1a9a3a14d9b3ea8ebf41d36325dfee39f122ef6674d64",
+            "score": 841818,
+            "answered": 10,
+            "solved": 10
+          },
+          {
+            "status": "ok",
+            "ms": 26202,
+            "outputDigest": "bafd621ec64043199a0188aa0c1c77da9b075561ef3bc52b5299ad3a3b1d4c12",
+            "digest": "8c3f0169c0e0ac6d3dc1a9a3a14d9b3ea8ebf41d36325dfee39f122ef6674d64",
+            "score": 841818,
+            "answered": 10,
+            "solved": 10
+          }
+        ]
+      },
+      {
+        "set": 11,
+        "status": "scored",
+        "officialScore": 834536,
+        "score": 834536,
+        "passed": true,
+        "answered": 10,
+        "deterministic": true,
+        "times": [
+          27930,
+          26246
+        ],
+        "lengths": [
+          18,
+          16,
+          17,
+          18,
+          17,
+          16,
+          18,
+          16,
+          18,
+          17
+        ],
+        "words": [
+          "R2 U' L B2 U' R D' R' L D F2 L2 F' L2 B' L2 D2 R2",
+          "U2 R D' L D' R2 F R U R' F2 R D2 F R' U'",
+          "U L' B D' L2 U' F2 R2 D2 R' U F' R' D' R2 D' L",
+          "D2 B' R' D2 R D' B' U' F2 R F2 U2 R' L2 F B L D",
+          "D F' B2 D B2 D' R2 U' F2 D2 L2 F' D B' D L F",
+          "D R2 F2 U2 B2 D F D2 B U' B2 U R B L B2",
+          "L B' F R' U' B2 F2 R2 F D2 R B' L U2 F U B R2",
+          "U2 L F2 R' B' D' R U' B2 U' B2 U' B2 U2 L D'",
+          "B F2 U2 B2 D2 L D2 U B' F' D B2 L2 F2 U' R F L2",
+          "U2 L2 U' F' L2 B' R2 U F B R2 B U2 F2 U F2 R2"
+        ],
+        "digest": "097b60064e141300a42a3fa067d9ff3c58b80a8088711e2e81bfcbe912cf2176",
+        "bytes": 103231,
+        "sizeBytes": 103231,
+        "attempts": [
+          {
+            "status": "ok",
+            "ms": 27930,
+            "outputDigest": "5e9685b93009d9d64192cdfe144a1d8e43d5872de8e43592302e2ba15198d274",
+            "digest": "097b60064e141300a42a3fa067d9ff3c58b80a8088711e2e81bfcbe912cf2176",
+            "score": 834536,
+            "answered": 10,
+            "solved": 10
+          },
+          {
+            "status": "ok",
+            "ms": 26246,
+            "outputDigest": "5e9685b93009d9d64192cdfe144a1d8e43d5872de8e43592302e2ba15198d274",
+            "digest": "097b60064e141300a42a3fa067d9ff3c58b80a8088711e2e81bfcbe912cf2176",
+            "score": 834536,
+            "answered": 10,
+            "solved": 10
+          }
+        ]
+      }
+    ],
+    "prefix": [
+      {
+        "set": 0,
+        "status": "scored",
+        "officialScore": 873631,
+        "score": 873631,
+        "passed": true,
+        "answered": 10,
+        "deterministic": true,
+        "times": [
+          32293,
+          32777
+        ],
+        "lengths": [
+          16,
+          17,
+          16,
+          18,
+          17,
+          18,
+          16,
+          16,
+          16,
+          16
+        ],
+        "words": [
+          "D' F L2 B' D' L' B' U' R2 B R2 D L2 D' F' D2",
+          "R U B D U2 B' D' B U D L2 B2 L F' B R U",
+          "R2 U R2 U2 D' R B U' R2 B' L2 B D2 L B D",
+          "L2 U2 B R' U2 L' D U2 R2 F B2 D B F D2 L U2 R2",
+          "L' B2 D F' B' L2 B2 R' F' U B' U2 F' L2 F2 D' B2",
+          "L2 U B2 D L2 R' B D' B R' B L F2 D2 R2 D F' D2",
+          "L' U2 B D L U' B' L2 B R' L U2 L F' B U2",
+          "U2 R2 B' F' R2 D L B R U' F2 R U L D U",
+          "L F D' L B' R' U R2 U2 R U2 F2 U B' L' D'",
+          "D' B' F2 U2 B' F' U L2 F U' F' D2 U2 L B R2"
+        ],
+        "digest": "ec4c23f9f1d708d75c581b9fde46bfd910a87730d3db62af70473ed2fcbc714c",
+        "bytes": 104640,
+        "sizeBytes": 104640,
+        "attempts": [
+          {
+            "status": "ok",
+            "ms": 32293,
+            "outputDigest": "a1de5e76bc7e80d3864c5b3ec11ac59017b7998e6f76b47118b8952f44938317",
+            "digest": "ec4c23f9f1d708d75c581b9fde46bfd910a87730d3db62af70473ed2fcbc714c",
+            "score": 873631,
+            "answered": 10,
+            "solved": 10
+          },
+          {
+            "status": "ok",
+            "ms": 32777,
+            "outputDigest": "a1de5e76bc7e80d3864c5b3ec11ac59017b7998e6f76b47118b8952f44938317",
+            "digest": "ec4c23f9f1d708d75c581b9fde46bfd910a87730d3db62af70473ed2fcbc714c",
+            "score": 873631,
+            "answered": 10,
+            "solved": 10
+          }
+        ]
+      },
+      {
+        "set": 1,
+        "status": "scored",
+        "officialScore": 837165,
+        "score": 837165,
+        "passed": true,
+        "answered": 10,
+        "deterministic": true,
+        "times": [
+          27955,
+          30066
+        ],
+        "lengths": [
+          16,
+          16,
+          16,
+          17,
+          18,
+          17,
+          16,
+          18,
+          16,
+          17
+        ],
+        "words": [
+          "U F' D2 L U2 D' F2 U' L' F L' R2 D2 B2 U2 D'",
+          "F' L' F R' D' F' D B U' L2 U D' B2 R2 B' D'",
+          "B2 U2 R' B2 F2 U2 R2 D' F D U L B R2 B L2",
+          "B2 D' B L' U B R2 U' L2 U' F' L' F D2 B' R2 U2",
+          "R2 L2 B2 U2 L B' D R F' U' F L2 F B' R2 B' D2 F",
+          "L' D' B D' B2 U2 R2 U' B' D R' U2 F L' F' R2 D'",
+          "L' D R' D R' B' D2 R B L' U' B' L D2 L2 F'",
+          "L F2 L' F2 U F' L2 B2 U' L2 D2 L' D' L' R D F D",
+          "B2 L2 D' R' B' U R L U' F2 L2 U' F2 L2 B' R'",
+          "F B D2 B D' L B2 D' B L2 B D2 B2 U2 R2 L B2"
+        ],
+        "digest": "50e750528a37291e0f3c07ab51b0f4cf00a87b6580bcabfc38d1a02b71837943",
+        "bytes": 104640,
+        "sizeBytes": 104640,
+        "attempts": [
+          {
+            "status": "ok",
+            "ms": 27955,
+            "outputDigest": "7aa658d39775ef2fabdb6d51d545fc1f7fedfa6c9a099bbd01941b7e761de94f",
+            "digest": "50e750528a37291e0f3c07ab51b0f4cf00a87b6580bcabfc38d1a02b71837943",
+            "score": 837165,
+            "answered": 10,
+            "solved": 10
+          },
+          {
+            "status": "ok",
+            "ms": 30066,
+            "outputDigest": "7aa658d39775ef2fabdb6d51d545fc1f7fedfa6c9a099bbd01941b7e761de94f",
+            "digest": "50e750528a37291e0f3c07ab51b0f4cf00a87b6580bcabfc38d1a02b71837943",
+            "score": 837165,
+            "answered": 10,
+            "solved": 10
+          }
+        ]
+      },
+      {
+        "set": 2,
+        "status": "scored",
+        "officialScore": 830991,
+        "score": 830991,
+        "passed": true,
+        "answered": 10,
+        "deterministic": true,
+        "times": [
+          27289,
+          25095
+        ],
+        "lengths": [
+          16,
+          16,
+          16,
+          17,
+          16,
+          16,
+          16,
+          19,
+          17,
+          16
+        ],
+        "words": [
+          "B L' F2 U' R D B' R D2 R2 D' R F2 B2 D2 R2",
+          "D' B2 R2 L' U2 R' F' R' L D' L' U' L2 U R2 U",
+          "L U2 F2 U2 F D2 F' D' B' R B D2 R' B' R2 B2",
+          "R' F R' U' D B L2 U' D' R B' D' L' B2 L2 U' R2",
+          "D' U' F2 D2 F U2 F2 D R2 U2 L D B' D2 B' U'",
+          "U' L2 R' D2 F' R F2 L' R' B2 U' D L F' R' B",
+          "D R U B2 L F' U B' R2 U2 R B2 L2 D' B' D2",
+          "B2 U2 B' L2 F' D2 R2 B2 R2 B' U' B R2 U R U2 R' D R2",
+          "B U2 R2 F' L2 B' L2 U' F' D L' D2 U B' L2 B L'",
+          "F2 U F2 L' R' D2 L D' R2 U2 L B2 L2 F' D U2"
+        ],
+        "digest": "07664b447050c348f4d7576166a9844f4f55ad678b60a5d653d703f93a7e0669",
+        "bytes": 104640,
+        "sizeBytes": 104640,
+        "attempts": [
+          {
+            "status": "ok",
+            "ms": 27289,
+            "outputDigest": "830cbb292ddef534c3d49a2c71feca0ed20a2269321afc1b884cab796a4ebf8d",
+            "digest": "07664b447050c348f4d7576166a9844f4f55ad678b60a5d653d703f93a7e0669",
+            "score": 830991,
+            "answered": 10,
+            "solved": 10
+          },
+          {
+            "status": "ok",
+            "ms": 25095,
+            "outputDigest": "830cbb292ddef534c3d49a2c71feca0ed20a2269321afc1b884cab796a4ebf8d",
+            "digest": "07664b447050c348f4d7576166a9844f4f55ad678b60a5d653d703f93a7e0669",
+            "score": 830991,
+            "answered": 10,
+            "solved": 10
+          }
+        ]
+      },
+      {
+        "set": 3,
+        "status": "scored",
+        "officialScore": 827024,
+        "score": 827024,
+        "passed": true,
+        "answered": 10,
+        "deterministic": true,
+        "times": [
+          33970,
+          32468
+        ],
+        "lengths": [
+          19,
+          17,
+          16,
+          17,
+          18,
+          16,
+          16,
+          16,
+          18,
+          18
+        ],
+        "words": [
+          "B' R2 D2 B' D2 F' L2 D2 B' R U2 B2 U F2 R' B' R' B' L",
+          "L' B2 R2 U' F2 U B2 U F U L B2 U2 R' L' D R2",
+          "R D' B2 D B L' F2 L2 B D F' U' L2 F U2 L",
+          "F' D' R U' L D B L D2 R2 F L2 U2 F U' L' F'",
+          "R F B' D' R2 F B' U D2 L' F2 D2 R' U2 F' R F2 U2",
+          "U' D B' R' F' B' L' D B L' B' R' L' D L2 U",
+          "L B L' D2 U2 L U2 L' R2 U' R D' R2 D2 U R",
+          "R D' L F2 L D' R' U B U2 R B2 L B2 R' F",
+          "D R2 U R2 L B' U F2 U2 B U L2 B2 D R2 L2 B2 D",
+          "L' D2 R2 B' R' U D R' F2 L2 D2 R2 L2 F R2 L' U2 R2"
+        ],
+        "digest": "29483807ff8ecf2803c5534ed613d06f021789d3f74c005c23d03fa9732c3e9d",
+        "bytes": 104640,
+        "sizeBytes": 104640,
+        "attempts": [
+          {
+            "status": "ok",
+            "ms": 33970,
+            "outputDigest": "54ef29ab4eeae46046c25ab36769293dcdd16a1f83d559d378b6bd11f82c2563",
+            "digest": "29483807ff8ecf2803c5534ed613d06f021789d3f74c005c23d03fa9732c3e9d",
+            "score": 827024,
+            "answered": 10,
+            "solved": 10
+          },
+          {
+            "status": "ok",
+            "ms": 32468,
+            "outputDigest": "54ef29ab4eeae46046c25ab36769293dcdd16a1f83d559d378b6bd11f82c2563",
+            "digest": "29483807ff8ecf2803c5534ed613d06f021789d3f74c005c23d03fa9732c3e9d",
+            "score": 827024,
+            "answered": 10,
+            "solved": 10
+          }
+        ]
+      },
+      {
+        "set": 4,
+        "status": "scored",
+        "officialScore": 807528,
+        "score": 807528,
+        "passed": true,
+        "answered": 10,
+        "deterministic": true,
+        "times": [
+          30048,
+          29556
+        ],
+        "lengths": [
+          18,
+          17,
+          15,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18
+        ],
+        "words": [
+          "U L2 U' D' L U' F D' R' B2 L2 F2 U2 L F D2 R L",
+          "D' L2 B2 F2 L' D2 F R L' F2 L2 D' U F U' L2 B",
+          "D B R2 F D2 R F2 R F B2 U2 D2 L2 U2 F",
+          "L' D' U2 F' D B2 U2 L2 B2 U R F2 U B U2 L D2 R2",
+          "B2 U F L B U R2 U' F L2 F L2 F' L' B' L' F' U2",
+          "R2 F R2 F L2 F2 L2 R2 F D' L B' R' U' B' R' F2 L",
+          "F2 D R B L2 F2 L2 U2 R D2 B' F D F' D2 B' U L'",
+          "B2 D R2 D2 U' L2 D2 L' D' U2 B2 D2 F R2 F U' B2 U'",
+          "R B D2 B R' D2 B2 R2 D' U2 F2 L' U' L2 U' F R F",
+          "B2 U F D R L F U D2 B2 D' L2 U' D2 B' D R F'"
+        ],
+        "digest": "980ac8736364f3236a832873999d19bc265d718c77b956f6d32a251a70bb39d0",
+        "bytes": 104640,
+        "sizeBytes": 104640,
+        "attempts": [
+          {
+            "status": "ok",
+            "ms": 30048,
+            "outputDigest": "84eef9ec653f15390ee438cdfdef90aa24106d4069f10dedc2f2fec818b437b8",
+            "digest": "980ac8736364f3236a832873999d19bc265d718c77b956f6d32a251a70bb39d0",
+            "score": 807528,
+            "answered": 10,
+            "solved": 10
+          },
+          {
+            "status": "ok",
+            "ms": 29556,
+            "outputDigest": "84eef9ec653f15390ee438cdfdef90aa24106d4069f10dedc2f2fec818b437b8",
+            "digest": "980ac8736364f3236a832873999d19bc265d718c77b956f6d32a251a70bb39d0",
+            "score": 807528,
+            "answered": 10,
+            "solved": 10
+          }
+        ]
+      },
+      {
+        "set": 5,
+        "status": "scored",
+        "officialScore": 819895,
+        "score": 819895,
+        "passed": true,
+        "answered": 10,
+        "deterministic": true,
+        "times": [
+          28396,
+          28418
+        ],
+        "lengths": [
+          16,
+          16,
+          18,
+          16,
+          17,
+          16,
+          18,
+          17,
+          16,
+          16
+        ],
+        "words": [
+          "R B' R2 F' L2 F' R2 F' U2 B L F' U F2 L2 F2",
+          "L F2 B2 L F' B' L' U D F U D' R2 L2 D2 B",
+          "F2 U B2 D2 L' D' R U2 D' B U2 F2 L' B2 U2 R D2 L'",
+          "U2 L2 F2 R' B2 D2 U L' R2 U' F2 U2 L F2 D U2",
+          "U R2 U2 R2 U R F D L B' F' D U' B2 L F2 R'",
+          "D' L2 F2 D2 R2 F D' F2 U' L B D2 U' R F2 L'",
+          "D F U' R U' F2 R2 D F2 U2 L2 R' U' B U2 B F D2",
+          "F' R D2 B' L' B' R2 U' L' F2 U2 B' L F2 B2 R' D2",
+          "D2 L' F' R U' B2 R' D2 B2 L' D' B2 R2 F' L' B'",
+          "B' U2 L2 B2 D' F2 D' F2 R' D F L' D' R' U' F'"
+        ],
+        "digest": "c09d831773ae4780c3d09e466de2a113fdcab7a46ad3d91f4ddf39a735643b38",
+        "bytes": 104640,
+        "sizeBytes": 104640,
+        "attempts": [
+          {
+            "status": "ok",
+            "ms": 28396,
+            "outputDigest": "e5fb0a658597ae44ef1c69f16cc891df8e62b33c6de0d6cb38a562f5d5aa336d",
+            "digest": "c09d831773ae4780c3d09e466de2a113fdcab7a46ad3d91f4ddf39a735643b38",
+            "score": 819895,
+            "answered": 10,
+            "solved": 10
+          },
+          {
+            "status": "ok",
+            "ms": 28418,
+            "outputDigest": "e5fb0a658597ae44ef1c69f16cc891df8e62b33c6de0d6cb38a562f5d5aa336d",
+            "digest": "c09d831773ae4780c3d09e466de2a113fdcab7a46ad3d91f4ddf39a735643b38",
+            "score": 819895,
+            "answered": 10,
+            "solved": 10
+          }
+        ]
+      },
+      {
+        "set": 6,
+        "status": "scored",
+        "officialScore": 827468,
+        "score": 827468,
+        "passed": true,
+        "answered": 10,
+        "deterministic": true,
+        "times": [
+          27832,
+          25782
+        ],
+        "lengths": [
+          17,
+          18,
+          18,
+          18,
+          17,
+          18,
+          17,
+          17,
+          17,
+          18
+        ],
+        "words": [
+          "U2 F' R L2 B U2 B2 D' B U B' R' B2 R' U' B2 L2",
+          "D B' R2 B' L2 U2 B' F L2 D' L2 R2 D L2 D2 R B' R",
+          "D' F' D' R' U R D' L' B2 U L2 D2 L2 U D2 F' D R'",
+          "R' U R B' U2 D2 F D2 L U' L' D2 R2 U2 R U2 F2 L2",
+          "F L F2 R2 D L2 U' B2 F2 D F' D2 L2 D' B R' U",
+          "R2 B' R' L' D2 R' B' L F2 D2 B2 U' D' B U L' U L",
+          "B2 D L2 R' D U R D B2 U F2 D' L F U' L' U2",
+          "U' F' B2 R F R2 L D' L U2 R2 F2 U2 B2 L F D'",
+          "D L2 B2 D U2 B' R2 D F D2 R F U2 B L F2 U",
+          "B2 U2 D' R B' U2 R U D' R2 U F2 D' R' F' U2 D' F'"
+        ],
+        "digest": "15c05d2a4100e1a36a9cacbab06a3c7736cc75170b6cebf68ea8c1ac0ca7c884",
+        "bytes": 104640,
+        "sizeBytes": 104640,
+        "attempts": [
+          {
+            "status": "ok",
+            "ms": 27832,
+            "outputDigest": "f63ab0ed039e45c8fb46a3ce6a0c2e81c5d342cf1fd2e33f35d7fd8977c67f4b",
+            "digest": "15c05d2a4100e1a36a9cacbab06a3c7736cc75170b6cebf68ea8c1ac0ca7c884",
+            "score": 827468,
+            "answered": 10,
+            "solved": 10
+          },
+          {
+            "status": "ok",
+            "ms": 25782,
+            "outputDigest": "f63ab0ed039e45c8fb46a3ce6a0c2e81c5d342cf1fd2e33f35d7fd8977c67f4b",
+            "digest": "15c05d2a4100e1a36a9cacbab06a3c7736cc75170b6cebf68ea8c1ac0ca7c884",
+            "score": 827468,
+            "answered": 10,
+            "solved": 10
+          }
+        ]
+      },
+      {
+        "set": 7,
+        "status": "scored",
+        "officialScore": 827504,
+        "score": 827504,
+        "passed": true,
+        "answered": 10,
+        "deterministic": true,
+        "times": [
+          32999,
+          33243
+        ],
+        "lengths": [
+          17,
+          17,
+          17,
+          16,
+          16,
+          17,
+          18,
+          18,
+          19,
+          18
+        ],
+        "words": [
+          "D' B2 R2 D2 F2 R2 B D2 L' B R2 B F' D' L2 U' B'",
+          "L2 D' F' B D F2 U' R2 D2 B' R2 F2 B' D F2 R2 L2",
+          "F' D F D' R U2 D B R' L2 D' F' U R B2 R2 L'",
+          "F2 U L' F' D2 L2 D' R2 B' R B2 U R' L2 D2 B2",
+          "F2 U L2 F2 L2 D2 F2 L' B L2 F2 L2 F R' D U'",
+          "R B' F' L U F' D R2 D' F2 D2 B D B' L2 U' D'",
+          "D F' L' B R B' D R B L2 F R2 B' R' B D' F B'",
+          "D2 R U' F2 U D2 R2 F R U' L R2 D2 R2 U2 B U L2",
+          "R F2 D B R F' D' R L2 B2 U D' L' U2 R2 L F2 L F2",
+          "D2 F B2 U B' R2 L' U2 R B U L2 U2 D B2 L D2 B"
+        ],
+        "digest": "c98c11fa1432c2c8c4857b874560380b1f5e18dfc190b72501146db8bab497ce",
+        "bytes": 104640,
+        "sizeBytes": 104640,
+        "attempts": [
+          {
+            "status": "ok",
+            "ms": 32999,
+            "outputDigest": "efdfeb127c28d56500ee466dc1c953ffeb7c5692970063649babc37570a24927",
+            "digest": "c98c11fa1432c2c8c4857b874560380b1f5e18dfc190b72501146db8bab497ce",
+            "score": 827504,
+            "answered": 10,
+            "solved": 10
+          },
+          {
+            "status": "ok",
+            "ms": 33243,
+            "outputDigest": "efdfeb127c28d56500ee466dc1c953ffeb7c5692970063649babc37570a24927",
+            "digest": "c98c11fa1432c2c8c4857b874560380b1f5e18dfc190b72501146db8bab497ce",
+            "score": 827504,
+            "answered": 10,
+            "solved": 10
+          }
+        ]
+      },
+      {
+        "set": 8,
+        "status": "scored",
+        "officialScore": 838199,
+        "score": 838199,
+        "passed": true,
+        "answered": 10,
+        "deterministic": true,
+        "times": [
+          27931,
+          27960
+        ],
+        "lengths": [
+          17,
+          18,
+          16,
+          17,
+          16,
+          17,
+          16,
+          18,
+          17,
+          16
+        ],
+        "words": [
+          "D F L2 F B2 L' B' L B' D2 F R2 U2 D' B2 L2 D'",
+          "L' F' L2 U' B2 L' U B U D' F2 R2 U' B2 R2 U' F2 R",
+          "L2 F' R' F2 L' U R' L B2 U' L2 B' L' U2 B2 U2",
+          "R2 F' R L' F' L2 U' L D' F2 R L B2 U2 B' R2 U2",
+          "R' D' L D' B D' U' R2 U R2 F B' D' B' R2 D2",
+          "F2 B2 D' L U2 L2 F' R B' U' B2 R2 L' U2 R D2 B",
+          "D B U' D' B' U' B R2 D F2 B R F U L' R2",
+          "R' B F2 R2 D2 L2 R2 B F2 R D' R U B' D B2 L' F2",
+          "L2 F' U2 R2 B2 R2 D L2 D' B2 U' F2 L F' U2 L2 R2",
+          "D2 F2 L2 D' L' F2 L2 U' B' R' F R2 L2 U2 L' D2"
+        ],
+        "digest": "bbcfb11f7a525b93374c97def1a4db7339ebb27b3818c01e3d60fb2f1f1b4c46",
+        "bytes": 104640,
+        "sizeBytes": 104640,
+        "attempts": [
+          {
+            "status": "ok",
+            "ms": 27931,
+            "outputDigest": "008f3a6012b624e8fae1b2d1f6c33d0032d7b0d84a4fb7de15bd0444c2ff7640",
+            "digest": "bbcfb11f7a525b93374c97def1a4db7339ebb27b3818c01e3d60fb2f1f1b4c46",
+            "score": 838199,
+            "answered": 10,
+            "solved": 10
+          },
+          {
+            "status": "ok",
+            "ms": 27960,
+            "outputDigest": "008f3a6012b624e8fae1b2d1f6c33d0032d7b0d84a4fb7de15bd0444c2ff7640",
+            "digest": "bbcfb11f7a525b93374c97def1a4db7339ebb27b3818c01e3d60fb2f1f1b4c46",
+            "score": 838199,
+            "answered": 10,
+            "solved": 10
+          }
+        ]
+      },
+      {
+        "set": 9,
+        "status": "scored",
+        "officialScore": 833128,
+        "score": 833128,
+        "passed": true,
+        "answered": 10,
+        "deterministic": true,
+        "times": [
+          33129,
+          32499
+        ],
+        "lengths": [
+          18,
+          18,
+          17,
+          16,
+          16,
+          19,
+          16,
+          17,
+          16,
+          16
+        ],
+        "words": [
+          "U2 L D L2 F2 U' L U2 D2 R2 U F D F' D' R D B'",
+          "R U2 L2 R2 B R2 F' L U B D' F' U' B2 L2 F' L2 R'",
+          "D' L' B' D' R' D' F' U' B L' R2 D2 B' D2 L2 F L",
+          "F2 R B' R2 B' R' U F2 R' L' U2 B2 R' D L2 D",
+          "B2 L R2 U' R2 F U' R' F D2 R D F' L' U2 F2",
+          "L U' R2 F2 B D' F' U R F' B' U2 L2 U2 F R2 F' U2 R2",
+          "R' L2 D2 B2 U B' U' L F' R2 B F' U R B2 F2",
+          "F' L B2 L D2 L' U' B F2 L2 U R' B' D2 U2 B2 D",
+          "D2 B2 L U' F2 D2 L' D B' D L R2 U2 D2 F2 B",
+          "F' L2 B' D F D B2 R D B2 D2 B2 U' L2 B L"
+        ],
+        "digest": "446051a53d9d26f47808bce8f0e6cf31b4cd973246bfb579efeb1717e6b31e51",
+        "bytes": 104640,
+        "sizeBytes": 104640,
+        "attempts": [
+          {
+            "status": "ok",
+            "ms": 33129,
+            "outputDigest": "816099e987695f30e2f31d4b22c548b608d733b55b0104888c06347d8d75437b",
+            "digest": "446051a53d9d26f47808bce8f0e6cf31b4cd973246bfb579efeb1717e6b31e51",
+            "score": 833128,
+            "answered": 10,
+            "solved": 10
+          },
+          {
+            "status": "ok",
+            "ms": 32499,
+            "outputDigest": "816099e987695f30e2f31d4b22c548b608d733b55b0104888c06347d8d75437b",
+            "digest": "446051a53d9d26f47808bce8f0e6cf31b4cd973246bfb579efeb1717e6b31e51",
+            "score": 833128,
+            "answered": 10,
+            "solved": 10
+          }
+        ]
+      },
+      {
+        "set": 10,
+        "status": "scored",
+        "officialScore": 841818,
+        "score": 841818,
+        "passed": true,
+        "answered": 10,
+        "deterministic": true,
+        "times": [
+          29660,
+          30193
+        ],
+        "lengths": [
+          17,
+          16,
+          18,
+          18,
+          17,
+          18,
+          16,
+          17,
+          15,
+          17
+        ],
+        "words": [
+          "D L U2 F L2 D B L2 U2 D L' D2 B' U2 B2 D2 U'",
+          "F2 R U2 L2 F' L D' R' B2 U R2 D2 R' L2 B' D'",
+          "F' R' B' D' L B' F2 D2 R2 L' D2 B2 D' B F' R' D R'",
+          "R2 U2 R F2 D' F B L D L' U2 L2 D2 B2 D2 F U2 L'",
+          "L2 B2 D2 L R' U' R' F' U2 L2 F' D2 F2 L' B2 U R",
+          "B2 U2 L2 B' R U2 F2 L2 U' B' D' B' L2 D L F' R' U'",
+          "R2 F' D' B' D2 L B' R2 L F2 L D F2 L' B D2",
+          "L F2 L B' L2 D2 U' B2 L2 U2 R B D' R U B L'",
+          "U2 B U R2 D U2 L F L2 D L' D' L' D' L'",
+          "D F2 L2 D' U F' U R2 B D B' R D' F' L B2 L2"
+        ],
+        "digest": "8c3f0169c0e0ac6d3dc1a9a3a14d9b3ea8ebf41d36325dfee39f122ef6674d64",
+        "bytes": 104640,
+        "sizeBytes": 104640,
+        "attempts": [
+          {
+            "status": "ok",
+            "ms": 29660,
+            "outputDigest": "bafd621ec64043199a0188aa0c1c77da9b075561ef3bc52b5299ad3a3b1d4c12",
+            "digest": "8c3f0169c0e0ac6d3dc1a9a3a14d9b3ea8ebf41d36325dfee39f122ef6674d64",
+            "score": 841818,
+            "answered": 10,
+            "solved": 10
+          },
+          {
+            "status": "ok",
+            "ms": 30193,
+            "outputDigest": "bafd621ec64043199a0188aa0c1c77da9b075561ef3bc52b5299ad3a3b1d4c12",
+            "digest": "8c3f0169c0e0ac6d3dc1a9a3a14d9b3ea8ebf41d36325dfee39f122ef6674d64",
+            "score": 841818,
+            "answered": 10,
+            "solved": 10
+          }
+        ]
+      },
+      {
+        "set": 11,
+        "status": "scored",
+        "officialScore": 834536,
+        "score": 834536,
+        "passed": true,
+        "answered": 10,
+        "deterministic": true,
+        "times": [
+          29221,
+          29762
+        ],
+        "lengths": [
+          18,
+          16,
+          17,
+          18,
+          17,
+          16,
+          18,
+          16,
+          18,
+          17
+        ],
+        "words": [
+          "R2 U' L B2 U' R D' R' L D F2 L2 F' L2 B' L2 D2 R2",
+          "U2 R D' L D' R2 F R U R' F2 R D2 F R' U'",
+          "U L' B D' L2 U' F2 R2 D2 R' U F' R' D' R2 D' L",
+          "D2 B' R' D2 R D' B' U' F2 R F2 U2 R' L2 F B L D",
+          "D F' B2 D B2 D' R2 U' F2 D2 L2 F' D B' D L F",
+          "D R2 F2 U2 B2 D F D2 B U' B2 U R B L B2",
+          "L B' F R' U' B2 F2 R2 F D2 R B' L U2 F U B R2",
+          "U2 L F2 R' B' D' R U' B2 U' B2 U' B2 U2 L D'",
+          "B F2 U2 B2 D2 L D2 U B' F' D B2 L2 F2 U' R F L2",
+          "U2 L2 U' F' L2 B' R2 U F B R2 B U2 F2 U F2 R2"
+        ],
+        "digest": "097b60064e141300a42a3fa067d9ff3c58b80a8088711e2e81bfcbe912cf2176",
+        "bytes": 104640,
+        "sizeBytes": 104640,
+        "attempts": [
+          {
+            "status": "ok",
+            "ms": 29221,
+            "outputDigest": "5e9685b93009d9d64192cdfe144a1d8e43d5872de8e43592302e2ba15198d274",
+            "digest": "097b60064e141300a42a3fa067d9ff3c58b80a8088711e2e81bfcbe912cf2176",
+            "score": 834536,
+            "answered": 10,
+            "solved": 10
+          },
+          {
+            "status": "ok",
+            "ms": 29762,
+            "outputDigest": "5e9685b93009d9d64192cdfe144a1d8e43d5872de8e43592302e2ba15198d274",
+            "digest": "097b60064e141300a42a3fa067d9ff3c58b80a8088711e2e81bfcbe912cf2176",
+            "score": 834536,
+            "answered": 10,
+            "solved": 10
+          }
+        ]
+      }
+    ],
+    "joins": [
+      {
+        "set": 0,
+        "status": "scored",
+        "officialScore": 873631,
+        "score": 873631,
+        "passed": true,
+        "answered": 10,
+        "deterministic": true,
+        "times": [
+          33672,
+          32187
+        ],
+        "lengths": [
+          16,
+          17,
+          16,
+          18,
+          17,
+          18,
+          16,
+          16,
+          16,
+          16
+        ],
+        "words": [
+          "D' F L2 B' D' L' B' U' R2 B R2 D L2 D' F' D2",
+          "R U B D U2 B' D' B U D L2 B2 L F' B R U",
+          "R2 U R2 U2 D' R B U' R2 B' L2 B D2 L B D",
+          "L2 U2 B R' U2 L' D U2 R2 F B2 D B F D2 L U2 R2",
+          "L' B2 D F' B' L2 B2 R' F' U B' U2 F' L2 F2 D' B2",
+          "L2 U B2 D L2 R' B D' B R' B L F2 D2 R2 D F' D2",
+          "L' U2 B D L U' B' L2 B R' L U2 L F' B U2",
+          "U2 R2 B' F' R2 D L B R U' F2 R U L D U",
+          "L F D' L B' R' U R2 U2 R U2 F2 U B' L' D'",
+          "D' B' F2 U2 B' F' U L2 F U' F' D2 U2 L B R2"
+        ],
+        "digest": "ec4c23f9f1d708d75c581b9fde46bfd910a87730d3db62af70473ed2fcbc714c",
+        "bytes": 106937,
+        "sizeBytes": 106937,
+        "attempts": [
+          {
+            "status": "ok",
+            "ms": 33672,
+            "outputDigest": "a1de5e76bc7e80d3864c5b3ec11ac59017b7998e6f76b47118b8952f44938317",
+            "digest": "ec4c23f9f1d708d75c581b9fde46bfd910a87730d3db62af70473ed2fcbc714c",
+            "score": 873631,
+            "answered": 10,
+            "solved": 10
+          },
+          {
+            "status": "ok",
+            "ms": 32187,
+            "outputDigest": "a1de5e76bc7e80d3864c5b3ec11ac59017b7998e6f76b47118b8952f44938317",
+            "digest": "ec4c23f9f1d708d75c581b9fde46bfd910a87730d3db62af70473ed2fcbc714c",
+            "score": 873631,
+            "answered": 10,
+            "solved": 10
+          }
+        ]
+      },
+      {
+        "set": 1,
+        "status": "scored",
+        "officialScore": 844820,
+        "score": 844820,
+        "passed": true,
+        "answered": 10,
+        "deterministic": true,
+        "times": [
+          31299,
+          30917
+        ],
+        "lengths": [
+          16,
+          16,
+          16,
+          17,
+          18,
+          17,
+          16,
+          17,
+          16,
+          17
+        ],
+        "words": [
+          "U F' D2 L U2 D' F2 U' L' F L' R2 D2 B2 U2 D'",
+          "F' L' F R' D' F' D B U' L2 U D' B2 R2 B' D'",
+          "B2 U2 R' B2 F2 U2 R2 D' F D U L B R2 B L2",
+          "B2 D' B L' U B R2 U' L2 U' F' L' F D2 B' R2 U2",
+          "R2 L2 B2 U2 L B' D R F' U' F L2 F B' R2 B' D2 F",
+          "L' D' B D' B2 U2 R2 U' B' D R' U2 F L' F' R2 D'",
+          "L' D R' D R' B' D2 R B L' U' B' L D2 L2 F'",
+          "R2 D R' L' B D2 F' D' R' D2 F2 R' U F D2 B' L'",
+          "B2 L2 D' R' B' U R L U' F2 L2 U' F2 L2 B' R'",
+          "F B D2 B D' L B2 D' B L2 B D2 B2 U2 R2 L B2"
+        ],
+        "digest": "e76809b9c7ebb1dbe8365b1229b5e4bb6b5ca4c47c9aeba7a10ebc68c03a26a3",
+        "bytes": 106937,
+        "sizeBytes": 106937,
+        "attempts": [
+          {
+            "status": "ok",
+            "ms": 31299,
+            "outputDigest": "63158e1578d886584632daa10592937c5527d3079c7ed69b4604c5c8a55a933b",
+            "digest": "e76809b9c7ebb1dbe8365b1229b5e4bb6b5ca4c47c9aeba7a10ebc68c03a26a3",
+            "score": 844820,
+            "answered": 10,
+            "solved": 10
+          },
+          {
+            "status": "ok",
+            "ms": 30917,
+            "outputDigest": "63158e1578d886584632daa10592937c5527d3079c7ed69b4604c5c8a55a933b",
+            "digest": "e76809b9c7ebb1dbe8365b1229b5e4bb6b5ca4c47c9aeba7a10ebc68c03a26a3",
+            "score": 844820,
+            "answered": 10,
+            "solved": 10
+          }
+        ]
+      },
+      {
+        "set": 2,
+        "status": "scored",
+        "officialScore": 836686,
+        "score": 836686,
+        "passed": true,
+        "answered": 10,
+        "deterministic": true,
+        "times": [
+          25042,
+          27379
+        ],
+        "lengths": [
+          16,
+          16,
+          16,
+          17,
+          16,
+          16,
+          16,
+          18,
+          17,
+          16
+        ],
+        "words": [
+          "B L' F2 U' R D B' R D2 R2 D' R F2 B2 D2 R2",
+          "D' B2 R2 L' U2 R' F' R' L D' L' U' L2 U R2 U",
+          "L U2 F2 U2 F D2 F' D' B' R B D2 R' B' R2 B2",
+          "R' F R' U' D B L2 U' D' R B' D' L' B2 L2 U' R2",
+          "D' U' F2 D2 F U2 F2 D R2 U2 L D B' D2 B' U'",
+          "U' L2 R' D2 F' R F2 L' R' B2 U' D L F' R' B",
+          "D R U B2 L F' U B' R2 U2 R B2 L2 D' B' D2",
+          "D L2 D' B L2 F B D B D2 R U2 R B2 D B2 D2 F",
+          "B U2 R2 F' L2 B' L2 U' F' D L' D2 U B' L2 B L'",
+          "F2 U F2 L' R' D2 L D' R2 U2 L B2 L2 F' D U2"
+        ],
+        "digest": "0ab41a0a1f9f2649362e0fec1afb9e31c5bc5b9951796c9b28dd12723cacdf79",
+        "bytes": 106937,
+        "sizeBytes": 106937,
+        "attempts": [
+          {
+            "status": "ok",
+            "ms": 25042,
+            "outputDigest": "1d0768c1ac662062485f04745eb7bfa8cb0df27b2ab0ae562ce503f6995214de",
+            "digest": "0ab41a0a1f9f2649362e0fec1afb9e31c5bc5b9951796c9b28dd12723cacdf79",
+            "score": 836686,
+            "answered": 10,
+            "solved": 10
+          },
+          {
+            "status": "ok",
+            "ms": 27379,
+            "outputDigest": "1d0768c1ac662062485f04745eb7bfa8cb0df27b2ab0ae562ce503f6995214de",
+            "digest": "0ab41a0a1f9f2649362e0fec1afb9e31c5bc5b9951796c9b28dd12723cacdf79",
+            "score": 836686,
+            "answered": 10,
+            "solved": 10
+          }
+        ]
+      },
+      {
+        "set": 3,
+        "status": "scored",
+        "officialScore": 833752,
+        "score": 833752,
+        "passed": true,
+        "answered": 10,
+        "deterministic": true,
+        "times": [
+          33645,
+          37730
+        ],
+        "lengths": [
+          19,
+          17,
+          16,
+          17,
+          18,
+          16,
+          16,
+          16,
+          17,
+          18
+        ],
+        "words": [
+          "B' R2 D2 B' D2 F' L2 D2 B' R U2 B2 U F2 R' B' R' B' L",
+          "L' B2 R2 U' F2 U B2 U F U L B2 U2 R' L' D R2",
+          "R D' B2 D B L' F2 L2 B D F' U' L2 F U2 L",
+          "F' D' R U' L D B L D2 R2 F L2 U2 F U' L' F'",
+          "R F B' D' R2 F B' U D2 L' F2 D2 R' U2 F' R F2 U2",
+          "U' D B' R' F' B' L' D B L' B' R' L' D L2 U",
+          "L B L' D2 U2 L U2 L' R2 U' R D' R2 D2 U R",
+          "R D' L F2 L D' R' U B U2 R B2 L B2 R' F",
+          "L D2 L2 R' U' B2 L2 B U L2 U R2 F D' R' L' D",
+          "L' D2 R2 B' R' U D R' F2 L2 D2 R2 L2 F R2 L' U2 R2"
+        ],
+        "digest": "6bede6e8fe31c044a6de2d4121728aea937ca43c9df15a805fe2a35c8f18ccfb",
+        "bytes": 106937,
+        "sizeBytes": 106937,
+        "attempts": [
+          {
+            "status": "ok",
+            "ms": 33645,
+            "outputDigest": "24867715941deb78af571fd463fde545f355902790c4a82eee0824ce8fb11216",
+            "digest": "6bede6e8fe31c044a6de2d4121728aea937ca43c9df15a805fe2a35c8f18ccfb",
+            "score": 833752,
+            "answered": 10,
+            "solved": 10
+          },
+          {
+            "status": "ok",
+            "ms": 37730,
+            "outputDigest": "24867715941deb78af571fd463fde545f355902790c4a82eee0824ce8fb11216",
+            "digest": "6bede6e8fe31c044a6de2d4121728aea937ca43c9df15a805fe2a35c8f18ccfb",
+            "score": 833752,
+            "answered": 10,
+            "solved": 10
+          }
+        ]
+      },
+      {
+        "set": 4,
+        "status": "scored",
+        "officialScore": 814256,
+        "score": 814256,
+        "passed": true,
+        "answered": 10,
+        "deterministic": true,
+        "times": [
+          32006,
+          31508
+        ],
+        "lengths": [
+          18,
+          17,
+          15,
+          18,
+          18,
+          17,
+          18,
+          18,
+          18,
+          18
+        ],
+        "words": [
+          "U L2 U' D' L U' F D' R' B2 L2 F2 U2 L F D2 R L",
+          "D' L2 B2 F2 L' D2 F R L' F2 L2 D' U F U' L2 B",
+          "D B R2 F D2 R F2 R F B2 U2 D2 L2 U2 F",
+          "L' D' U2 F' D B2 U2 L2 B2 U R F2 U B U2 L D2 R2",
+          "B2 U F L B U R2 U' F L2 F L2 F' L' B' L' F' U2",
+          "F R2 F2 U' L B2 U2 L' U F' R2 L' U2 R D' B U'",
+          "F2 D R B L2 F2 L2 U2 R D2 B' F D F' D2 B' U L'",
+          "B2 D R2 D2 U' L2 D2 L' D' U2 B2 D2 F R2 F U' B2 U'",
+          "R B D2 B R' D2 B2 R2 D' U2 F2 L' U' L2 U' F R F",
+          "B2 U F D R L F U D2 B2 D' L2 U' D2 B' D R F'"
+        ],
+        "digest": "28abf6f1dfbdb08678c31119be435c7909a68471f320aa39d69f14d52d1ed126",
+        "bytes": 106937,
+        "sizeBytes": 106937,
+        "attempts": [
+          {
+            "status": "ok",
+            "ms": 32006,
+            "outputDigest": "d44c6f9cf96ccddd4dad44611bc1ff88d7281ee8f334a3bc2a3e414cd4f6f8cf",
+            "digest": "28abf6f1dfbdb08678c31119be435c7909a68471f320aa39d69f14d52d1ed126",
+            "score": 814256,
+            "answered": 10,
+            "solved": 10
+          },
+          {
+            "status": "ok",
+            "ms": 31508,
+            "outputDigest": "d44c6f9cf96ccddd4dad44611bc1ff88d7281ee8f334a3bc2a3e414cd4f6f8cf",
+            "digest": "28abf6f1dfbdb08678c31119be435c7909a68471f320aa39d69f14d52d1ed126",
+            "score": 814256,
+            "answered": 10,
+            "solved": 10
+          }
+        ]
+      },
+      {
+        "set": 5,
+        "status": "scored",
+        "officialScore": 819895,
+        "score": 819895,
+        "passed": true,
+        "answered": 10,
+        "deterministic": true,
+        "times": [
+          29365,
+          28663
+        ],
+        "lengths": [
+          16,
+          16,
+          18,
+          16,
+          17,
+          16,
+          18,
+          17,
+          16,
+          16
+        ],
+        "words": [
+          "R B' R2 F' L2 F' R2 F' U2 B L F' U F2 L2 F2",
+          "L F2 B2 L F' B' L' U D F U D' R2 L2 D2 B",
+          "F2 U B2 D2 L' D' R U2 D' B U2 F2 L' B2 U2 R D2 L'",
+          "U2 L2 F2 R' B2 D2 U L' R2 U' F2 U2 L F2 D U2",
+          "U R2 U2 R2 U R F D L B' F' D U' B2 L F2 R'",
+          "D' L2 F2 D2 R2 F D' F2 U' L B D2 U' R F2 L'",
+          "D F U' R U' F2 R2 D F2 U2 L2 R' U' B U2 B F D2",
+          "F' R D2 B' L' B' R2 U' L' F2 U2 B' L F2 B2 R' D2",
+          "D2 L' F' R U' B2 R' D2 B2 L' D' B2 R2 F' L' B'",
+          "B' U2 L2 B2 D' F2 D' F2 R' D F L' D' R' U' F'"
+        ],
+        "digest": "c09d831773ae4780c3d09e466de2a113fdcab7a46ad3d91f4ddf39a735643b38",
+        "bytes": 106937,
+        "sizeBytes": 106937,
+        "attempts": [
+          {
+            "status": "ok",
+            "ms": 29365,
+            "outputDigest": "e5fb0a658597ae44ef1c69f16cc891df8e62b33c6de0d6cb38a562f5d5aa336d",
+            "digest": "c09d831773ae4780c3d09e466de2a113fdcab7a46ad3d91f4ddf39a735643b38",
+            "score": 819895,
+            "answered": 10,
+            "solved": 10
+          },
+          {
+            "status": "ok",
+            "ms": 28663,
+            "outputDigest": "e5fb0a658597ae44ef1c69f16cc891df8e62b33c6de0d6cb38a562f5d5aa336d",
+            "digest": "c09d831773ae4780c3d09e466de2a113fdcab7a46ad3d91f4ddf39a735643b38",
+            "score": 819895,
+            "answered": 10,
+            "solved": 10
+          }
+        ]
+      },
+      {
+        "set": 6,
+        "status": "scored",
+        "officialScore": 827468,
+        "score": 827468,
+        "passed": true,
+        "answered": 10,
+        "deterministic": true,
+        "times": [
+          30746,
+          30641
+        ],
+        "lengths": [
+          17,
+          18,
+          18,
+          18,
+          17,
+          18,
+          17,
+          17,
+          17,
+          18
+        ],
+        "words": [
+          "U2 F' R L2 B U2 B2 D' B U B' R' B2 R' U' B2 L2",
+          "D B' R2 B' L2 U2 B' F L2 D' L2 R2 D L2 D2 R B' R",
+          "D' F' D' R' U R D' L' B2 U L2 D2 L2 U D2 F' D R'",
+          "R' U R B' U2 D2 F D2 L U' L' D2 R2 U2 R U2 F2 L2",
+          "F L F2 R2 D L2 U' B2 F2 D F' D2 L2 D' B R' U",
+          "R2 B' R' L' D2 R' B' L F2 D2 B2 U' D' B U L' U L",
+          "B2 D L2 R' D U R D B2 U F2 D' L F U' L' U2",
+          "U' F' B2 R F R2 L D' L U2 R2 F2 U2 B2 L F D'",
+          "D L2 B2 D U2 B' R2 D F D2 R F U2 B L F2 U",
+          "B2 U2 D' R B' U2 R U D' R2 U F2 D' R' F' U2 D' F'"
+        ],
+        "digest": "15c05d2a4100e1a36a9cacbab06a3c7736cc75170b6cebf68ea8c1ac0ca7c884",
+        "bytes": 106937,
+        "sizeBytes": 106937,
+        "attempts": [
+          {
+            "status": "ok",
+            "ms": 30746,
+            "outputDigest": "f63ab0ed039e45c8fb46a3ce6a0c2e81c5d342cf1fd2e33f35d7fd8977c67f4b",
+            "digest": "15c05d2a4100e1a36a9cacbab06a3c7736cc75170b6cebf68ea8c1ac0ca7c884",
+            "score": 827468,
+            "answered": 10,
+            "solved": 10
+          },
+          {
+            "status": "ok",
+            "ms": 30641,
+            "outputDigest": "f63ab0ed039e45c8fb46a3ce6a0c2e81c5d342cf1fd2e33f35d7fd8977c67f4b",
+            "digest": "15c05d2a4100e1a36a9cacbab06a3c7736cc75170b6cebf68ea8c1ac0ca7c884",
+            "score": 827468,
+            "answered": 10,
+            "solved": 10
+          }
+        ]
+      },
+      {
+        "set": 7,
+        "status": "scored",
+        "officialScore": 827504,
+        "score": 827504,
+        "passed": true,
+        "answered": 10,
+        "deterministic": true,
+        "times": [
+          34088,
+          34030
+        ],
+        "lengths": [
+          17,
+          17,
+          17,
+          16,
+          16,
+          17,
+          18,
+          18,
+          19,
+          18
+        ],
+        "words": [
+          "D' B2 R2 D2 F2 R2 B D2 L' B R2 B F' D' L2 U' B'",
+          "L2 D' F' B D F2 U' R2 D2 B' R2 F2 B' D F2 R2 L2",
+          "F' D F D' R U2 D B R' L2 D' F' U R B2 R2 L'",
+          "F2 U L' F' D2 L2 D' R2 B' R B2 U R' L2 D2 B2",
+          "F2 U L2 F2 L2 D2 F2 L' B L2 F2 L2 F R' D U'",
+          "R B' F' L U F' D R2 D' F2 D2 B D B' L2 U' D'",
+          "D F' L' B R B' D R B L2 F R2 B' R' B D' F B'",
+          "D2 R U' F2 U D2 R2 F R U' L R2 D2 R2 U2 B U L2",
+          "R F2 D B R F' D' R L2 B2 U D' L' U2 R2 L F2 L F2",
+          "D2 F B2 U B' R2 L' U2 R B U L2 U2 D B2 L D2 B"
+        ],
+        "digest": "c98c11fa1432c2c8c4857b874560380b1f5e18dfc190b72501146db8bab497ce",
+        "bytes": 106937,
+        "sizeBytes": 106937,
+        "attempts": [
+          {
+            "status": "ok",
+            "ms": 34088,
+            "outputDigest": "efdfeb127c28d56500ee466dc1c953ffeb7c5692970063649babc37570a24927",
+            "digest": "c98c11fa1432c2c8c4857b874560380b1f5e18dfc190b72501146db8bab497ce",
+            "score": 827504,
+            "answered": 10,
+            "solved": 10
+          },
+          {
+            "status": "ok",
+            "ms": 34030,
+            "outputDigest": "efdfeb127c28d56500ee466dc1c953ffeb7c5692970063649babc37570a24927",
+            "digest": "c98c11fa1432c2c8c4857b874560380b1f5e18dfc190b72501146db8bab497ce",
+            "score": 827504,
+            "answered": 10,
+            "solved": 10
+          }
+        ]
+      },
+      {
+        "set": 8,
+        "status": "scored",
+        "officialScore": 838199,
+        "score": 838199,
+        "passed": true,
+        "answered": 10,
+        "deterministic": true,
+        "times": [
+          30004,
+          30376
+        ],
+        "lengths": [
+          17,
+          18,
+          16,
+          17,
+          16,
+          17,
+          16,
+          18,
+          17,
+          16
+        ],
+        "words": [
+          "D F L2 F B2 L' B' L B' D2 F R2 U2 D' B2 L2 D'",
+          "L' F' L2 U' B2 L' U B U D' F2 R2 U' B2 R2 U' F2 R",
+          "L2 F' R' F2 L' U R' L B2 U' L2 B' L' U2 B2 U2",
+          "R2 F' R L' F' L2 U' L D' F2 R L B2 U2 B' R2 U2",
+          "R' D' L D' B D' U' R2 U R2 F B' D' B' R2 D2",
+          "F2 B2 D' L U2 L2 F' R B' U' B2 R2 L' U2 R D2 B",
+          "D B U' D' B' U' B R2 D F2 B R F U L' R2",
+          "R' B F2 R2 D2 L2 R2 B F2 R D' R U B' D B2 L' F2",
+          "L2 F' U2 R2 B2 R2 D L2 D' B2 U' F2 L F' U2 L2 R2",
+          "D2 F2 L2 D' L' F2 L2 U' B' R' F R2 L2 U2 L' D2"
+        ],
+        "digest": "bbcfb11f7a525b93374c97def1a4db7339ebb27b3818c01e3d60fb2f1f1b4c46",
+        "bytes": 106937,
+        "sizeBytes": 106937,
+        "attempts": [
+          {
+            "status": "ok",
+            "ms": 30004,
+            "outputDigest": "008f3a6012b624e8fae1b2d1f6c33d0032d7b0d84a4fb7de15bd0444c2ff7640",
+            "digest": "bbcfb11f7a525b93374c97def1a4db7339ebb27b3818c01e3d60fb2f1f1b4c46",
+            "score": 838199,
+            "answered": 10,
+            "solved": 10
+          },
+          {
+            "status": "ok",
+            "ms": 30376,
+            "outputDigest": "008f3a6012b624e8fae1b2d1f6c33d0032d7b0d84a4fb7de15bd0444c2ff7640",
+            "digest": "bbcfb11f7a525b93374c97def1a4db7339ebb27b3818c01e3d60fb2f1f1b4c46",
+            "score": 838199,
+            "answered": 10,
+            "solved": 10
+          }
+        ]
+      },
+      {
+        "set": 9,
+        "status": "scored",
+        "officialScore": 840122,
+        "score": 840122,
+        "passed": true,
+        "answered": 10,
+        "deterministic": true,
+        "times": [
+          36173,
+          36761
+        ],
+        "lengths": [
+          18,
+          18,
+          16,
+          16,
+          16,
+          19,
+          16,
+          17,
+          16,
+          16
+        ],
+        "words": [
+          "U2 L D L2 F2 U' L U2 D2 R2 U F D F' D' R D B'",
+          "R U2 L2 R2 B R2 F' L U B D' F' U' B2 L2 F' L2 R'",
+          "R' F2 D' F L F2 L' U' B L B R' L' D B2 L",
+          "F2 R B' R2 B' R' U F2 R' L' U2 B2 R' D L2 D",
+          "B2 L R2 U' R2 F U' R' F D2 R D F' L' U2 F2",
+          "L U' R2 F2 B D' F' U R F' B' U2 L2 U2 F R2 F' U2 R2",
+          "R' L2 D2 B2 U B' U' L F' R2 B F' U R B2 F2",
+          "F' L B2 L D2 L' U' B F2 L2 U R' B' D2 U2 B2 D",
+          "D2 B2 L U' F2 D2 L' D B' D L R2 U2 D2 F2 B",
+          "F' L2 B' D F D B2 R D B2 D2 B2 U' L2 B L"
+        ],
+        "digest": "5e58c1e2e3975cae636910ff635854322fbb781e822c2c0534fa89d95796fcc2",
+        "bytes": 106937,
+        "sizeBytes": 106937,
+        "attempts": [
+          {
+            "status": "ok",
+            "ms": 36173,
+            "outputDigest": "2ad19c68b1d867cdaaff976adf7d2c0554b485ed7d8c46b79f11f9f80f3b824d",
+            "digest": "5e58c1e2e3975cae636910ff635854322fbb781e822c2c0534fa89d95796fcc2",
+            "score": 840122,
+            "answered": 10,
+            "solved": 10
+          },
+          {
+            "status": "ok",
+            "ms": 36761,
+            "outputDigest": "2ad19c68b1d867cdaaff976adf7d2c0554b485ed7d8c46b79f11f9f80f3b824d",
+            "digest": "5e58c1e2e3975cae636910ff635854322fbb781e822c2c0534fa89d95796fcc2",
+            "score": 840122,
+            "answered": 10,
+            "solved": 10
+          }
+        ]
+      },
+      {
+        "set": 10,
+        "status": "scored",
+        "officialScore": 841818,
+        "score": 841818,
+        "passed": true,
+        "answered": 10,
+        "deterministic": true,
+        "times": [
+          31662,
+          30465
+        ],
+        "lengths": [
+          17,
+          16,
+          18,
+          18,
+          17,
+          18,
+          16,
+          17,
+          15,
+          17
+        ],
+        "words": [
+          "D L U2 F L2 D B L2 U2 D L' D2 B' U2 B2 D2 U'",
+          "F2 R U2 L2 F' L D' R' B2 U R2 D2 R' L2 B' D'",
+          "F' R' B' D' L B' F2 D2 R2 L' D2 B2 D' B F' R' D R'",
+          "R2 U2 R F2 D' F B L D L' U2 L2 D2 B2 D2 F U2 L'",
+          "L2 B2 D2 L R' U' R' F' U2 L2 F' D2 F2 L' B2 U R",
+          "B2 U2 L2 B' R U2 F2 L2 U' B' D' B' L2 D L F' R' U'",
+          "R2 F' D' B' D2 L B' R2 L F2 L D F2 L' B D2",
+          "L F2 L B' L2 D2 U' B2 L2 U2 R B D' R U B L'",
+          "U2 B U R2 D U2 L F L2 D L' D' L' D' L'",
+          "D F2 L2 D' U F' U R2 B D B' R D' F' L B2 L2"
+        ],
+        "digest": "8c3f0169c0e0ac6d3dc1a9a3a14d9b3ea8ebf41d36325dfee39f122ef6674d64",
+        "bytes": 106937,
+        "sizeBytes": 106937,
+        "attempts": [
+          {
+            "status": "ok",
+            "ms": 31662,
+            "outputDigest": "bafd621ec64043199a0188aa0c1c77da9b075561ef3bc52b5299ad3a3b1d4c12",
+            "digest": "8c3f0169c0e0ac6d3dc1a9a3a14d9b3ea8ebf41d36325dfee39f122ef6674d64",
+            "score": 841818,
+            "answered": 10,
+            "solved": 10
+          },
+          {
+            "status": "ok",
+            "ms": 30465,
+            "outputDigest": "bafd621ec64043199a0188aa0c1c77da9b075561ef3bc52b5299ad3a3b1d4c12",
+            "digest": "8c3f0169c0e0ac6d3dc1a9a3a14d9b3ea8ebf41d36325dfee39f122ef6674d64",
+            "score": 841818,
+            "answered": 10,
+            "solved": 10
+          }
+        ]
+      },
+      {
+        "set": 11,
+        "status": "scored",
+        "officialScore": 841265,
+        "score": 841265,
+        "passed": true,
+        "answered": 10,
+        "deterministic": true,
+        "times": [
+          31682,
+          29944
+        ],
+        "lengths": [
+          18,
+          16,
+          17,
+          18,
+          17,
+          16,
+          18,
+          16,
+          17,
+          17
+        ],
+        "words": [
+          "R2 U' L B2 U' R D' R' L D F2 L2 F' L2 B' L2 D2 R2",
+          "U2 R D' L D' R2 F R U R' F2 R D2 F R' U'",
+          "U L' B D' L2 U' F2 R2 D2 R' U F' R' D' R2 D' L",
+          "D2 B' R' D2 R D' B' U' F2 R F2 U2 R' L2 F B L D",
+          "D F' B2 D B2 D' R2 U' F2 D2 L2 F' D B' D L F",
+          "D R2 F2 U2 B2 D F D2 B U' B2 U R B L B2",
+          "L B' F R' U' B2 F2 R2 F D2 R B' L U2 F U B R2",
+          "U2 L F2 R' B' D' R U' B2 U' B2 U' B2 U2 L D'",
+          "F' R' B' F2 D2 R2 D B' U2 L D B' L2 U' B L2 B",
+          "U2 L2 U' F' L2 B' R2 U F B R2 B U2 F2 U F2 R2"
+        ],
+        "digest": "b5699c2b5aea32431550b916cf2ff98811f7ef06f9ce365e2d65ffb42a94427f",
+        "bytes": 106937,
+        "sizeBytes": 106937,
+        "attempts": [
+          {
+            "status": "ok",
+            "ms": 31682,
+            "outputDigest": "4d786e6e47cf38c8de98eb51f9de24f911429cf0d2b2a75b1d056d979415c275",
+            "digest": "b5699c2b5aea32431550b916cf2ff98811f7ef06f9ce365e2d65ffb42a94427f",
+            "score": 841265,
+            "answered": 10,
+            "solved": 10
+          },
+          {
+            "status": "ok",
+            "ms": 29944,
+            "outputDigest": "4d786e6e47cf38c8de98eb51f9de24f911429cf0d2b2a75b1d056d979415c275",
+            "digest": "b5699c2b5aea32431550b916cf2ff98811f7ef06f9ce365e2d65ffb42a94427f",
+            "score": 841265,
+            "answered": 10,
+            "solved": 10
+          }
+        ]
+      }
+    ],
+    "portfolio": [
+      {
+        "set": 0,
+        "status": "scored",
+        "officialScore": 873631,
+        "score": 873631,
+        "passed": true,
+        "answered": 10,
+        "deterministic": true,
+        "times": [
+          36181,
+          34268
+        ],
+        "lengths": [
+          16,
+          17,
+          16,
+          18,
+          17,
+          18,
+          16,
+          16,
+          16,
+          16
+        ],
+        "words": [
+          "D' F L2 B' D' L' B' U' R2 B R2 D L2 D' F' D2",
+          "R U B D U2 B' D' B U D L2 B2 L F' B R U",
+          "R2 U R2 U2 D' R B U' R2 B' L2 B D2 L B D",
+          "L2 U2 B R' U2 L' D U2 R2 F B2 D B F D2 L U2 R2",
+          "L' B2 D F' B' L2 B2 R' F' U B' U2 F' L2 F2 D' B2",
+          "L2 U B2 D L2 R' B D' B R' B L F2 D2 R2 D F' D2",
+          "L' U2 B D L U' B' L2 B R' L U2 L F' B U2",
+          "U2 R2 B' F' R2 D L B R U' F2 R U L D U",
+          "L F D' L B' R' U R2 U2 R U2 F2 U B' L' D'",
+          "D' B' F2 U2 B' F' U L2 F U' F' D2 U2 L B R2"
+        ],
+        "digest": "ec4c23f9f1d708d75c581b9fde46bfd910a87730d3db62af70473ed2fcbc714c",
+        "bytes": 112232,
+        "sizeBytes": 112232,
+        "attempts": [
+          {
+            "status": "ok",
+            "ms": 36181,
+            "outputDigest": "a1de5e76bc7e80d3864c5b3ec11ac59017b7998e6f76b47118b8952f44938317",
+            "digest": "ec4c23f9f1d708d75c581b9fde46bfd910a87730d3db62af70473ed2fcbc714c",
+            "score": 873631,
+            "answered": 10,
+            "solved": 10
+          },
+          {
+            "status": "ok",
+            "ms": 34268,
+            "outputDigest": "a1de5e76bc7e80d3864c5b3ec11ac59017b7998e6f76b47118b8952f44938317",
+            "digest": "ec4c23f9f1d708d75c581b9fde46bfd910a87730d3db62af70473ed2fcbc714c",
+            "score": 873631,
+            "answered": 10,
+            "solved": 10
+          }
+        ]
+      },
+      {
+        "set": 1,
+        "status": "scored",
+        "officialScore": 844820,
+        "score": 844820,
+        "passed": true,
+        "answered": 10,
+        "deterministic": true,
+        "times": [
+          33273,
+          32755
+        ],
+        "lengths": [
+          16,
+          16,
+          16,
+          17,
+          18,
+          17,
+          16,
+          17,
+          16,
+          17
+        ],
+        "words": [
+          "U F' D2 L U2 D' F2 U' L' F L' R2 D2 B2 U2 D'",
+          "F' L' F R' D' F' D B U' L2 U D' B2 R2 B' D'",
+          "B2 U2 R' B2 F2 U2 R2 D' F D U L B R2 B L2",
+          "B2 D' B L' U B R2 U' L2 U' F' L' F D2 B' R2 U2",
+          "R2 L2 B2 U2 L B' D R F' U' F L2 F B' R2 B' D2 F",
+          "L' D' B D' B2 U2 R2 U' B' D R' U2 F L' F' R2 D'",
+          "L' D R' D R' B' D2 R B L' U' B' L D2 L2 F'",
+          "R2 D R' L' B D2 F' D' R' D2 F2 R' U F D2 B' L'",
+          "B2 L2 D' R' B' U R L U' F2 L2 U' F2 L2 B' R'",
+          "F B D2 B D' L B2 D' B L2 B D2 B2 U2 R2 L B2"
+        ],
+        "digest": "e76809b9c7ebb1dbe8365b1229b5e4bb6b5ca4c47c9aeba7a10ebc68c03a26a3",
+        "bytes": 112232,
+        "sizeBytes": 112232,
+        "attempts": [
+          {
+            "status": "ok",
+            "ms": 33273,
+            "outputDigest": "63158e1578d886584632daa10592937c5527d3079c7ed69b4604c5c8a55a933b",
+            "digest": "e76809b9c7ebb1dbe8365b1229b5e4bb6b5ca4c47c9aeba7a10ebc68c03a26a3",
+            "score": 844820,
+            "answered": 10,
+            "solved": 10
+          },
+          {
+            "status": "ok",
+            "ms": 32755,
+            "outputDigest": "63158e1578d886584632daa10592937c5527d3079c7ed69b4604c5c8a55a933b",
+            "digest": "e76809b9c7ebb1dbe8365b1229b5e4bb6b5ca4c47c9aeba7a10ebc68c03a26a3",
+            "score": 844820,
+            "answered": 10,
+            "solved": 10
+          }
+        ]
+      },
+      {
+        "set": 2,
+        "status": "scored",
+        "officialScore": 836686,
+        "score": 836686,
+        "passed": true,
+        "answered": 10,
+        "deterministic": true,
+        "times": [
+          29027,
+          29608
+        ],
+        "lengths": [
+          16,
+          16,
+          16,
+          17,
+          16,
+          16,
+          16,
+          18,
+          17,
+          16
+        ],
+        "words": [
+          "B L' F2 U' R D B' R D2 R2 D' R F2 B2 D2 R2",
+          "D' B2 R2 L' U2 R' F' R' L D' L' U' L2 U R2 U",
+          "L U2 F2 U2 F D2 F' D' B' R B D2 R' B' R2 B2",
+          "R' F R' U' D B L2 U' D' R B' D' L' B2 L2 U' R2",
+          "D' U' F2 D2 F U2 F2 D R2 U2 L D B' D2 B' U'",
+          "U' L2 R' D2 F' R F2 L' R' B2 U' D L F' R' B",
+          "D R U B2 L F' U B' R2 U2 R B2 L2 D' B' D2",
+          "D L2 D' B L2 F B D B D2 R U2 R B2 D B2 D2 F",
+          "B U2 R2 F' L2 B' L2 U' F' D L' D2 U B' L2 B L'",
+          "F2 U F2 L' R' D2 L D' R2 U2 L B2 L2 F' D U2"
+        ],
+        "digest": "0ab41a0a1f9f2649362e0fec1afb9e31c5bc5b9951796c9b28dd12723cacdf79",
+        "bytes": 112232,
+        "sizeBytes": 112232,
+        "attempts": [
+          {
+            "status": "ok",
+            "ms": 29027,
+            "outputDigest": "1d0768c1ac662062485f04745eb7bfa8cb0df27b2ab0ae562ce503f6995214de",
+            "digest": "0ab41a0a1f9f2649362e0fec1afb9e31c5bc5b9951796c9b28dd12723cacdf79",
+            "score": 836686,
+            "answered": 10,
+            "solved": 10
+          },
+          {
+            "status": "ok",
+            "ms": 29608,
+            "outputDigest": "1d0768c1ac662062485f04745eb7bfa8cb0df27b2ab0ae562ce503f6995214de",
+            "digest": "0ab41a0a1f9f2649362e0fec1afb9e31c5bc5b9951796c9b28dd12723cacdf79",
+            "score": 836686,
+            "answered": 10,
+            "solved": 10
+          }
+        ]
+      },
+      {
+        "set": 3,
+        "status": "scored",
+        "officialScore": 833752,
+        "score": 833752,
+        "passed": true,
+        "answered": 10,
+        "deterministic": true,
+        "times": [
+          38120,
+          42344
+        ],
+        "lengths": [
+          19,
+          17,
+          16,
+          17,
+          18,
+          16,
+          16,
+          16,
+          17,
+          18
+        ],
+        "words": [
+          "B' R2 D2 B' D2 F' L2 D2 B' R U2 B2 U F2 R' B' R' B' L",
+          "L' B2 R2 U' F2 U B2 U F U L B2 U2 R' L' D R2",
+          "R D' B2 D B L' F2 L2 B D F' U' L2 F U2 L",
+          "F' D' R U' L D B L D2 R2 F L2 U2 F U' L' F'",
+          "R F B' D' R2 F B' U D2 L' F2 D2 R' U2 F' R F2 U2",
+          "U' D B' R' F' B' L' D B L' B' R' L' D L2 U",
+          "L B L' D2 U2 L U2 L' R2 U' R D' R2 D2 U R",
+          "R D' L F2 L D' R' U B U2 R B2 L B2 R' F",
+          "L D2 L2 R' U' B2 L2 B U L2 U R2 F D' R' L' D",
+          "L' D2 R2 B' R' U D R' F2 L2 D2 R2 L2 F R2 L' U2 R2"
+        ],
+        "digest": "6bede6e8fe31c044a6de2d4121728aea937ca43c9df15a805fe2a35c8f18ccfb",
+        "bytes": 112232,
+        "sizeBytes": 112232,
+        "attempts": [
+          {
+            "status": "ok",
+            "ms": 38120,
+            "outputDigest": "24867715941deb78af571fd463fde545f355902790c4a82eee0824ce8fb11216",
+            "digest": "6bede6e8fe31c044a6de2d4121728aea937ca43c9df15a805fe2a35c8f18ccfb",
+            "score": 833752,
+            "answered": 10,
+            "solved": 10
+          },
+          {
+            "status": "ok",
+            "ms": 42344,
+            "outputDigest": "24867715941deb78af571fd463fde545f355902790c4a82eee0824ce8fb11216",
+            "digest": "6bede6e8fe31c044a6de2d4121728aea937ca43c9df15a805fe2a35c8f18ccfb",
+            "score": 833752,
+            "answered": 10,
+            "solved": 10
+          }
+        ]
+      },
+      {
+        "set": 4,
+        "status": "scored",
+        "officialScore": 814256,
+        "score": 814256,
+        "passed": true,
+        "answered": 10,
+        "deterministic": true,
+        "times": [
+          34726,
+          34075
+        ],
+        "lengths": [
+          18,
+          17,
+          15,
+          18,
+          18,
+          17,
+          18,
+          18,
+          18,
+          18
+        ],
+        "words": [
+          "U L2 U' D' L U' F D' R' B2 L2 F2 U2 L F D2 R L",
+          "D' L2 B2 F2 L' D2 F R L' F2 L2 D' U F U' L2 B",
+          "D B R2 F D2 R F2 R F B2 U2 D2 L2 U2 F",
+          "L' D' U2 F' D B2 U2 L2 B2 U R F2 U B U2 L D2 R2",
+          "B2 U F L B U R2 U' F L2 F L2 F' L' B' L' F' U2",
+          "F R2 F2 U' L B2 U2 L' U F' R2 L' U2 R D' B U'",
+          "F2 D R B L2 F2 L2 U2 R D2 B' F D F' D2 B' U L'",
+          "B2 D R2 D2 U' L2 D2 L' D' U2 B2 D2 F R2 F U' B2 U'",
+          "R B D2 B R' D2 B2 R2 D' U2 F2 L' U' L2 U' F R F",
+          "B2 U F D R L F U D2 B2 D' L2 U' D2 B' D R F'"
+        ],
+        "digest": "28abf6f1dfbdb08678c31119be435c7909a68471f320aa39d69f14d52d1ed126",
+        "bytes": 112232,
+        "sizeBytes": 112232,
+        "attempts": [
+          {
+            "status": "ok",
+            "ms": 34726,
+            "outputDigest": "d44c6f9cf96ccddd4dad44611bc1ff88d7281ee8f334a3bc2a3e414cd4f6f8cf",
+            "digest": "28abf6f1dfbdb08678c31119be435c7909a68471f320aa39d69f14d52d1ed126",
+            "score": 814256,
+            "answered": 10,
+            "solved": 10
+          },
+          {
+            "status": "ok",
+            "ms": 34075,
+            "outputDigest": "d44c6f9cf96ccddd4dad44611bc1ff88d7281ee8f334a3bc2a3e414cd4f6f8cf",
+            "digest": "28abf6f1dfbdb08678c31119be435c7909a68471f320aa39d69f14d52d1ed126",
+            "score": 814256,
+            "answered": 10,
+            "solved": 10
+          }
+        ]
+      },
+      {
+        "set": 5,
+        "status": "scored",
+        "officialScore": 819895,
+        "score": 819895,
+        "passed": true,
+        "answered": 10,
+        "deterministic": true,
+        "times": [
+          30924,
+          30518
+        ],
+        "lengths": [
+          16,
+          16,
+          18,
+          16,
+          17,
+          16,
+          18,
+          17,
+          16,
+          16
+        ],
+        "words": [
+          "R B' R2 F' L2 F' R2 F' U2 B L F' U F2 L2 F2",
+          "L F2 B2 L F' B' L' U D F U D' R2 L2 D2 B",
+          "F2 U B2 D2 L' D' R U2 D' B U2 F2 L' B2 U2 R D2 L'",
+          "U2 L2 F2 R' B2 D2 U L' R2 U' F2 U2 L F2 D U2",
+          "U R2 U2 R2 U R F D L B' F' D U' B2 L F2 R'",
+          "D' L2 F2 D2 R2 F D' F2 U' L B D2 U' R F2 L'",
+          "D F U' R U' F2 R2 D F2 U2 L2 R' U' B U2 B F D2",
+          "F' R D2 B' L' B' R2 U' L' F2 U2 B' L F2 B2 R' D2",
+          "D2 L' F' R U' B2 R' D2 B2 L' D' B2 R2 F' L' B'",
+          "B' U2 L2 B2 D' F2 D' F2 R' D F L' D' R' U' F'"
+        ],
+        "digest": "c09d831773ae4780c3d09e466de2a113fdcab7a46ad3d91f4ddf39a735643b38",
+        "bytes": 112232,
+        "sizeBytes": 112232,
+        "attempts": [
+          {
+            "status": "ok",
+            "ms": 30924,
+            "outputDigest": "e5fb0a658597ae44ef1c69f16cc891df8e62b33c6de0d6cb38a562f5d5aa336d",
+            "digest": "c09d831773ae4780c3d09e466de2a113fdcab7a46ad3d91f4ddf39a735643b38",
+            "score": 819895,
+            "answered": 10,
+            "solved": 10
+          },
+          {
+            "status": "ok",
+            "ms": 30518,
+            "outputDigest": "e5fb0a658597ae44ef1c69f16cc891df8e62b33c6de0d6cb38a562f5d5aa336d",
+            "digest": "c09d831773ae4780c3d09e466de2a113fdcab7a46ad3d91f4ddf39a735643b38",
+            "score": 819895,
+            "answered": 10,
+            "solved": 10
+          }
+        ]
+      },
+      {
+        "set": 6,
+        "status": "scored",
+        "officialScore": 835123,
+        "score": 835123,
+        "passed": true,
+        "answered": 10,
+        "deterministic": true,
+        "times": [
+          36962,
+          33696
+        ],
+        "lengths": [
+          17,
+          17,
+          18,
+          18,
+          17,
+          18,
+          17,
+          17,
+          17,
+          18
+        ],
+        "words": [
+          "U2 F' R L2 B U2 B2 D' B U B' R' B2 R' U' B2 L2",
+          "F' D F' B' D2 L D B' D' B2 L' D B2 R2 U B D2",
+          "D' F' D' R' U R D' L' B2 U L2 D2 L2 U D2 F' D R'",
+          "R' U R B' U2 D2 F D2 L U' L' D2 R2 U2 R U2 F2 L2",
+          "F L F2 R2 D L2 U' B2 F2 D F' D2 L2 D' B R' U",
+          "R2 B' R' L' D2 R' B' L F2 D2 B2 U' D' B U L' U L",
+          "B2 D L2 R' D U R D B2 U F2 D' L F U' L' U2",
+          "U' F' B2 R F R2 L D' L U2 R2 F2 U2 B2 L F D'",
+          "D L2 B2 D U2 B' R2 D F D2 R F U2 B L F2 U",
+          "B2 U2 D' R B' U2 R U D' R2 U F2 D' R' F' U2 D' F'"
+        ],
+        "digest": "0c02fb424ae3aac8f088fc4188a799112304b2a0564eaa15d127bf7d963bc47d",
+        "bytes": 112232,
+        "sizeBytes": 112232,
+        "attempts": [
+          {
+            "status": "ok",
+            "ms": 36962,
+            "outputDigest": "fb942626c72d6edb7b6b674e35277aae2f74da9009cedae2554c8a9caf2a45d5",
+            "digest": "0c02fb424ae3aac8f088fc4188a799112304b2a0564eaa15d127bf7d963bc47d",
+            "score": 835123,
+            "answered": 10,
+            "solved": 10
+          },
+          {
+            "status": "ok",
+            "ms": 33696,
+            "outputDigest": "fb942626c72d6edb7b6b674e35277aae2f74da9009cedae2554c8a9caf2a45d5",
+            "digest": "0c02fb424ae3aac8f088fc4188a799112304b2a0564eaa15d127bf7d963bc47d",
+            "score": 835123,
+            "answered": 10,
+            "solved": 10
+          }
+        ]
+      },
+      {
+        "set": 7,
+        "status": "scored",
+        "officialScore": 827504,
+        "score": 827504,
+        "passed": true,
+        "answered": 10,
+        "deterministic": true,
+        "times": [
+          39215,
+          37183
+        ],
+        "lengths": [
+          17,
+          17,
+          17,
+          16,
+          16,
+          17,
+          18,
+          18,
+          19,
+          18
+        ],
+        "words": [
+          "D' B2 R2 D2 F2 R2 B D2 L' B R2 B F' D' L2 U' B'",
+          "L2 D' F' B D F2 U' R2 D2 B' R2 F2 B' D F2 R2 L2",
+          "F' D F D' R U2 D B R' L2 D' F' U R B2 R2 L'",
+          "F2 U L' F' D2 L2 D' R2 B' R B2 U R' L2 D2 B2",
+          "F2 U L2 F2 L2 D2 F2 L' B L2 F2 L2 F R' D U'",
+          "R B' F' L U F' D R2 D' F2 D2 B D B' L2 U' D'",
+          "D F' L' B R B' D R B L2 F R2 B' R' B D' F B'",
+          "D2 R U' F2 U D2 R2 F R U' L R2 D2 R2 U2 B U L2",
+          "R F2 D B R F' D' R L2 B2 U D' L' U2 R2 L F2 L F2",
+          "D2 F B2 U B' R2 L' U2 R B U L2 U2 D B2 L D2 B"
+        ],
+        "digest": "c98c11fa1432c2c8c4857b874560380b1f5e18dfc190b72501146db8bab497ce",
+        "bytes": 112232,
+        "sizeBytes": 112232,
+        "attempts": [
+          {
+            "status": "ok",
+            "ms": 39215,
+            "outputDigest": "efdfeb127c28d56500ee466dc1c953ffeb7c5692970063649babc37570a24927",
+            "digest": "c98c11fa1432c2c8c4857b874560380b1f5e18dfc190b72501146db8bab497ce",
+            "score": 827504,
+            "answered": 10,
+            "solved": 10
+          },
+          {
+            "status": "ok",
+            "ms": 37183,
+            "outputDigest": "efdfeb127c28d56500ee466dc1c953ffeb7c5692970063649babc37570a24927",
+            "digest": "c98c11fa1432c2c8c4857b874560380b1f5e18dfc190b72501146db8bab497ce",
+            "score": 827504,
+            "answered": 10,
+            "solved": 10
+          }
+        ]
+      },
+      {
+        "set": 8,
+        "status": "scored",
+        "officialScore": 838199,
+        "score": 838199,
+        "passed": true,
+        "answered": 10,
+        "deterministic": true,
+        "times": [
+          32407,
+          33643
+        ],
+        "lengths": [
+          17,
+          18,
+          16,
+          17,
+          16,
+          17,
+          16,
+          18,
+          17,
+          16
+        ],
+        "words": [
+          "D F L2 F B2 L' B' L B' D2 F R2 U2 D' B2 L2 D'",
+          "L' F' L2 U' B2 L' U B U D' F2 R2 U' B2 R2 U' F2 R",
+          "L2 F' R' F2 L' U R' L B2 U' L2 B' L' U2 B2 U2",
+          "R2 F' R L' F' L2 U' L D' F2 R L B2 U2 B' R2 U2",
+          "R' D' L D' B D' U' R2 U R2 F B' D' B' R2 D2",
+          "F2 B2 D' L U2 L2 F' R B' U' B2 R2 L' U2 R D2 B",
+          "D B U' D' B' U' B R2 D F2 B R F U L' R2",
+          "R' B F2 R2 D2 L2 R2 B F2 R D' R U B' D B2 L' F2",
+          "L2 F' U2 R2 B2 R2 D L2 D' B2 U' F2 L F' U2 L2 R2",
+          "D2 F2 L2 D' L' F2 L2 U' B' R' F R2 L2 U2 L' D2"
+        ],
+        "digest": "bbcfb11f7a525b93374c97def1a4db7339ebb27b3818c01e3d60fb2f1f1b4c46",
+        "bytes": 112232,
+        "sizeBytes": 112232,
+        "attempts": [
+          {
+            "status": "ok",
+            "ms": 32407,
+            "outputDigest": "008f3a6012b624e8fae1b2d1f6c33d0032d7b0d84a4fb7de15bd0444c2ff7640",
+            "digest": "bbcfb11f7a525b93374c97def1a4db7339ebb27b3818c01e3d60fb2f1f1b4c46",
+            "score": 838199,
+            "answered": 10,
+            "solved": 10
+          },
+          {
+            "status": "ok",
+            "ms": 33643,
+            "outputDigest": "008f3a6012b624e8fae1b2d1f6c33d0032d7b0d84a4fb7de15bd0444c2ff7640",
+            "digest": "bbcfb11f7a525b93374c97def1a4db7339ebb27b3818c01e3d60fb2f1f1b4c46",
+            "score": 838199,
+            "answered": 10,
+            "solved": 10
+          }
+        ]
+      },
+      {
+        "set": 9,
+        "status": "scored",
+        "officialScore": 840122,
+        "score": 840122,
+        "passed": true,
+        "answered": 10,
+        "deterministic": true,
+        "times": [
+          41856,
+          35633
+        ],
+        "lengths": [
+          18,
+          18,
+          16,
+          16,
+          16,
+          19,
+          16,
+          17,
+          16,
+          16
+        ],
+        "words": [
+          "U2 L D L2 F2 U' L U2 D2 R2 U F D F' D' R D B'",
+          "R U2 L2 R2 B R2 F' L U B D' F' U' B2 L2 F' L2 R'",
+          "R' F2 D' F L F2 L' U' B L B R' L' D B2 L",
+          "F2 R B' R2 B' R' U F2 R' L' U2 B2 R' D L2 D",
+          "B2 L R2 U' R2 F U' R' F D2 R D F' L' U2 F2",
+          "L U' R2 F2 B D' F' U R F' B' U2 L2 U2 F R2 F' U2 R2",
+          "R' L2 D2 B2 U B' U' L F' R2 B F' U R B2 F2",
+          "F' L B2 L D2 L' U' B F2 L2 U R' B' D2 U2 B2 D",
+          "D2 B2 L U' F2 D2 L' D B' D L R2 U2 D2 F2 B",
+          "F' L2 B' D F D B2 R D B2 D2 B2 U' L2 B L"
+        ],
+        "digest": "5e58c1e2e3975cae636910ff635854322fbb781e822c2c0534fa89d95796fcc2",
+        "bytes": 112232,
+        "sizeBytes": 112232,
+        "attempts": [
+          {
+            "status": "ok",
+            "ms": 41856,
+            "outputDigest": "2ad19c68b1d867cdaaff976adf7d2c0554b485ed7d8c46b79f11f9f80f3b824d",
+            "digest": "5e58c1e2e3975cae636910ff635854322fbb781e822c2c0534fa89d95796fcc2",
+            "score": 840122,
+            "answered": 10,
+            "solved": 10
+          },
+          {
+            "status": "ok",
+            "ms": 35633,
+            "outputDigest": "2ad19c68b1d867cdaaff976adf7d2c0554b485ed7d8c46b79f11f9f80f3b824d",
+            "digest": "5e58c1e2e3975cae636910ff635854322fbb781e822c2c0534fa89d95796fcc2",
+            "score": 840122,
+            "answered": 10,
+            "solved": 10
+          }
+        ]
+      },
+      {
+        "set": 10,
+        "status": "scored",
+        "officialScore": 841818,
+        "score": 841818,
+        "passed": true,
+        "answered": 10,
+        "deterministic": true,
+        "times": [
+          34158,
+          34601
+        ],
+        "lengths": [
+          17,
+          16,
+          18,
+          18,
+          17,
+          18,
+          16,
+          17,
+          15,
+          17
+        ],
+        "words": [
+          "D L U2 F L2 D B L2 U2 D L' D2 B' U2 B2 D2 U'",
+          "F2 R U2 L2 F' L D' R' B2 U R2 D2 R' L2 B' D'",
+          "F' R' B' D' L B' F2 D2 R2 L' D2 B2 D' B F' R' D R'",
+          "R2 U2 R F2 D' F B L D L' U2 L2 D2 B2 D2 F U2 L'",
+          "L2 B2 D2 L R' U' R' F' U2 L2 F' D2 F2 L' B2 U R",
+          "B2 U2 L2 B' R U2 F2 L2 U' B' D' B' L2 D L F' R' U'",
+          "R2 F' D' B' D2 L B' R2 L F2 L D F2 L' B D2",
+          "L F2 L B' L2 D2 U' B2 L2 U2 R B D' R U B L'",
+          "U2 B U R2 D U2 L F L2 D L' D' L' D' L'",
+          "D F2 L2 D' U F' U R2 B D B' R D' F' L B2 L2"
+        ],
+        "digest": "8c3f0169c0e0ac6d3dc1a9a3a14d9b3ea8ebf41d36325dfee39f122ef6674d64",
+        "bytes": 112232,
+        "sizeBytes": 112232,
+        "attempts": [
+          {
+            "status": "ok",
+            "ms": 34158,
+            "outputDigest": "bafd621ec64043199a0188aa0c1c77da9b075561ef3bc52b5299ad3a3b1d4c12",
+            "digest": "8c3f0169c0e0ac6d3dc1a9a3a14d9b3ea8ebf41d36325dfee39f122ef6674d64",
+            "score": 841818,
+            "answered": 10,
+            "solved": 10
+          },
+          {
+            "status": "ok",
+            "ms": 34601,
+            "outputDigest": "bafd621ec64043199a0188aa0c1c77da9b075561ef3bc52b5299ad3a3b1d4c12",
+            "digest": "8c3f0169c0e0ac6d3dc1a9a3a14d9b3ea8ebf41d36325dfee39f122ef6674d64",
+            "score": 841818,
+            "answered": 10,
+            "solved": 10
+          }
+        ]
+      },
+      {
+        "set": 11,
+        "status": "scored",
+        "officialScore": 841265,
+        "score": 841265,
+        "passed": true,
+        "answered": 10,
+        "deterministic": true,
+        "times": [
+          32754,
+          33334
+        ],
+        "lengths": [
+          18,
+          16,
+          17,
+          18,
+          17,
+          16,
+          18,
+          16,
+          17,
+          17
+        ],
+        "words": [
+          "R2 U' L B2 U' R D' R' L D F2 L2 F' L2 B' L2 D2 R2",
+          "U2 R D' L D' R2 F R U R' F2 R D2 F R' U'",
+          "U L' B D' L2 U' F2 R2 D2 R' U F' R' D' R2 D' L",
+          "D2 B' R' D2 R D' B' U' F2 R F2 U2 R' L2 F B L D",
+          "D F' B2 D B2 D' R2 U' F2 D2 L2 F' D B' D L F",
+          "D R2 F2 U2 B2 D F D2 B U' B2 U R B L B2",
+          "L B' F R' U' B2 F2 R2 F D2 R B' L U2 F U B R2",
+          "U2 L F2 R' B' D' R U' B2 U' B2 U' B2 U2 L D'",
+          "F' R' B' F2 D2 R2 D B' U2 L D B' L2 U' B L2 B",
+          "U2 L2 U' F' L2 B' R2 U F B R2 B U2 F2 U F2 R2"
+        ],
+        "digest": "b5699c2b5aea32431550b916cf2ff98811f7ef06f9ce365e2d65ffb42a94427f",
+        "bytes": 112232,
+        "sizeBytes": 112232,
+        "attempts": [
+          {
+            "status": "ok",
+            "ms": 32754,
+            "outputDigest": "4d786e6e47cf38c8de98eb51f9de24f911429cf0d2b2a75b1d056d979415c275",
+            "digest": "b5699c2b5aea32431550b916cf2ff98811f7ef06f9ce365e2d65ffb42a94427f",
+            "score": 841265,
+            "answered": 10,
+            "solved": 10
+          },
+          {
+            "status": "ok",
+            "ms": 33334,
+            "outputDigest": "4d786e6e47cf38c8de98eb51f9de24f911429cf0d2b2a75b1d056d979415c275",
+            "digest": "b5699c2b5aea32431550b916cf2ff98811f7ef06f9ce365e2d65ffb42a94427f",
+            "score": 841265,
+            "answered": 10,
+            "solved": 10
+          }
+        ]
+      }
+    ],
+    "lean": [
+      {
+        "set": 0,
+        "status": "scored",
+        "officialScore": 873631,
+        "score": 873631,
+        "passed": true,
+        "answered": 10,
+        "deterministic": true,
+        "times": [
+          26691,
+          26275
+        ],
+        "lengths": [
+          16,
+          17,
+          16,
+          18,
+          17,
+          18,
+          16,
+          16,
+          16,
+          16
+        ],
+        "words": [
+          "D' F L2 B' D' L' B' U' R2 B R2 D L2 D' F' D2",
+          "R U B D U2 B' D' B U D L2 B2 L F' B R U",
+          "R2 U R2 U2 D' R B U' R2 B' L2 B D2 L B D",
+          "L2 U2 B R' U2 L' D U2 R2 F B2 D B F D2 L U2 R2",
+          "L' B2 D F' B' L2 B2 R' F' U B' U2 F' L2 F2 D' B2",
+          "L2 U B2 D L2 R' B D' B R' B L F2 D2 R2 D F' D2",
+          "L' U2 B D L U' B' L2 B R' L U2 L F' B U2",
+          "U2 R2 B' F' R2 D L B R U' F2 R U L D U",
+          "L F D' L B' R' U R2 U2 R U2 F2 U B' L' D'",
+          "D' F2 B' U2 F' B' U L2 F U' F' U2 D2 L B R2"
+        ],
+        "digest": "4ab23f2750c236c278349743b840b7913cbffa69e649c154126ab1e0d2de6f96",
+        "bytes": 91728,
+        "sizeBytes": 91728,
+        "attempts": [
+          {
+            "status": "ok",
+            "ms": 26691,
+            "outputDigest": "72e3182472594c242f73493dae01e689d14fc3a3fe54a032739571e0679b0f5b",
+            "digest": "4ab23f2750c236c278349743b840b7913cbffa69e649c154126ab1e0d2de6f96",
+            "score": 873631,
+            "answered": 10,
+            "solved": 10
+          },
+          {
+            "status": "ok",
+            "ms": 26275,
+            "outputDigest": "72e3182472594c242f73493dae01e689d14fc3a3fe54a032739571e0679b0f5b",
+            "digest": "4ab23f2750c236c278349743b840b7913cbffa69e649c154126ab1e0d2de6f96",
+            "score": 873631,
+            "answered": 10,
+            "solved": 10
+          }
+        ]
+      },
+      {
+        "set": 1,
+        "status": "scored",
+        "officialScore": 844820,
+        "score": 844820,
+        "passed": true,
+        "answered": 10,
+        "deterministic": true,
+        "times": [
+          25101,
+          25076
+        ],
+        "lengths": [
+          16,
+          16,
+          16,
+          17,
+          18,
+          17,
+          16,
+          17,
+          16,
+          17
+        ],
+        "words": [
+          "U F' D2 L U2 D' F2 U' L' F L' R2 D2 B2 U2 D'",
+          "F' L' F R' D' F' D B U' L2 U D' B2 R2 B' D'",
+          "B2 U2 R' B2 F2 U2 R2 D' F D U L B R2 B L2",
+          "B2 D' B L' U B R2 U' L2 U' F' L' F D2 B' R2 U2",
+          "R2 L2 B2 U2 L B' D R F' U' F L2 F B' R2 B' D2 F",
+          "L' D' B D' B2 U2 R2 U' B' D R' U2 F L' F' R2 D'",
+          "L' D R' D R' B' D2 R B L' U' B' L D2 L2 F'",
+          "R2 D R' L' B D2 F' D' R' D2 F2 R' U F D2 B' L'",
+          "B2 L2 D' R' B' U R L U' F2 L2 U' F2 L2 B' R'",
+          "F B D2 B D' L B2 D' B L2 B D2 B2 U2 R2 L B2"
+        ],
+        "digest": "e76809b9c7ebb1dbe8365b1229b5e4bb6b5ca4c47c9aeba7a10ebc68c03a26a3",
+        "bytes": 91728,
+        "sizeBytes": 91728,
+        "attempts": [
+          {
+            "status": "ok",
+            "ms": 25101,
+            "outputDigest": "63158e1578d886584632daa10592937c5527d3079c7ed69b4604c5c8a55a933b",
+            "digest": "e76809b9c7ebb1dbe8365b1229b5e4bb6b5ca4c47c9aeba7a10ebc68c03a26a3",
+            "score": 844820,
+            "answered": 10,
+            "solved": 10
+          },
+          {
+            "status": "ok",
+            "ms": 25076,
+            "outputDigest": "63158e1578d886584632daa10592937c5527d3079c7ed69b4604c5c8a55a933b",
+            "digest": "e76809b9c7ebb1dbe8365b1229b5e4bb6b5ca4c47c9aeba7a10ebc68c03a26a3",
+            "score": 844820,
+            "answered": 10,
+            "solved": 10
+          }
+        ]
+      },
+      {
+        "set": 2,
+        "status": "scored",
+        "officialScore": 836686,
+        "score": 836686,
+        "passed": true,
+        "answered": 10,
+        "deterministic": true,
+        "times": [
+          22796,
+          23141
+        ],
+        "lengths": [
+          16,
+          16,
+          16,
+          17,
+          16,
+          16,
+          16,
+          18,
+          17,
+          16
+        ],
+        "words": [
+          "B L' F2 U' R D B' R D2 R2 D' R F2 B2 D2 R2",
+          "D' B2 R2 L' U2 R' F' R' L D' L' U' L2 U R2 U",
+          "L U2 F2 U2 F D2 F' D' B' R B D2 R' B' R2 B2",
+          "R' F R' U' D B L2 U' D' R B' D' L' B2 L2 U' R2",
+          "D' U' F2 D2 F U2 F2 D R2 U2 L D B' D2 B' U'",
+          "U' L2 R' D2 F' R F2 L' R' B2 U' D L F' R' B",
+          "D R U B2 L F' U B' R2 U2 R B2 L2 D' B' D2",
+          "D L2 D' B L2 F B D B D2 R U2 R B2 D B2 D2 F",
+          "B U2 R2 F' L2 B' L2 U' F' D L' D2 U B' L2 B L'",
+          "F2 U F2 L' R' D2 L D' R2 U2 L B2 L2 F' D U2"
+        ],
+        "digest": "0ab41a0a1f9f2649362e0fec1afb9e31c5bc5b9951796c9b28dd12723cacdf79",
+        "bytes": 91728,
+        "sizeBytes": 91728,
+        "attempts": [
+          {
+            "status": "ok",
+            "ms": 22796,
+            "outputDigest": "1d0768c1ac662062485f04745eb7bfa8cb0df27b2ab0ae562ce503f6995214de",
+            "digest": "0ab41a0a1f9f2649362e0fec1afb9e31c5bc5b9951796c9b28dd12723cacdf79",
+            "score": 836686,
+            "answered": 10,
+            "solved": 10
+          },
+          {
+            "status": "ok",
+            "ms": 23141,
+            "outputDigest": "1d0768c1ac662062485f04745eb7bfa8cb0df27b2ab0ae562ce503f6995214de",
+            "digest": "0ab41a0a1f9f2649362e0fec1afb9e31c5bc5b9951796c9b28dd12723cacdf79",
+            "score": 836686,
+            "answered": 10,
+            "solved": 10
+          }
+        ]
+      },
+      {
+        "set": 3,
+        "status": "scored",
+        "officialScore": 833752,
+        "score": 833752,
+        "passed": true,
+        "answered": 10,
+        "deterministic": true,
+        "times": [
+          26520,
+          26705
+        ],
+        "lengths": [
+          19,
+          17,
+          16,
+          17,
+          18,
+          16,
+          16,
+          16,
+          17,
+          18
+        ],
+        "words": [
+          "B' R2 D2 B' D2 F' L2 D2 B' R U2 B2 U F2 R' B' R' B' L",
+          "L' B2 R2 U' F2 U B2 U F U L B2 U2 R' L' D R2",
+          "R D' B2 D B L' F2 L2 B D F' U' L2 F U2 L",
+          "F' D' R U' L D B L D2 R2 F L2 U2 F U' L' F'",
+          "R F B' D' R2 F B' U D2 L' F2 D2 R' U2 F' R F2 U2",
+          "U' D B' R' F' B' L' D B L' B' R' L' D L2 U",
+          "L B L' D2 U2 L U2 L' R2 U' R D' R2 D2 U R",
+          "R D' L F2 L D' R' U B U2 R B2 L B2 R' F",
+          "L D2 L2 R' U' B2 L2 B U L2 U R2 F D' R' L' D",
+          "L' D2 R2 B' R' U D R' F2 L2 D2 R2 L2 F R2 L' U2 R2"
+        ],
+        "digest": "6bede6e8fe31c044a6de2d4121728aea937ca43c9df15a805fe2a35c8f18ccfb",
+        "bytes": 91728,
+        "sizeBytes": 91728,
+        "attempts": [
+          {
+            "status": "ok",
+            "ms": 26520,
+            "outputDigest": "24867715941deb78af571fd463fde545f355902790c4a82eee0824ce8fb11216",
+            "digest": "6bede6e8fe31c044a6de2d4121728aea937ca43c9df15a805fe2a35c8f18ccfb",
+            "score": 833752,
+            "answered": 10,
+            "solved": 10
+          },
+          {
+            "status": "ok",
+            "ms": 26705,
+            "outputDigest": "24867715941deb78af571fd463fde545f355902790c4a82eee0824ce8fb11216",
+            "digest": "6bede6e8fe31c044a6de2d4121728aea937ca43c9df15a805fe2a35c8f18ccfb",
+            "score": 833752,
+            "answered": 10,
+            "solved": 10
+          }
+        ]
+      },
+      {
+        "set": 4,
+        "status": "scored",
+        "officialScore": 814256,
+        "score": 814256,
+        "passed": true,
+        "answered": 10,
+        "deterministic": true,
+        "times": [
+          23482,
+          24053
+        ],
+        "lengths": [
+          18,
+          17,
+          15,
+          18,
+          18,
+          17,
+          18,
+          18,
+          18,
+          18
+        ],
+        "words": [
+          "U L2 U' D' L U' F D' R' B2 L2 F2 U2 L F D2 R L",
+          "D' L2 B2 F2 L' D2 F R L' F2 L2 D' U F U' L2 B",
+          "D B R2 F D2 R F2 R F B2 U2 D2 L2 U2 F",
+          "L' D' U2 F' D B2 U2 L2 B2 U R F2 U B U2 L D2 R2",
+          "B2 U F L B U R2 U' F L2 F L2 F' L' B' L' F' U2",
+          "F R2 F2 U' L B2 U2 L' U F' R2 L' U2 R D' B U'",
+          "F2 D R B L2 F2 L2 U2 R D2 B' F D F' D2 B' U L'",
+          "B2 D R2 D2 U' L2 D2 L' D' U2 B2 D2 F R2 F U' B2 U'",
+          "R B D2 B R' D2 B2 R2 D' U2 F2 L' U' L2 U' F R F",
+          "B2 U F D R L F U D2 B2 D' L2 U' D2 B' D R F'"
+        ],
+        "digest": "28abf6f1dfbdb08678c31119be435c7909a68471f320aa39d69f14d52d1ed126",
+        "bytes": 91728,
+        "sizeBytes": 91728,
+        "attempts": [
+          {
+            "status": "ok",
+            "ms": 23482,
+            "outputDigest": "d44c6f9cf96ccddd4dad44611bc1ff88d7281ee8f334a3bc2a3e414cd4f6f8cf",
+            "digest": "28abf6f1dfbdb08678c31119be435c7909a68471f320aa39d69f14d52d1ed126",
+            "score": 814256,
+            "answered": 10,
+            "solved": 10
+          },
+          {
+            "status": "ok",
+            "ms": 24053,
+            "outputDigest": "d44c6f9cf96ccddd4dad44611bc1ff88d7281ee8f334a3bc2a3e414cd4f6f8cf",
+            "digest": "28abf6f1dfbdb08678c31119be435c7909a68471f320aa39d69f14d52d1ed126",
+            "score": 814256,
+            "answered": 10,
+            "solved": 10
+          }
+        ]
+      },
+      {
+        "set": 5,
+        "status": "scored",
+        "officialScore": 819895,
+        "score": 819895,
+        "passed": true,
+        "answered": 10,
+        "deterministic": true,
+        "times": [
+          22992,
+          20544
+        ],
+        "lengths": [
+          16,
+          16,
+          18,
+          16,
+          17,
+          16,
+          18,
+          17,
+          16,
+          16
+        ],
+        "words": [
+          "R B' R2 F' L2 F' R2 F' U2 B L F' U F2 L2 F2",
+          "L F2 B2 L F' B' L' U D F U D' R2 L2 D2 B",
+          "F2 U B2 D2 L' D' R U2 D' B U2 F2 L' B2 U2 R D2 L'",
+          "U2 L2 F2 R' B2 D2 U L' R2 U' F2 U2 L F2 D U2",
+          "U R2 U2 R2 U R F D L B' F' D U' B2 L F2 R'",
+          "D' L2 F2 D2 R2 F D' F2 U' L B D2 U' R F2 L'",
+          "D F U' R U' F2 R2 D F2 U2 L2 R' U' B U2 B F D2",
+          "F' R D2 B' L' B' R2 U' L' F2 U2 B' L F2 B2 R' D2",
+          "D2 L' F' R U' B2 R' D2 B2 L' D' B2 R2 F' L' B'",
+          "B' U2 L2 B2 D' F2 D' F2 R' D F L' D' R' U' F'"
+        ],
+        "digest": "c09d831773ae4780c3d09e466de2a113fdcab7a46ad3d91f4ddf39a735643b38",
+        "bytes": 91728,
+        "sizeBytes": 91728,
+        "attempts": [
+          {
+            "status": "ok",
+            "ms": 22992,
+            "outputDigest": "e5fb0a658597ae44ef1c69f16cc891df8e62b33c6de0d6cb38a562f5d5aa336d",
+            "digest": "c09d831773ae4780c3d09e466de2a113fdcab7a46ad3d91f4ddf39a735643b38",
+            "score": 819895,
+            "answered": 10,
+            "solved": 10
+          },
+          {
+            "status": "ok",
+            "ms": 20544,
+            "outputDigest": "e5fb0a658597ae44ef1c69f16cc891df8e62b33c6de0d6cb38a562f5d5aa336d",
+            "digest": "c09d831773ae4780c3d09e466de2a113fdcab7a46ad3d91f4ddf39a735643b38",
+            "score": 819895,
+            "answered": 10,
+            "solved": 10
+          }
+        ]
+      },
+      {
+        "set": 6,
+        "status": "scored",
+        "officialScore": 828395,
+        "score": 828395,
+        "passed": true,
+        "answered": 10,
+        "deterministic": true,
+        "times": [
+          27851,
+          28762
+        ],
+        "lengths": [
+          18,
+          17,
+          18,
+          18,
+          17,
+          18,
+          17,
+          17,
+          17,
+          18
+        ],
+        "words": [
+          "U R F R2 B' R' F2 L' F2 U2 R2 F U' D R' L' D2 L",
+          "F' D F' B' D2 L D B' D' B2 L' D B2 R2 U B D2",
+          "D' F' D' R' U R D' L' B2 U L2 D2 L2 U D2 F' D R'",
+          "R' U R B' U2 D2 F D2 L U' L' D2 R2 U2 R U2 F2 L2",
+          "F L F2 R2 D L2 U' B2 F2 D F' D2 L2 D' B R' U",
+          "R2 B' R' L' D2 R' B' L F2 D2 B2 U' D' B U L' U L",
+          "B2 D L2 R' D U R D B2 U F2 D' L F U' L' U2",
+          "U' F' B2 R F R2 L D' L U2 R2 F2 U2 B2 L F D'",
+          "D L2 B2 D U2 B' R2 D F D2 R F U2 B L F2 U",
+          "B2 U2 D' R B' U2 R U D' R2 U F2 D' R' F' U2 D' F'"
+        ],
+        "digest": "5e8f9e4783af7e44b83b15da01096643f6ed351b677201bac6dde0ff1c600b44",
+        "bytes": 91728,
+        "sizeBytes": 91728,
+        "attempts": [
+          {
+            "status": "ok",
+            "ms": 27851,
+            "outputDigest": "6ed61768a6221c40a1ad6caf86d225f5761876e2b88e87e75b225a8570fe6154",
+            "digest": "5e8f9e4783af7e44b83b15da01096643f6ed351b677201bac6dde0ff1c600b44",
+            "score": 828395,
+            "answered": 10,
+            "solved": 10
+          },
+          {
+            "status": "ok",
+            "ms": 28762,
+            "outputDigest": "6ed61768a6221c40a1ad6caf86d225f5761876e2b88e87e75b225a8570fe6154",
+            "digest": "5e8f9e4783af7e44b83b15da01096643f6ed351b677201bac6dde0ff1c600b44",
+            "score": 828395,
+            "answered": 10,
+            "solved": 10
+          }
+        ]
+      },
+      {
+        "set": 7,
+        "status": "scored",
+        "officialScore": 827504,
+        "score": 827504,
+        "passed": true,
+        "answered": 10,
+        "deterministic": true,
+        "times": [
+          26072,
+          26930
+        ],
+        "lengths": [
+          17,
+          17,
+          17,
+          16,
+          16,
+          17,
+          18,
+          18,
+          19,
+          18
+        ],
+        "words": [
+          "D' B2 R2 D2 F2 R2 B D2 L' B R2 B F' D' L2 U' B'",
+          "L2 D' F' B D F2 U' R2 D2 B' R2 F2 B' D F2 R2 L2",
+          "F' D F D' R U2 D B R' L2 D' F' U R B2 R2 L'",
+          "F2 U L' F' D2 L2 D' R2 B' R B2 U R' L2 D2 B2",
+          "F2 U L2 F2 L2 D2 F2 L' B L2 F2 L2 F R' D U'",
+          "R B' F' L U F' D R2 D' F2 D2 B D B' L2 U' D'",
+          "D F' L' B R B' D R B L2 F R2 B' R' B D' F B'",
+          "D2 R U' F2 U D2 R2 F R U' L R2 D2 R2 U2 B U L2",
+          "R F2 D B R F' D' R L2 B2 U D' L' U2 R2 L F2 L F2",
+          "D2 F B2 U B' R2 L' U2 R B U L2 U2 D B2 L D2 B"
+        ],
+        "digest": "c98c11fa1432c2c8c4857b874560380b1f5e18dfc190b72501146db8bab497ce",
+        "bytes": 91728,
+        "sizeBytes": 91728,
+        "attempts": [
+          {
+            "status": "ok",
+            "ms": 26072,
+            "outputDigest": "efdfeb127c28d56500ee466dc1c953ffeb7c5692970063649babc37570a24927",
+            "digest": "c98c11fa1432c2c8c4857b874560380b1f5e18dfc190b72501146db8bab497ce",
+            "score": 827504,
+            "answered": 10,
+            "solved": 10
+          },
+          {
+            "status": "ok",
+            "ms": 26930,
+            "outputDigest": "efdfeb127c28d56500ee466dc1c953ffeb7c5692970063649babc37570a24927",
+            "digest": "c98c11fa1432c2c8c4857b874560380b1f5e18dfc190b72501146db8bab497ce",
+            "score": 827504,
+            "answered": 10,
+            "solved": 10
+          }
+        ]
+      },
+      {
+        "set": 8,
+        "status": "scored",
+        "officialScore": 838199,
+        "score": 838199,
+        "passed": true,
+        "answered": 10,
+        "deterministic": true,
+        "times": [
+          23324,
+          25339
+        ],
+        "lengths": [
+          17,
+          18,
+          16,
+          17,
+          16,
+          17,
+          16,
+          18,
+          17,
+          16
+        ],
+        "words": [
+          "D F L2 F B2 L' B' L B' D2 F R2 U2 D' B2 L2 D'",
+          "L' F' L2 U' B2 L' U B U D' F2 R2 U' B2 R2 U' F2 R",
+          "L2 F' R' F2 L' U R' L B2 U' L2 B' L' U2 B2 U2",
+          "R2 F' R L' F' L2 U' L D' F2 R L B2 U2 B' R2 U2",
+          "R' D' L D' B D' U' R2 U R2 F B' D' B' R2 D2",
+          "F2 B2 D' L U2 L2 F' R B' U' B2 R2 L' U2 R D2 B",
+          "D B U' D' B' U' B R2 D F2 B R F U L' R2",
+          "R' B F2 R2 D2 L2 R2 B F2 R D' R U B' D B2 L' F2",
+          "L2 F' U2 R2 B2 R2 D L2 D' B2 U' F2 L F' U2 L2 R2",
+          "D2 F2 L2 D' L' F2 L2 U' B' R' F R2 L2 U2 L' D2"
+        ],
+        "digest": "bbcfb11f7a525b93374c97def1a4db7339ebb27b3818c01e3d60fb2f1f1b4c46",
+        "bytes": 91728,
+        "sizeBytes": 91728,
+        "attempts": [
+          {
+            "status": "ok",
+            "ms": 23324,
+            "outputDigest": "008f3a6012b624e8fae1b2d1f6c33d0032d7b0d84a4fb7de15bd0444c2ff7640",
+            "digest": "bbcfb11f7a525b93374c97def1a4db7339ebb27b3818c01e3d60fb2f1f1b4c46",
+            "score": 838199,
+            "answered": 10,
+            "solved": 10
+          },
+          {
+            "status": "ok",
+            "ms": 25339,
+            "outputDigest": "008f3a6012b624e8fae1b2d1f6c33d0032d7b0d84a4fb7de15bd0444c2ff7640",
+            "digest": "bbcfb11f7a525b93374c97def1a4db7339ebb27b3818c01e3d60fb2f1f1b4c46",
+            "score": 838199,
+            "answered": 10,
+            "solved": 10
+          }
+        ]
+      },
+      {
+        "set": 9,
+        "status": "scored",
+        "officialScore": 832094,
+        "score": 832094,
+        "passed": true,
+        "answered": 10,
+        "deterministic": true,
+        "times": [
+          24728,
+          21281
+        ],
+        "lengths": [
+          18,
+          18,
+          16,
+          16,
+          17,
+          19,
+          16,
+          17,
+          16,
+          16
+        ],
+        "words": [
+          "U2 L D L2 F2 U' L U2 D2 R2 U F D F' D' R D B'",
+          "R U2 L2 R2 B R2 F' L U B D' F' U' B2 L2 F' L2 R'",
+          "R' F2 D' F L F2 L' U' B L B R' L' D B2 L",
+          "F2 R B' R2 B' R' U F2 R' L' U2 B2 R' D L2 D",
+          "F B2 D' R2 D' B2 R' U2 L2 B2 R2 F U2 F' L' R B2",
+          "L U' R2 F2 B D' F' U R F' B' U2 L2 U2 F R2 F' U2 R2",
+          "R' L2 D2 B2 U B' U' L F' R2 B F' U R B2 F2",
+          "F' L B2 L D2 L' U' B F2 L2 U R' B' D2 U2 B2 D",
+          "D2 B2 L U' F2 D2 L' D B' D L R2 U2 D2 F2 B",
+          "F' L2 B' D F D B2 R D B2 D2 B2 U' L2 B L"
+        ],
+        "digest": "bca48f38e853281bf0d7ad9c2155a2812b1b4d4117ab6923e26d81d1b58284dd",
+        "bytes": 91728,
+        "sizeBytes": 91728,
+        "attempts": [
+          {
+            "status": "ok",
+            "ms": 24728,
+            "outputDigest": "fc684eafd912b183bb59a80c29c1b21f5ddf2e59a056e6a51037d8193a7b1a6b",
+            "digest": "bca48f38e853281bf0d7ad9c2155a2812b1b4d4117ab6923e26d81d1b58284dd",
+            "score": 832094,
+            "answered": 10,
+            "solved": 10
+          },
+          {
+            "status": "ok",
+            "ms": 21281,
+            "outputDigest": "fc684eafd912b183bb59a80c29c1b21f5ddf2e59a056e6a51037d8193a7b1a6b",
+            "digest": "bca48f38e853281bf0d7ad9c2155a2812b1b4d4117ab6923e26d81d1b58284dd",
+            "score": 832094,
+            "answered": 10,
+            "solved": 10
+          }
+        ]
+      },
+      {
+        "set": 10,
+        "status": "scored",
+        "officialScore": 841818,
+        "score": 841818,
+        "passed": true,
+        "answered": 10,
+        "deterministic": true,
+        "times": [
+          24853,
+          26992
+        ],
+        "lengths": [
+          17,
+          16,
+          18,
+          18,
+          17,
+          18,
+          16,
+          17,
+          15,
+          17
+        ],
+        "words": [
+          "D L U2 F L2 D B L2 U2 D L' D2 B' U2 B2 D2 U'",
+          "F2 R U2 L2 F' L D' R' B2 U R2 D2 R' L2 B' D'",
+          "F' R' B' D' L B' F2 D2 R2 L' D2 B2 D' B F' R' D R'",
+          "R2 U2 R F2 D' F B L D L' U2 L2 D2 B2 D2 F U2 L'",
+          "L2 B2 D2 L R' U' R' F' U2 L2 F' D2 F2 L' B2 U R",
+          "B2 U2 L2 B' R U2 F2 L2 U' B' D' B' L2 D L F' R' U'",
+          "R2 F' D' B' D2 L B' R2 L F2 L D F2 L' B D2",
+          "L F2 L B' L2 D2 U' B2 L2 U2 R B D' R U B L'",
+          "U2 B U R2 D U2 L F L2 D L' D' L' D' L'",
+          "D F2 L2 D' U F' U R2 B D B' R D' F' L B2 L2"
+        ],
+        "digest": "8c3f0169c0e0ac6d3dc1a9a3a14d9b3ea8ebf41d36325dfee39f122ef6674d64",
+        "bytes": 91728,
+        "sizeBytes": 91728,
+        "attempts": [
+          {
+            "status": "ok",
+            "ms": 24853,
+            "outputDigest": "bafd621ec64043199a0188aa0c1c77da9b075561ef3bc52b5299ad3a3b1d4c12",
+            "digest": "8c3f0169c0e0ac6d3dc1a9a3a14d9b3ea8ebf41d36325dfee39f122ef6674d64",
+            "score": 841818,
+            "answered": 10,
+            "solved": 10
+          },
+          {
+            "status": "ok",
+            "ms": 26992,
+            "outputDigest": "bafd621ec64043199a0188aa0c1c77da9b075561ef3bc52b5299ad3a3b1d4c12",
+            "digest": "8c3f0169c0e0ac6d3dc1a9a3a14d9b3ea8ebf41d36325dfee39f122ef6674d64",
+            "score": 841818,
+            "answered": 10,
+            "solved": 10
+          }
+        ]
+      },
+      {
+        "set": 11,
+        "status": "scored",
+        "officialScore": 841265,
+        "score": 841265,
+        "passed": true,
+        "answered": 10,
+        "deterministic": true,
+        "times": [
+          24269,
+          25240
+        ],
+        "lengths": [
+          18,
+          16,
+          17,
+          18,
+          17,
+          16,
+          18,
+          16,
+          17,
+          17
+        ],
+        "words": [
+          "R2 U' L B2 U' R D' R' L D F2 L2 F' L2 B' L2 D2 R2",
+          "U2 R D' L D' R2 F R U R' F2 R D2 F R' U'",
+          "U L' B D' L2 U' F2 R2 D2 R' U F' R' D' R2 D' L",
+          "D2 B' R' D2 R D' B' U' F2 R F2 U2 R' L2 F B L D",
+          "D F' B2 D B2 D' R2 U' F2 D2 L2 F' D B' D L F",
+          "D R2 F2 U2 B2 D F D2 B U' B2 U R B L B2",
+          "L B' F R' U' B2 F2 R2 F D2 R B' L U2 F U B R2",
+          "U2 L F2 R' B' D' R U' B2 U' B2 U' B2 U2 L D'",
+          "F' R' B' F2 D2 R2 D B' U2 L D B' L2 U' B L2 B",
+          "U2 L2 U' F' L2 B' R2 U F B R2 B U2 F2 U F2 R2"
+        ],
+        "digest": "b5699c2b5aea32431550b916cf2ff98811f7ef06f9ce365e2d65ffb42a94427f",
+        "bytes": 91728,
+        "sizeBytes": 91728,
+        "attempts": [
+          {
+            "status": "ok",
+            "ms": 24269,
+            "outputDigest": "4d786e6e47cf38c8de98eb51f9de24f911429cf0d2b2a75b1d056d979415c275",
+            "digest": "b5699c2b5aea32431550b916cf2ff98811f7ef06f9ce365e2d65ffb42a94427f",
+            "score": 841265,
+            "answered": 10,
+            "solved": 10
+          },
+          {
+            "status": "ok",
+            "ms": 25240,
+            "outputDigest": "4d786e6e47cf38c8de98eb51f9de24f911429cf0d2b2a75b1d056d979415c275",
+            "digest": "b5699c2b5aea32431550b916cf2ff98811f7ef06f9ce365e2d65ffb42a94427f",
+            "score": 841265,
+            "answered": 10,
+            "solved": 10
+          }
+        ]
+      }
+    ]
+  },
+  "optimal": [
+    {
+      "score": 873631,
+      "rows": [
+        {
+          "optimal": 16,
+          "par": 14,
+          "moves": "D' F L2 B' D' L' B' U' R2 B R2 D L2 D' F' D2",
+          "points": 812.5
+        },
+        {
+          "optimal": 17,
+          "par": 15,
+          "moves": "R U B U2 D B' D' B U D L2 B2 L F' B R U",
+          "points": 822.8373702422145
+        },
+        {
+          "optimal": 16,
+          "par": 15,
+          "moves": "R2 U R2 U2 D' R B U' R2 B' L2 B D2 L B D",
+          "points": 903.125
+        },
+        {
+          "optimal": 18,
+          "par": 16,
+          "moves": "D F2 B U' L2 D2 R F' D F U2 L U D' B' D2 R L",
+          "points": 832.0987654320987
+        },
+        {
+          "optimal": 17,
+          "par": 16,
+          "moves": "L' B2 D F' B' L2 B2 R' F' U B' U2 F' L2 F2 D' B2",
+          "points": 908.6505190311418
+        },
+        {
+          "optimal": 18,
+          "par": 16,
+          "moves": "R F' L' B2 L F U L F' D B2 D F' R F R' U D2",
+          "points": 832.0987654320987
+        },
+        {
+          "optimal": 16,
+          "par": 14,
+          "moves": "L' U2 B D L U' B' L2 B R' L U2 L F' B U2",
+          "points": 812.5
+        },
+        {
+          "optimal": 16,
+          "par": 14,
+          "moves": "U2 R2 F' B' R2 D L B R U' F2 R U L D U",
+          "points": 812.5
+        },
+        {
+          "optimal": 16,
+          "par": 16,
+          "moves": "L F D' L B' R' U R2 U2 R U2 F2 U B' L' D'",
+          "points": 1000
+        },
+        {
+          "optimal": 16,
+          "par": 16,
+          "moves": "D' F2 B' U2 F' B' U L2 F U' F' U2 D2 L B R2",
+          "points": 1000
+        }
+      ]
+    },
+    {
+      "score": 844820,
+      "rows": [
+        {
+          "optimal": 16,
+          "par": 14,
+          "moves": "U F' D2 L U2 D' F2 U' L' F R2 L' D2 B2 U2 D'",
+          "points": 812.5
+        },
+        {
+          "optimal": 16,
+          "par": 15,
+          "moves": "F' L' F R' D' F' D B U' L2 U D' B2 R2 B' D'",
+          "points": 903.125
+        },
+        {
+          "optimal": 16,
+          "par": 14,
+          "moves": "B2 U2 R' F2 B2 U2 R2 D' F U D L B R2 B L2",
+          "points": 812.5
+        },
+        {
+          "optimal": 17,
+          "par": 15,
+          "moves": "B2 D' B L' U B R2 U' L2 U' F' L' F D2 B' R2 U2",
+          "points": 822.8373702422145
+        },
+        {
+          "optimal": 18,
+          "par": 16,
+          "moves": "R2 L2 B2 U2 L B' D R F' U' F L2 F B' R2 B' D2 F",
+          "points": 832.0987654320987
+        },
+        {
+          "optimal": 17,
+          "par": 15,
+          "moves": "L' D' B U B2 D2 R2 D B' D R' U2 F L' F' R2 D'",
+          "points": 822.8373702422145
+        },
+        {
+          "optimal": 16,
+          "par": 14,
+          "moves": "L' D R' D R' B' D2 R B L' U' B' L D2 L2 F'",
+          "points": 812.5
+        },
+        {
+          "optimal": 17,
+          "par": 16,
+          "moves": "R2 D R' L' B D2 F' D' R' D2 F2 R' U F D2 B' L'",
+          "points": 908.6505190311418
+        },
+        {
+          "optimal": 16,
+          "par": 14,
+          "moves": "B2 L2 D' R' B' U R L U' F2 L2 U' F2 L2 B' R'",
+          "points": 812.5
+        },
+        {
+          "optimal": 17,
+          "par": 16,
+          "moves": "F B D2 B D' L B2 D' B L2 B D2 B2 U2 R2 L B2",
+          "points": 908.6505190311418
+        }
+      ]
+    },
+    {
+      "score": 843414,
+      "rows": [
+        {
+          "optimal": 16,
+          "par": 14,
+          "moves": "B L' F2 U' R D B' R D2 R2 D' R F2 B2 D2 R2",
+          "points": 812.5
+        },
+        {
+          "optimal": 16,
+          "par": 14,
+          "moves": "D' B2 R2 L' U2 R' F' R' L D' L' U' L2 U R2 U",
+          "points": 812.5
+        },
+        {
+          "optimal": 16,
+          "par": 14,
+          "moves": "L U2 F2 U2 F D2 F' D' B' R B D2 R' B' R2 B2",
+          "points": 812.5
+        },
+        {
+          "optimal": 17,
+          "par": 15,
+          "moves": "R' F R' U' D B L2 U' D' R B' D' L' B2 L2 U' R2",
+          "points": 822.8373702422145
+        },
+        {
+          "optimal": 16,
+          "par": 14,
+          "moves": "U' D' B2 U2 F D2 B2 D R2 U2 L D B' D2 B' U'",
+          "points": 812.5
+        },
+        {
+          "optimal": 16,
+          "par": 15,
+          "moves": "U' R' L2 D2 F' R F2 R' L' B2 U' D L F' R' B",
+          "points": 903.125
+        },
+        {
+          "optimal": 16,
+          "par": 14,
+          "moves": "D R U B2 L F' U B' R2 U2 R B2 L2 D' B' D2",
+          "points": 812.5
+        },
+        {
+          "optimal": 17,
+          "par": 15,
+          "moves": "U B' U2 D L' F' U F' D' B2 L' U' F2 L' D' R L2",
+          "points": 822.8373702422145
+        },
+        {
+          "optimal": 17,
+          "par": 15,
+          "moves": "B U2 R2 F' L2 B' L2 U' F' D L' U D2 B' L2 B L'",
+          "points": 822.8373702422145
+        },
+        {
+          "optimal": 16,
+          "par": 16,
+          "moves": "R' U' D' R2 L2 F D F' U F U' F D F2 B2 R'",
+          "points": 1000
+        }
+      ]
+    },
+    {
+      "score": 840231,
+      "rows": [
+        {
+          "optimal": 18,
+          "par": 16,
+          "moves": "B R' D' B U R2 U' R F L B2 R' D' L U' B2 U F",
+          "points": 832.0987654320987
+        },
+        {
+          "optimal": 17,
+          "par": 15,
+          "moves": "L' B2 R2 U' F2 U B2 U F U L B2 U2 R' L' D R2",
+          "points": 822.8373702422145
+        },
+        {
+          "optimal": 16,
+          "par": 14,
+          "moves": "R D' B2 D B L' F2 L2 B D F' U' L2 F U2 L",
+          "points": 812.5
+        },
+        {
+          "optimal": 17,
+          "par": 15,
+          "moves": "F' D' R U' L D B L D2 R2 F L2 U2 F U' L' F'",
+          "points": 822.8373702422145
+        },
+        {
+          "optimal": 18,
+          "par": 16,
+          "moves": "R F B' D' R2 F B' U D2 L' F2 D2 R' U2 F' R F2 U2",
+          "points": 832.0987654320987
+        },
+        {
+          "optimal": 16,
+          "par": 14,
+          "moves": "U' D B' R' F' B' L' D B L' B' R' L' D L2 U",
+          "points": 812.5
+        },
+        {
+          "optimal": 16,
+          "par": 14,
+          "moves": "L B L' U2 D2 L U2 R2 L' U' R D' R2 U D2 R",
+          "points": 812.5
+        },
+        {
+          "optimal": 16,
+          "par": 16,
+          "moves": "R D' L F2 L D' R' U B U2 R B2 L B2 R' F",
+          "points": 1000
+        },
+        {
+          "optimal": 17,
+          "par": 15,
+          "moves": "L D2 R' L2 U' B2 L2 B U L2 U R2 F D' L' R' D",
+          "points": 822.8373702422145
+        },
+        {
+          "optimal": 18,
+          "par": 16,
+          "moves": "L' D2 R2 B' R' U D R' F2 L2 D2 R2 L2 F R2 L' U2 R2",
+          "points": 832.0987654320987
+        }
+      ]
+    },
+    {
+      "score": 841495,
+      "rows": [
+        {
+          "optimal": 17,
+          "par": 16,
+          "moves": "R L2 U2 F' U L2 D F R D B' L' U F2 L' U2 F'",
+          "points": 908.6505190311418
+        },
+        {
+          "optimal": 17,
+          "par": 15,
+          "moves": "D' L2 F2 B2 L' D2 F R L' F2 L2 U D' F U' L2 B",
+          "points": 822.8373702422145
+        },
+        {
+          "optimal": 15,
+          "par": 14,
+          "moves": "D B R2 F D2 R F2 R F B2 U2 D2 L2 U2 F",
+          "points": 896.8888888888889
+        },
+        {
+          "optimal": 18,
+          "par": 16,
+          "moves": "U L B' D2 B2 R2 F R L' U F' U R2 F2 R' D L2 U2",
+          "points": 832.0987654320987
+        },
+        {
+          "optimal": 16,
+          "par": 14,
+          "moves": "U2 B2 L D' F' D L' F D B' L' U' D B U' D2",
+          "points": 812.5
+        },
+        {
+          "optimal": 17,
+          "par": 15,
+          "moves": "F R2 F2 U' L B2 U2 L' U F' R2 L' U2 R D' B U'",
+          "points": 822.8373702422145
+        },
+        {
+          "optimal": 18,
+          "par": 16,
+          "moves": "F2 B' L' B R D' R D' R U' D L F2 B2 D' F L2 F2",
+          "points": 832.0987654320987
+        },
+        {
+          "optimal": 17,
+          "par": 15,
+          "moves": "R' D' F D F' D' B2 R D2 L2 D R' D R2 L B2 U'",
+          "points": 822.8373702422145
+        },
+        {
+          "optimal": 18,
+          "par": 16,
+          "moves": "L2 B2 R2 U' F R2 F L F D' R' D L F B D2 F B",
+          "points": 832.0987654320987
+        },
+        {
+          "optimal": 18,
+          "par": 16,
+          "moves": "B2 U F D R L F U D2 B2 D' L2 D2 U' B' D R F'",
+          "points": 832.0987654320987
+        }
+      ]
+    },
+    {
+      "score": 826624,
+      "rows": [
+        {
+          "optimal": 16,
+          "par": 15,
+          "moves": "R B' R2 F' L2 F' R2 F' U2 B L F' U F2 L2 F2",
+          "points": 903.125
+        },
+        {
+          "optimal": 16,
+          "par": 14,
+          "moves": "L F2 B2 L F' B' L' U D F U D' R2 L2 D2 B",
+          "points": 812.5
+        },
+        {
+          "optimal": 18,
+          "par": 16,
+          "moves": "U R2 F2 L F2 R F L D' L B2 U2 B' D' L' B' R' B'",
+          "points": 832.0987654320987
+        },
+        {
+          "optimal": 16,
+          "par": 14,
+          "moves": "U2 L2 F2 R' B2 U D2 R2 L' U' F2 U2 L F2 U2 D",
+          "points": 812.5
+        },
+        {
+          "optimal": 17,
+          "par": 15,
+          "moves": "B' U' R L F D2 F2 D F2 L2 D B L R2 D L' F",
+          "points": 822.8373702422145
+        },
+        {
+          "optimal": 16,
+          "par": 14,
+          "moves": "D' L2 F2 D2 R2 F D' F2 U' L B U' D2 R F2 L'",
+          "points": 812.5
+        },
+        {
+          "optimal": 17,
+          "par": 15,
+          "moves": "F' R2 B' L' B D' F' B D L2 F U' L D' R' L B",
+          "points": 822.8373702422145
+        },
+        {
+          "optimal": 17,
+          "par": 15,
+          "moves": "F' R D2 B' L' B' R2 U' L' F2 U2 B' L F2 B2 R' D2",
+          "points": 822.8373702422145
+        },
+        {
+          "optimal": 16,
+          "par": 14,
+          "moves": "D2 L' F' R U' B2 R' D2 B2 L' D' B2 R2 F' L' B'",
+          "points": 812.5
+        },
+        {
+          "optimal": 16,
+          "par": 14,
+          "moves": "B' U2 L2 B2 D' F2 D' F2 R' D F L' D' R' U' F'",
+          "points": 812.5
+        }
+      ]
+    },
+    {
+      "score": 844258,
+      "rows": [
+        {
+          "optimal": 17,
+          "par": 15,
+          "moves": "U2 F' R L2 B U2 B2 D' B U B' R' B2 R' U' B2 L2",
+          "points": 822.8373702422145
+        },
+        {
+          "optimal": 16,
+          "par": 16,
+          "moves": "U' B R2 F R F L U L B U D R D R2 L'",
+          "points": 1000
+        },
+        {
+          "optimal": 18,
+          "par": 16,
+          "moves": "U' R2 B' U F' D' B' R F2 D' F2 D2 B2 R F' B L2 F2",
+          "points": 832.0987654320987
+        },
+        {
+          "optimal": 18,
+          "par": 16,
+          "moves": "R' U R B' U2 D2 F D2 L U' L' D2 R2 U2 R U2 F2 L2",
+          "points": 832.0987654320987
+        },
+        {
+          "optimal": 17,
+          "par": 15,
+          "moves": "F L F2 R2 D L2 U' F2 B2 D F' D2 L2 D' B R' U",
+          "points": 822.8373702422145
+        },
+        {
+          "optimal": 18,
+          "par": 16,
+          "moves": "B2 U F' U B' U2 B2 R D2 R U2 R U B' L2 D' F2 U",
+          "points": 832.0987654320987
+        },
+        {
+          "optimal": 17,
+          "par": 15,
+          "moves": "B2 D R' L2 U D R D B2 U F2 D' L F U' L' U2",
+          "points": 822.8373702422145
+        },
+        {
+          "optimal": 17,
+          "par": 15,
+          "moves": "U' F' B2 R F R2 L D' L U2 R2 F2 U2 B2 L F D'",
+          "points": 822.8373702422145
+        },
+        {
+          "optimal": 17,
+          "par": 15,
+          "moves": "D L2 B2 U2 D B' R2 D F D2 R F U2 B L F2 U",
+          "points": 822.8373702422145
+        },
+        {
+          "optimal": 18,
+          "par": 16,
+          "moves": "B2 U2 D' R B' U2 R U D' R2 U F2 D' R' F' U2 D' F'",
+          "points": 832.0987654320987
+        }
+      ]
+    },
+    {
+      "score": 849846,
+      "rows": [
+        {
+          "optimal": 17,
+          "par": 15,
+          "moves": "D' B2 R2 D2 F2 R2 B D2 L' B R2 F' B D' L2 U' B'",
+          "points": 822.8373702422145
+        },
+        {
+          "optimal": 16,
+          "par": 16,
+          "moves": "B D F2 L2 U' B D' L2 U L2 B' R2 B' U' F2 D'",
+          "points": 1000
+        },
+        {
+          "optimal": 17,
+          "par": 16,
+          "moves": "F' D F D' R U2 D B R' L2 D' F' U R B2 R2 L'",
+          "points": 908.6505190311418
+        },
+        {
+          "optimal": 16,
+          "par": 14,
+          "moves": "F2 U L' F' D2 L2 D' R2 B' R B2 U R' L2 D2 B2",
+          "points": 812.5
+        },
+        {
+          "optimal": 16,
+          "par": 14,
+          "moves": "F2 U' B2 R2 L' D2 R' L U2 D2 B L2 F' R' D U'",
+          "points": 812.5
+        },
+        {
+          "optimal": 17,
+          "par": 15,
+          "moves": "R F' B' L U F' D R2 D' F2 D2 B D B' L2 U' D'",
+          "points": 822.8373702422145
+        },
+        {
+          "optimal": 18,
+          "par": 16,
+          "moves": "R' D F D R' B2 U' R' F L B' R2 D' F R' F B2 R2",
+          "points": 832.0987654320987
+        },
+        {
+          "optimal": 17,
+          "par": 15,
+          "moves": "U L' U D2 L F' R2 B' L F2 L2 F' U B' D' L2 B2",
+          "points": 822.8373702422145
+        },
+        {
+          "optimal": 18,
+          "par": 16,
+          "moves": "D2 R' F D2 R2 F2 D' R' F' R2 L' F B' L2 U F' R B'",
+          "points": 832.0987654320987
+        },
+        {
+          "optimal": 18,
+          "par": 16,
+          "moves": "U2 D L' U2 F R B R B2 U' F2 U L2 F' D R' B2 D'",
+          "points": 832.0987654320987
+        }
+      ]
+    },
+    {
+      "score": 838199,
+      "rows": [
+        {
+          "optimal": 17,
+          "par": 15,
+          "moves": "D F L2 F B2 L' B' L B' D2 F R2 U2 D' B2 L2 D'",
+          "points": 822.8373702422145
+        },
+        {
+          "optimal": 18,
+          "par": 16,
+          "moves": "L' F' L2 U' B2 L' U B U D' F2 R2 U' B2 R2 U' F2 R",
+          "points": 832.0987654320987
+        },
+        {
+          "optimal": 16,
+          "par": 14,
+          "moves": "L2 F' R' F2 L' U R' L B2 U' L2 B' L' U2 B2 U2",
+          "points": 812.5
+        },
+        {
+          "optimal": 17,
+          "par": 15,
+          "moves": "R2 F' R L' F' L2 U' L D' F2 R L B2 U2 B' R2 U2",
+          "points": 822.8373702422145
+        },
+        {
+          "optimal": 16,
+          "par": 15,
+          "moves": "R' D' L D' B U' D' R2 U R2 F B' D' B' R2 D2",
+          "points": 903.125
+        },
+        {
+          "optimal": 17,
+          "par": 15,
+          "moves": "B U D' B' L' U D' F' D F B' D2 R2 B' D L D",
+          "points": 822.8373702422145
+        },
+        {
+          "optimal": 16,
+          "par": 14,
+          "moves": "D B U' D' B' U' B R2 D F2 B R F U R2 L'",
+          "points": 812.5
+        },
+        {
+          "optimal": 18,
+          "par": 16,
+          "moves": "L' D' B' R L D2 L U2 B' U L' D R B2 R' L' D2 R",
+          "points": 832.0987654320987
+        },
+        {
+          "optimal": 17,
+          "par": 16,
+          "moves": "F' B D2 B R D2 R' D' R2 U' B2 U' R' F R2 F B'",
+          "points": 908.6505190311418
+        },
+        {
+          "optimal": 16,
+          "par": 14,
+          "moves": "D2 F2 L2 D' L' F2 L2 U' B' R' F D2 L' U2 R2 L2",
+          "points": 812.5
+        }
+      ]
+    },
+    {
+      "score": 846601,
+      "rows": [
+        {
+          "optimal": 18,
+          "par": 16,
+          "moves": "R2 B U' D2 R2 L' B D B2 U' B' D B' U2 R' B' F2 D",
+          "points": 832.0987654320987
+        },
+        {
+          "optimal": 18,
+          "par": 16,
+          "moves": "R' U' D2 F L2 D L' F L U2 B U' F' L2 B' D' F2 U",
+          "points": 832.0987654320987
+        },
+        {
+          "optimal": 16,
+          "par": 14,
+          "moves": "R' F2 D' F L F2 L' U' B L B R' L' D B2 L",
+          "points": 812.5
+        },
+        {
+          "optimal": 16,
+          "par": 15,
+          "moves": "F2 R B' R2 B' R' U F2 R' L' U2 B2 R' D L2 D",
+          "points": 903.125
+        },
+        {
+          "optimal": 16,
+          "par": 15,
+          "moves": "B2 R2 L U' R2 F U' R' F D2 R D F' L' U2 F2",
+          "points": 903.125
+        },
+        {
+          "optimal": 18,
+          "par": 16,
+          "moves": "D' L U' R L B R U' R F' D R' L2 F D2 B L D2",
+          "points": 832.0987654320987
+        },
+        {
+          "optimal": 16,
+          "par": 14,
+          "moves": "R' L2 D2 B2 U B' U' L F' R2 F' B U R F2 B2",
+          "points": 812.5
+        },
+        {
+          "optimal": 17,
+          "par": 15,
+          "moves": "U2 L2 U' D2 L' U' B2 U2 D L U D2 F B2 U' D' R'",
+          "points": 822.8373702422145
+        },
+        {
+          "optimal": 16,
+          "par": 14,
+          "moves": "D2 B2 L U' F2 D2 L' D B' D R2 L U2 D2 F2 B",
+          "points": 812.5
+        },
+        {
+          "optimal": 16,
+          "par": 15,
+          "moves": "F' L2 B' D F D B2 R D B2 D2 B2 U' L2 B L",
+          "points": 903.125
+        }
+      ]
+    },
+    {
+      "score": 856467,
+      "rows": [
+        {
+          "optimal": 17,
+          "par": 15,
+          "moves": "D L U2 F L2 D B L2 U2 D L' D2 B' U2 B2 U' D2",
+          "points": 822.8373702422145
+        },
+        {
+          "optimal": 16,
+          "par": 14,
+          "moves": "F2 R U2 L2 F' L D' R' B2 U R2 D2 L2 R' B' D'",
+          "points": 812.5
+        },
+        {
+          "optimal": 18,
+          "par": 16,
+          "moves": "F' R' B' D' L F2 B' D2 R2 L' D2 B2 D' F' B R' D R'",
+          "points": 832.0987654320987
+        },
+        {
+          "optimal": 17,
+          "par": 16,
+          "moves": "R' U D B' U B' D' L D' B D F2 D' L' D F2 R",
+          "points": 908.6505190311418
+        },
+        {
+          "optimal": 17,
+          "par": 16,
+          "moves": "L2 B2 D2 R' L U' R' F' U2 L2 F' D2 F2 L' B2 U R",
+          "points": 908.6505190311418
+        },
+        {
+          "optimal": 18,
+          "par": 16,
+          "moves": "L F2 U B' L' B D2 F R' L F R L2 B L' U L2 F2",
+          "points": 832.0987654320987
+        },
+        {
+          "optimal": 16,
+          "par": 14,
+          "moves": "R2 F' D' B' D2 L B' R2 L F2 L D F2 L' B D2",
+          "points": 812.5
+        },
+        {
+          "optimal": 16,
+          "par": 14,
+          "moves": "R U' L F' L D' R U' B2 L D2 L' B' L2 B D'",
+          "points": 812.5
+        },
+        {
+          "optimal": 15,
+          "par": 16,
+          "moves": "U2 B U R2 D U2 L F L2 D L' D' L' D' L'",
+          "points": 1000
+        },
+        {
+          "optimal": 17,
+          "par": 15,
+          "moves": "D F2 L2 U D' F' U R2 B D B' R D' F' L B2 L2",
+          "points": 822.8373702422145
+        }
+      ]
+    },
+    {
+      "score": 848920,
+      "rows": [
+        {
+          "optimal": 18,
+          "par": 16,
+          "moves": "R' D' B R U2 R2 U2 R U2 R B' L' D F2 D2 F D2 R2",
+          "points": 832.0987654320987
+        },
+        {
+          "optimal": 16,
+          "par": 16,
+          "moves": "U2 R D' L D' R2 F R U R' F2 R D2 F R' U'",
+          "points": 1000
+        },
+        {
+          "optimal": 17,
+          "par": 15,
+          "moves": "U L' B D' L2 U' F2 R2 D2 R' U F' R' D' R2 D' L",
+          "points": 822.8373702422145
+        },
+        {
+          "optimal": 17,
+          "par": 16,
+          "moves": "U' D F' D2 F' R' U' B L' B' R' F U' B L' B2 R2",
+          "points": 908.6505190311418
+        },
+        {
+          "optimal": 17,
+          "par": 15,
+          "moves": "D F' B2 D B2 D' R2 U' F2 D2 L2 F' D B' D L F",
+          "points": 822.8373702422145
+        },
+        {
+          "optimal": 16,
+          "par": 14,
+          "moves": "D R2 F2 U2 B2 D F D2 B U' B2 U R B L B2",
+          "points": 812.5
+        },
+        {
+          "optimal": 18,
+          "par": 16,
+          "moves": "B' U2 L2 B U' R2 D' B2 D L D2 B' R2 U B2 R B' R2",
+          "points": 832.0987654320987
+        },
+        {
+          "optimal": 16,
+          "par": 14,
+          "moves": "U2 L F2 R' B' D' R U' B2 U' B2 U' B2 U2 L D'",
+          "points": 812.5
+        },
+        {
+          "optimal": 17,
+          "par": 15,
+          "moves": "R B' L' D R2 F' D2 R D B2 D' B' F D B2 L' D'",
+          "points": 822.8373702422145
+        },
+        {
+          "optimal": 17,
+          "par": 15,
+          "moves": "U2 L2 U' F' L2 B' R2 U F B R2 B U2 F2 U F2 R2",
+          "points": 822.8373702422145
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "image": "node@sha256:de170b39439eb0e5a3444ad7d60b015614a381e10fecae2e30ec9e735122f38d",
+  "practice": {
+    "source": "59e347b6fb934620e930b14e76a9f4dd8fe4a219",
+    "sizeBytes": 112232,
+    "score": 835615,
+    "digest": "5bbaabb5ed1839ddce87884a82e1bcb9a58db0921784eff87420698c98f35410",
+    "times": [
+      40234,
+      35694
+    ],
+    "rows": [
+      {
+        "id": "i001",
+        "par": 14,
+        "valid": true,
+        "solved": true,
+        "length": 16,
+        "points": 812.5,
+        "word": "B2 U B2 L D L2 U2 B L2 B2 D2 F2 B2 D' F2 D2"
+      },
+      {
+        "id": "i002",
+        "par": 15,
+        "valid": true,
+        "solved": true,
+        "length": 17,
+        "points": 822.8373702422145,
+        "word": "F2 U F' L' F' R2 U2 F R2 B' U' L F2 D L2 U L"
+      },
+      {
+        "id": "i003",
+        "par": 14,
+        "valid": true,
+        "solved": true,
+        "length": 16,
+        "points": 812.5,
+        "word": "U L2 D R L' B D2 R D' R2 L U' F2 L' F2 R'"
+      },
+      {
+        "id": "i004",
+        "par": 14,
+        "valid": true,
+        "solved": true,
+        "length": 15,
+        "points": 896.8888888888889,
+        "word": "B' L' D R2 D' U' R D' R' D2 B L' D F L2"
+      },
+      {
+        "id": "i005",
+        "par": 16,
+        "valid": true,
+        "solved": true,
+        "length": 17,
+        "points": 908.6505190311418,
+        "word": "R2 F' B D' B2 D R D L2 F' R' B U2 D2 B' U2 B"
+      },
+      {
+        "id": "i006",
+        "par": 14,
+        "valid": true,
+        "solved": true,
+        "length": 16,
+        "points": 812.5,
+        "word": "B2 D' F2 R U' D B U L U' B2 U2 D2 B L2 D"
+      },
+      {
+        "id": "i007",
+        "par": 14,
+        "valid": true,
+        "solved": true,
+        "length": 16,
+        "points": 812.5,
+        "word": "D2 R' D2 F D' R2 D2 L U2 B2 R2 F U B U2 R2"
+      },
+      {
+        "id": "i008",
+        "par": 15,
+        "valid": true,
+        "solved": true,
+        "length": 17,
+        "points": 822.8373702422145,
+        "word": "F2 R' D' U' B' D' B' U' F B' L2 U2 B R2 L F' B"
+      },
+      {
+        "id": "i009",
+        "par": 16,
+        "valid": true,
+        "solved": true,
+        "length": 18,
+        "points": 832.0987654320987,
+        "word": "F U2 L2 F2 R U2 R D2 R F2 B' D' F L B' U2 L F"
+      },
+      {
+        "id": "i010",
+        "par": 15,
+        "valid": true,
+        "solved": true,
+        "length": 17,
+        "points": 822.8373702422145,
+        "word": "U2 D2 F2 U2 B' R2 U' R' U2 R2 L2 F' B2 R2 B L' B'"
+      }
+    ]
+  },
+  "publicHouse": {
+    "source": "make.fun kit baselines/two-phase",
+    "hash": "55d1f89725d071b0bc50ddc64bc9c909b568a9fb7d9eb3a706677f62e8f2c268",
+    "seed": "fb8f7b6472ae3d7db9fe5c3bdabaead3ef5ebcd01f344659960f09844fca3f99",
+    "meanScore": 584097,
+    "perDraw": [
+      {
+        "set": 0,
+        "score": 583140,
+        "digest": "89a79b54ecf4a6e2fa36251fc4eca8ef315e041ce0cd175ae9a3c0c21b078664"
+      },
+      {
+        "set": 1,
+        "score": 574884,
+        "digest": "79644a83dac4360e500940bb352faaffdd256b91111c69db9f331eb5086ed3af"
+      },
+      {
+        "set": 2,
+        "score": 556217,
+        "digest": "e2dda7b9bfb4d2eb788c3a2a59ffe7bf65d4c841129521e345f4ee1274928d5a"
+      },
+      {
+        "set": 3,
+        "score": 586268,
+        "digest": "953c4ab0e52c2cdd4df438be7e0799f05e3829d50650364de2fcb9efda0ac300"
+      },
+      {
+        "set": 4,
+        "score": 600311,
+        "digest": "f30006966a207b20d7c6eca2fd8baee1acd73e33533b52dcd7e952a457ea215c"
+      },
+      {
+        "set": 5,
+        "score": 556684,
+        "digest": "2b8d8b1ffd9f176de3beb77e54245d5c757db4cc5927bfa81f991f0cc93f10d8"
+      },
+      {
+        "set": 6,
+        "score": 605273,
+        "digest": "ccefbab873da79b1738d83c41d2c700b9dc4230d1ba321819effbfb0020328e8"
+      },
+      {
+        "set": 7,
+        "score": 594719,
+        "digest": "904da93b505c341910e639f60c56fc9245a74f8bbedebd55a3358008ae9336c5"
+      },
+      {
+        "set": 8,
+        "score": 580645,
+        "digest": "4d9dcf19c60bb18f866ef925c11fca8705cea30b317f1e0414d11ad21b2596d0"
+      },
+      {
+        "set": 9,
+        "score": 577018,
+        "digest": "81098a80f56cb2992f81c5b87e5d191a3be72a11fc4ee07d58293d12114e6924"
+      },
+      {
+        "set": 10,
+        "score": 595018,
+        "digest": "5642ac8939f7212b1e43e39f2e6d9959a7a0dd2dbc6c261f37172ad661483680"
+      },
+      {
+        "set": 11,
+        "score": 598981,
+        "digest": "adf5b46e5abe80758479ac150705171717778e25012fff75b198ecede362fd80"
+      }
+    ]
+  }
+}
