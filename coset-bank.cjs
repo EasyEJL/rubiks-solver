@@ -193,7 +193,11 @@ function makeSymmetricBank(tables, radius = 7, cornerGate = null) {
   function lookup(t, f, s, maxLength, callback) {
     return visit(t, f, s, maxLength, (id, g) => callback(decode(id, g)));
   }
-  return { lookup, visit, decode, size, radius };
+  function firstMove(id, transform) {
+    const code = codes[id];
+    return movesBySym[transform][code > 1 ? code % 19 - 1 : 3];
+  }
+  return { lookup, visit, decode, firstMove, size, radius };
 }
 
 module.exports = { makeSymmetricBank };
