@@ -1,7 +1,7 @@
 'use strict';
 const min2phase = require('./vendor/min2phase.cjs');
 const { CubieCube, moveCube } = min2phase.internals;
-const { makeCornerGate } = require('./corner-gate.cjs');
+const { makeCornerGate } = require('./research2/corner-fast.cjs');
 const { makeScanner } = require('./coset-scan.cjs');
 const inverse = (m) => 3 * ((m / 3) | 0) + 2 - (m % 3);
 const { solves } = require('./cube-replay.cjs');
@@ -114,6 +114,6 @@ function makeJoin(tables) {
     }
     return { moves: best, trials, survivors, matched, considered };
   }
-  return { improve, scanner };
+  return { improve, scanner, corners };
 }
 module.exports = { makeJoin };

@@ -339,6 +339,6 @@ function makeJoin(tables, leftDepth = 5, rightDepth = 5, externalBank = null) {
     }
     return { moves: best, examined, joins, improvements };
   }
-  return { improve, leftRows: left.nrows, leftWords: left.used };
+  return { improve, raw: left, leftRows: left.nrows, leftWords: left.used };
 }
 module.exports = { makeRaw, makeJoin, createChecker };

@@ -1,0 +1,113 @@
+{
+  "developmentSeed": "confirmation-hour-v2",
+  "primary": "portfolio",
+  "primaryRule": "Highest full development score among joins, portfolio and lean that scored every one of the three historically slowest signed draws within 52 seconds in the controlled calibration. Break a development-score tie by lower maximum calibration time.",
+  "design": "Twelve new paired draws, ten cubes each, two runs per frozen package. Two simultaneous one-CPU solvers at most. Run the offline reference outside the timing workload. The numerical study assigns zero to unranked draws. Competitor standings also consider pass status, snapshot size and submission ordering.",
+  "inclusion": "Signed control, low-cost prefix finisher, detour joins, additive portfolio, and the lean replacement portfolio. The development-only endpoint experiment delivered smaller gains; the standalone continuation shared search code and several gains with both portfolio variants.",
+  "candidates": [
+    {
+      "name": "signed",
+      "source": "78a8a0596146470ed55c7b2777ca8ac07ba9ab74",
+      "package": "9cab790d1847a3c83d1fb4806cd56b4ae8390bf5",
+      "developmentScore": 834104,
+      "developmentOptimal": 109,
+      "calibrated": [
+        {
+          "set": 2,
+          "status": "scored",
+          "ms": 30895
+        },
+        {
+          "set": 3,
+          "status": "scored",
+          "ms": 30763
+        },
+        {
+          "set": 7,
+          "status": "scored",
+          "ms": 37139
+        }
+      ]
+    },
+    {
+      "name": "prefix",
+      "source": "6a0377b103a53019f7dde51a0f7fd0736ab637ce",
+      "package": "bc84d7ee567526fd85646c30bbe30387ff372909",
+      "developmentScore": 835226,
+      "developmentOptimal": 111,
+      "calibrated": []
+    },
+    {
+      "name": "joins",
+      "source": "123c2343968af2e7e973b851b77c5a7fb8e8399d",
+      "package": "73c0c51476874775706ee6d62337e480f0c51583",
+      "developmentScore": 838813,
+      "developmentOptimal": 115,
+      "calibrated": [
+        {
+          "set": 2,
+          "status": "scored",
+          "ms": 34112
+        },
+        {
+          "set": 3,
+          "status": "scored",
+          "ms": 34620
+        },
+        {
+          "set": 7,
+          "status": "scored",
+          "ms": 39773
+        }
+      ]
+    },
+    {
+      "name": "portfolio",
+      "source": "dbb55af9bb986fd70fc924bb3777346276962094",
+      "package": "59e347b6fb934620e930b14e76a9f4dd8fe4a219",
+      "developmentScore": 839956,
+      "developmentOptimal": 117,
+      "calibrated": [
+        {
+          "set": 2,
+          "status": "scored",
+          "ms": 34538
+        },
+        {
+          "set": 3,
+          "status": "scored",
+          "ms": 32791
+        },
+        {
+          "set": 7,
+          "status": "scored",
+          "ms": 40359
+        }
+      ]
+    },
+    {
+      "name": "lean",
+      "source": "83d887b1f09d423ba1d48919c31faa7cca55d9d2",
+      "package": "9b1ccd9eeefec9f500465818d51c03af247929ac",
+      "developmentScore": 837714,
+      "developmentOptimal": 113,
+      "calibrated": [
+        {
+          "set": 2,
+          "status": "scored",
+          "ms": 27298
+        },
+        {
+          "set": 3,
+          "status": "scored",
+          "ms": 27902
+        },
+        {
+          "set": 7,
+          "status": "scored",
+          "ms": 28569
+        }
+      ]
+    }
+  ]
+}

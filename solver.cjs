@@ -5,10 +5,10 @@ const { phaseOne } = require('./phase-one.cjs');
 let phaseSearch;
 const workLimitSignal = Symbol('two-phase work budget');
 
-function initialize(tables) {
+function initialize(tables, buildPhase = phaseOne) {
   min2phase.initFull();
   if (tables) {
-    phaseSearch = phaseOne(tables);
+    phaseSearch = buildPhase(tables);
   }
 }
 

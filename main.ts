@@ -5,6 +5,12 @@ import database from './phase-database.cjs';
 import joins from './join-seven.cjs';
 import short from './coset-join.cjs';
 import extended from './extend-coset.cjs';
+import probes from './research2/permutation-probes.cjs';
+import canonical from './research2/ru-fast-one.cjs';
+import likelihood from './research2/policy-final.cjs';
+import perimeter from './research2/perimeter-join.cjs';
+import detours from './research3/detour-join.cjs';
+import budget from './forensic/budget/candidate.cjs';
 
 // The kit sets these directory overrides for local replays.
 const input = process.env.MAKEFUN_INPUT_DIR ?? '/input';
@@ -22,7 +28,8 @@ const cubes = readdirSync(input)
   });
 
 const table = database.initialize(9);
-solver.initialize(table);
+solver.initialize(table, canonical.prepare);
+probes.install(2);
 for (const c of cubes) {
   c.moves = solver.improve(c.session, 140000, 14, 2900000);
 }
@@ -67,4 +74,30 @@ if (unresolved.length) {
     }).moves;
   }
 }
+// Budget the extra search across the whole draw. Each pass only accepts
+// shorter solutions, and the order depends only on the input and incumbents.
+const ranked = cubes.filter(c => c.moves.length >= 17)
+  .sort((a, b) => b.moves.length - a.moves.length);
+// Several answers longer than the maximum scramble length identify an
+// unusually expensive draw. Limit it to the inexpensive prefix search.
+const crowded = ranked.filter(c => c.moves.length >= 19).length >= 3;
+if (ranked.length) {
+  const refine = likelihood.makeCandidateRefiner(table);
+  for (const [index, c] of ranked.entries()) {
+    c.moves = refine(c.facelets, c.moves, {
+      candidates: !crowded && index < 2 ? 48 : 4, probes: !crowded && index < 2 ? 2800 : 900,
+      shortCandidates: 4, joint: !crowded && index === 0
+    });
+  }
+}
+const remaining = ranked.filter(c => c.moves.length >= 18)
+  .sort((a, b) => b.moves.length - a.moves.length).slice(0, 2);
+if (!crowded && remaining.length) {
+  const shell = perimeter.makePerimeter(table, deep.scanner.bank, deep.corners, 6);
+  for (const c of remaining) {
+    c.moves = shell.improve(c.facelets, c.moves, {radius: 8, maxPairs: 900000, maxTails: 8}).moves;
+  }
+}
+detours.refineSet(cubes, table, quick, deep);
+if (!crowded) budget.resumeSet(cubes, table, deep);
 for (const c of cubes) writeFileSync(c.file, c.moves.join(' ') + '\n');

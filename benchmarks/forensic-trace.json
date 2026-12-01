@@ -1,0 +1,1204 @@
+{
+  "seed": "confirmation-hour-v2",
+  "matchedSignedOutputDigests": [
+    "65c2154d212bda47ae6c333bcf804173b22c05f93d45ba5020aa1e4410549a3e",
+    "568600e5165c7ca00a052a25ea9bcee96731b7593973bca98296f11974c549bc",
+    "3ee923361cad4f9cc8fc672a5dee25f52bba4a8cdbf62db40b0eea8aec3b97a0",
+    "49510e51892f2ed95f3920d98dc9466b204948eb3a27fb5ec37a6c189b52ae83",
+    "76dd6cf7b5e1babb4202e6ae501326b161af526365fea789bb18a337c91d6e12",
+    "48e9c5f395b2c8b10ff4effd9bb220246a7bca7ad0893ceba3d76857cc983c6d",
+    "f9eb02962785fe9020e04cc9a49038fb5d2c82e2a4bf7e925ae8b42714a3b0a0",
+    "3956aba69c348d1b0d5f9d8842e16b0f784e09d2c5b4cd0d117f548ca9332e80",
+    "5f51ff44a1ae4d63eaabcc3345440e18a429540729a9c3b1b6e313d41f29932b",
+    "79344aa75531103a227d6059dee99e980353ea57b51ef0c0d6e5115bf7c72bca",
+    "eeb8a8b619bdbfa2f7a24c52344a1e37cc8151e872b71c6281a1a417719a95b5",
+    "bd652ad094a96ddd85601b5fd9ac1acbb94a22912e4af0cf71da678dbf666283"
+  ],
+  "misses": {
+    "n": 11,
+    "one": 9,
+    "min": 1,
+    "median": 1,
+    "max": 2
+  },
+  "alreadyOptimal": {
+    "n": 109,
+    "one": 58,
+    "min": 1,
+    "median": 1,
+    "max": 20
+  },
+  "properWindowsChecked": 370,
+  "repairableWindows": [
+    {
+      "cube": 25,
+      "start": 0,
+      "length": 16,
+      "shortest": 15
+    },
+    {
+      "cube": 63,
+      "start": 1,
+      "length": 17,
+      "shortest": 15
+    },
+    {
+      "cube": 72,
+      "start": 0,
+      "length": 17,
+      "shortest": 16
+    }
+  ],
+  "rows": [
+    {
+      "index": 24,
+      "draw": 2,
+      "id": "i005",
+      "signed": 18,
+      "optimal": 17,
+      "submittedMoves": "U D R2 B L' F R U B2 L2 U2 R' D2 R' U' R F' U",
+      "optimalWitnesses": [
+        "D' F L' F2 B2 L2 F' R F D2 L2 U D' F2 U' F' B"
+      ],
+      "stages": [
+        {
+          "stage": "fallback",
+          "before": null,
+          "after": 21
+        },
+        {
+          "stage": "initial",
+          "probes": 140000,
+          "target": 14,
+          "work": 2900000,
+          "workUsed": 1534602,
+          "actualProbes": 140000,
+          "wasFinished": false,
+          "finished": false,
+          "remainingWork": 1365398,
+          "phaseOneDepth": 13,
+          "searchLength": 13,
+          "before": 21,
+          "after": 18
+        },
+        {
+          "stage": "quick",
+          "limits": {
+            "rightDepth": 8,
+            "maxHits": 350000
+          },
+          "counters": {
+            "examined": 570234,
+            "joins": 355588,
+            "improvements": 0
+          },
+          "before": 18,
+          "after": 18
+        },
+        {
+          "stage": "continuation",
+          "probes": 192000,
+          "target": 14,
+          "work": 2880000,
+          "workUsed": 1931718,
+          "actualProbes": 192000,
+          "wasFinished": false,
+          "finished": false,
+          "remainingWork": 948282,
+          "phaseOneDepth": 13,
+          "searchLength": 13,
+          "before": 18,
+          "after": 18
+        },
+        {
+          "stage": "likelihood",
+          "limits": {
+            "candidates": 4,
+            "probes": 900,
+            "shortCandidates": 4,
+            "joint": false
+          },
+          "before": 18,
+          "after": 18
+        }
+      ],
+      "endpointCounterfactual": {
+        "ranks": [
+          8,
+          83
+        ],
+        "at7000": 17,
+        "at90000": 17
+      },
+      "shorterWindows": []
+    },
+    {
+      "index": 25,
+      "draw": 2,
+      "id": "i006",
+      "signed": 17,
+      "optimal": 16,
+      "submittedMoves": "R' L2 B' L' B2 D' F D' F' B2 L' F D2 F U2 F' D2",
+      "optimalWitnesses": [
+        "L' D' B' D' L B D' L' F D' L B2 U L2 B D2"
+      ],
+      "stages": [
+        {
+          "stage": "fallback",
+          "before": null,
+          "after": 19
+        },
+        {
+          "stage": "initial",
+          "probes": 140000,
+          "target": 14,
+          "work": 2900000,
+          "workUsed": 1411896,
+          "actualProbes": 140000,
+          "wasFinished": false,
+          "finished": false,
+          "remainingWork": 1488104,
+          "phaseOneDepth": 12,
+          "searchLength": 12,
+          "before": 19,
+          "after": 17
+        },
+        {
+          "stage": "quick",
+          "limits": {
+            "rightDepth": 7,
+            "maxHits": 350000
+          },
+          "counters": {
+            "examined": 570234,
+            "joins": 161964,
+            "improvements": 0
+          },
+          "before": 17,
+          "after": 17
+        },
+        {
+          "stage": "continuation",
+          "probes": 128000,
+          "target": 14,
+          "work": 1920000,
+          "workUsed": 1194601,
+          "actualProbes": 128000,
+          "wasFinished": false,
+          "finished": false,
+          "remainingWork": 725399,
+          "phaseOneDepth": 13,
+          "searchLength": 13,
+          "before": 17,
+          "after": 17
+        },
+        {
+          "stage": "likelihood",
+          "limits": {
+            "candidates": 4,
+            "probes": 900,
+            "shortCandidates": 4,
+            "joint": false
+          },
+          "before": 17,
+          "after": 17
+        }
+      ],
+      "endpointCounterfactual": {
+        "ranks": [
+          104
+        ],
+        "at7000": 16,
+        "at90000": 16
+      },
+      "shorterWindows": [
+        {
+          "cube": 25,
+          "start": 0,
+          "length": 16,
+          "shortest": 15
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "draw": 2,
+      "id": "i007",
+      "signed": 19,
+      "optimal": 17,
+      "submittedMoves": "F' R2 F L2 D' L B L' F L2 D2 L2 U B2 D' F2 U L U",
+      "optimalWitnesses": [
+        "R2 F2 U2 B' L D L' U2 B R2 L' U' D' L B L' B'"
+      ],
+      "stages": [
+        {
+          "stage": "fallback",
+          "before": null,
+          "after": 20
+        },
+        {
+          "stage": "initial",
+          "probes": 140000,
+          "target": 14,
+          "work": 2900000,
+          "workUsed": 1493558,
+          "actualProbes": 140000,
+          "wasFinished": false,
+          "finished": false,
+          "remainingWork": 1406442,
+          "phaseOneDepth": 11,
+          "searchLength": 13,
+          "before": 20,
+          "after": 19
+        },
+        {
+          "stage": "quick",
+          "limits": {
+            "rightDepth": 8,
+            "maxHits": 350000
+          },
+          "counters": {
+            "examined": 570234,
+            "joins": 412822,
+            "improvements": 0
+          },
+          "before": 19,
+          "after": 19
+        },
+        {
+          "stage": "balanced7",
+          "limits": {
+            "cap": 4500000,
+            "slack": 1
+          },
+          "counters": {
+            "trials": 6073880,
+            "survivors": 209729,
+            "matched": 256882,
+            "considered": 6073880
+          },
+          "before": 19,
+          "after": 19
+        },
+        {
+          "stage": "continuation",
+          "probes": 256000,
+          "target": 14,
+          "work": 3840000,
+          "workUsed": 2533355,
+          "actualProbes": 256000,
+          "wasFinished": false,
+          "finished": false,
+          "remainingWork": 1306645,
+          "phaseOneDepth": 12,
+          "searchLength": 13,
+          "before": 19,
+          "after": 19
+        },
+        {
+          "stage": "quick",
+          "limits": {
+            "rightDepth": 9,
+            "maxHits": 250000
+          },
+          "counters": {
+            "examined": 332597,
+            "joins": 1500000,
+            "improvements": 0
+          },
+          "before": 19,
+          "after": 19
+        },
+        {
+          "stage": "likelihood",
+          "limits": {
+            "candidates": 48,
+            "probes": 2800,
+            "shortCandidates": 4,
+            "joint": true
+          },
+          "before": 19,
+          "after": 19
+        },
+        {
+          "stage": "perimeter",
+          "limits": {
+            "radius": 8,
+            "maxPairs": 900000,
+            "maxTails": 8
+          },
+          "counters": {
+            "pairs": 5199536,
+            "matches": 375904,
+            "probes": 146013,
+            "tests": 6188475
+          },
+          "before": 19,
+          "after": 19
+        }
+      ],
+      "endpointCounterfactual": {
+        "ranks": [
+          137
+        ],
+        "at7000": 19,
+        "at90000": 17
+      },
+      "shorterWindows": []
+    },
+    {
+      "index": 44,
+      "draw": 4,
+      "id": "i005",
+      "signed": 18,
+      "optimal": 17,
+      "submittedMoves": "B2 D2 L2 B' L2 B F' U2 R F2 L2 D L' F2 U2 B' F' L2",
+      "optimalWitnesses": [
+        "F2 D2 L2 B' L' U2 F2 B2 U' F B D2 R L F R L"
+      ],
+      "stages": [
+        {
+          "stage": "fallback",
+          "before": null,
+          "after": 19
+        },
+        {
+          "stage": "initial",
+          "probes": 140000,
+          "target": 14,
+          "work": 2900000,
+          "workUsed": 1524566,
+          "actualProbes": 140000,
+          "wasFinished": false,
+          "finished": false,
+          "remainingWork": 1375434,
+          "phaseOneDepth": 10,
+          "searchLength": 13,
+          "before": 19,
+          "after": 18
+        },
+        {
+          "stage": "quick",
+          "limits": {
+            "rightDepth": 8,
+            "maxHits": 350000
+          },
+          "counters": {
+            "examined": 570234,
+            "joins": 431856,
+            "improvements": 0
+          },
+          "before": 18,
+          "after": 18
+        },
+        {
+          "stage": "balanced7",
+          "limits": {
+            "cap": 4500000,
+            "slack": 1
+          },
+          "counters": {
+            "trials": 6004760,
+            "survivors": 69958,
+            "matched": 259301,
+            "considered": 6004760
+          },
+          "before": 18,
+          "after": 18
+        },
+        {
+          "stage": "continuation",
+          "probes": 228571,
+          "target": 14,
+          "work": 3428565,
+          "workUsed": 2297246,
+          "actualProbes": 228571,
+          "wasFinished": false,
+          "finished": false,
+          "remainingWork": 1131319,
+          "phaseOneDepth": 10,
+          "searchLength": 13,
+          "before": 18,
+          "after": 18
+        },
+        {
+          "stage": "quick",
+          "limits": {
+            "rightDepth": 9,
+            "maxHits": 250000
+          },
+          "counters": {
+            "examined": 330327,
+            "joins": 1500000,
+            "improvements": 0
+          },
+          "before": 18,
+          "after": 18
+        },
+        {
+          "stage": "likelihood",
+          "limits": {
+            "candidates": 48,
+            "probes": 2800,
+            "shortCandidates": 4,
+            "joint": true
+          },
+          "before": 18,
+          "after": 18
+        },
+        {
+          "stage": "perimeter",
+          "limits": {
+            "radius": 8,
+            "maxPairs": 900000,
+            "maxTails": 8
+          },
+          "counters": {
+            "pairs": 5303904,
+            "matches": 383236,
+            "probes": 46794,
+            "tests": 6241724
+          },
+          "before": 18,
+          "after": 18
+        }
+      ],
+      "endpointCounterfactual": {
+        "ranks": [
+          72,
+          135
+        ],
+        "at7000": 17,
+        "at90000": 17
+      },
+      "shorterWindows": []
+    },
+    {
+      "index": 45,
+      "draw": 4,
+      "id": "i006",
+      "signed": 18,
+      "optimal": 17,
+      "submittedMoves": "D R2 U' L F' R' D' L2 F B2 L U2 F2 R L B L2 D",
+      "optimalWitnesses": [
+        "L' U2 L' B R F R F D' L' F2 D B L F2 D B"
+      ],
+      "stages": [
+        {
+          "stage": "fallback",
+          "before": null,
+          "after": 21
+        },
+        {
+          "stage": "initial",
+          "probes": 140000,
+          "target": 14,
+          "work": 2900000,
+          "workUsed": 1513206,
+          "actualProbes": 140000,
+          "wasFinished": false,
+          "finished": false,
+          "remainingWork": 1386794,
+          "phaseOneDepth": 13,
+          "searchLength": 13,
+          "before": 21,
+          "after": 18
+        },
+        {
+          "stage": "quick",
+          "limits": {
+            "rightDepth": 8,
+            "maxHits": 350000
+          },
+          "counters": {
+            "examined": 570234,
+            "joins": 340952,
+            "improvements": 0
+          },
+          "before": 18,
+          "after": 18
+        },
+        {
+          "stage": "balanced7",
+          "limits": {
+            "cap": 4500000,
+            "slack": 1
+          },
+          "counters": {
+            "trials": 4492940,
+            "survivors": 57397,
+            "matched": 203852,
+            "considered": 4492940
+          },
+          "before": 18,
+          "after": 18
+        },
+        {
+          "stage": "continuation",
+          "probes": 228571,
+          "target": 14,
+          "work": 3428565,
+          "workUsed": 2244300,
+          "actualProbes": 228571,
+          "wasFinished": false,
+          "finished": false,
+          "remainingWork": 1184265,
+          "phaseOneDepth": 13,
+          "searchLength": 13,
+          "before": 18,
+          "after": 18
+        },
+        {
+          "stage": "likelihood",
+          "limits": {
+            "candidates": 48,
+            "probes": 2800,
+            "shortCandidates": 4,
+            "joint": false
+          },
+          "before": 18,
+          "after": 18
+        },
+        {
+          "stage": "perimeter",
+          "limits": {
+            "radius": 8,
+            "maxPairs": 900000,
+            "maxTails": 8
+          },
+          "counters": {
+            "pairs": 4269896,
+            "matches": 313777,
+            "probes": 45499,
+            "tests": 6262902
+          },
+          "before": 18,
+          "after": 18
+        }
+      ],
+      "endpointCounterfactual": {
+        "ranks": [
+          28
+        ],
+        "at7000": 18,
+        "at90000": 17
+      },
+      "shorterWindows": []
+    },
+    {
+      "index": 63,
+      "draw": 6,
+      "id": "i004",
+      "signed": 18,
+      "optimal": 16,
+      "submittedMoves": "B' R2 U2 F2 L B' L2 B' R2 D2 L U' L2 F2 D R2 U B2",
+      "optimalWitnesses": [
+        "B' L' U2 B R' F R2 F' U F' L2 F U' B' U2 D"
+      ],
+      "stages": [
+        {
+          "stage": "fallback",
+          "before": null,
+          "after": 20
+        },
+        {
+          "stage": "initial",
+          "probes": 140000,
+          "target": 14,
+          "work": 2900000,
+          "workUsed": 1437131,
+          "actualProbes": 140000,
+          "wasFinished": false,
+          "finished": false,
+          "remainingWork": 1462869,
+          "phaseOneDepth": 8,
+          "searchLength": 12,
+          "before": 20,
+          "after": 18
+        },
+        {
+          "stage": "quick",
+          "limits": {
+            "rightDepth": 8,
+            "maxHits": 350000
+          },
+          "counters": {
+            "examined": 570234,
+            "joins": 658714,
+            "improvements": 0
+          },
+          "before": 18,
+          "after": 18
+        },
+        {
+          "stage": "balanced7",
+          "limits": {
+            "cap": 4500000,
+            "slack": 1
+          },
+          "counters": {
+            "trials": 9614696,
+            "survivors": 142155,
+            "matched": 329781,
+            "considered": 9614696
+          },
+          "before": 18,
+          "after": 18
+        },
+        {
+          "stage": "continuation",
+          "probes": 192000,
+          "target": 14,
+          "work": 2880000,
+          "workUsed": 1819031,
+          "actualProbes": 192000,
+          "wasFinished": false,
+          "finished": false,
+          "remainingWork": 1060969,
+          "phaseOneDepth": 13,
+          "searchLength": 13,
+          "before": 18,
+          "after": 18
+        },
+        {
+          "stage": "likelihood",
+          "limits": {
+            "candidates": 4,
+            "probes": 900,
+            "shortCandidates": 4,
+            "joint": false
+          },
+          "before": 18,
+          "after": 18
+        },
+        {
+          "stage": "perimeter",
+          "limits": {
+            "radius": 8,
+            "maxPairs": 900000,
+            "maxTails": 8
+          },
+          "counters": {
+            "pairs": 5400000,
+            "matches": 365848,
+            "probes": 59194,
+            "tests": 4961552
+          },
+          "before": 18,
+          "after": 18
+        }
+      ],
+      "endpointCounterfactual": {
+        "ranks": [
+          2,
+          54
+        ],
+        "at7000": 18,
+        "at90000": 16
+      },
+      "shorterWindows": [
+        {
+          "cube": 63,
+          "start": 1,
+          "length": 17,
+          "shortest": 15
+        }
+      ]
+    },
+    {
+      "index": 66,
+      "draw": 6,
+      "id": "i007",
+      "signed": 18,
+      "optimal": 17,
+      "submittedMoves": "R D R' D' F' U F' U2 D F2 U L2 U D2 B L2 U2 B2",
+      "optimalWitnesses": [
+        "L' F U' R B' U2 L F2 U2 D R' F2 D B R' B D",
+        "F' R2 L' B' R' B R U F2 B' D B2 L D R' U2 L"
+      ],
+      "stages": [
+        {
+          "stage": "fallback",
+          "before": null,
+          "after": 21
+        },
+        {
+          "stage": "initial",
+          "probes": 140000,
+          "target": 14,
+          "work": 2900000,
+          "workUsed": 1462340,
+          "actualProbes": 140000,
+          "wasFinished": false,
+          "finished": false,
+          "remainingWork": 1437660,
+          "phaseOneDepth": 13,
+          "searchLength": 13,
+          "before": 21,
+          "after": 18
+        },
+        {
+          "stage": "quick",
+          "limits": {
+            "rightDepth": 8,
+            "maxHits": 350000
+          },
+          "counters": {
+            "examined": 570234,
+            "joins": 560418,
+            "improvements": 0
+          },
+          "before": 18,
+          "after": 18
+        },
+        {
+          "stage": "continuation",
+          "probes": 192000,
+          "target": 14,
+          "work": 2880000,
+          "workUsed": 1867002,
+          "actualProbes": 192000,
+          "wasFinished": false,
+          "finished": false,
+          "remainingWork": 1012998,
+          "phaseOneDepth": 13,
+          "searchLength": 13,
+          "before": 18,
+          "after": 18
+        },
+        {
+          "stage": "likelihood",
+          "limits": {
+            "candidates": 4,
+            "probes": 900,
+            "shortCandidates": 4,
+            "joint": false
+          },
+          "before": 18,
+          "after": 18
+        }
+      ],
+      "endpointCounterfactual": {
+        "ranks": [
+          64,
+          256
+        ],
+        "at7000": 17,
+        "at90000": 17
+      },
+      "shorterWindows": []
+    },
+    {
+      "index": 72,
+      "draw": 7,
+      "id": "i003",
+      "signed": 18,
+      "optimal": 17,
+      "submittedMoves": "U' F B2 L2 B L F' R' L2 U2 D L2 D' F2 D' L' D2 B'",
+      "optimalWitnesses": [
+        "R' L2 D' B D' R D R B' L D2 B2 D' B2 U F B'",
+        "R' L' B' L' B D' B R2 B' L D2 B2 D' B2 U F B'"
+      ],
+      "stages": [
+        {
+          "stage": "fallback",
+          "before": null,
+          "after": 21
+        },
+        {
+          "stage": "initial",
+          "probes": 140000,
+          "target": 14,
+          "work": 2900000,
+          "workUsed": 1561288,
+          "actualProbes": 140000,
+          "wasFinished": false,
+          "finished": false,
+          "remainingWork": 1338712,
+          "phaseOneDepth": 11,
+          "searchLength": 13,
+          "before": 21,
+          "after": 18
+        },
+        {
+          "stage": "quick",
+          "limits": {
+            "rightDepth": 8,
+            "maxHits": 350000
+          },
+          "counters": {
+            "examined": 570234,
+            "joins": 282672,
+            "improvements": 0
+          },
+          "before": 18,
+          "after": 18
+        },
+        {
+          "stage": "balanced7",
+          "limits": {
+            "cap": 4500000,
+            "slack": 1
+          },
+          "counters": {
+            "trials": 4141368,
+            "survivors": 60946,
+            "matched": 190251,
+            "considered": 4141368
+          },
+          "before": 18,
+          "after": 18
+        },
+        {
+          "stage": "continuation",
+          "probes": 240000,
+          "target": 14,
+          "work": 3600000,
+          "workUsed": 2480545,
+          "actualProbes": 240000,
+          "wasFinished": false,
+          "finished": false,
+          "remainingWork": 1119455,
+          "phaseOneDepth": 12,
+          "searchLength": 13,
+          "before": 18,
+          "after": 18
+        },
+        {
+          "stage": "quick",
+          "limits": {
+            "rightDepth": 9,
+            "maxHits": 250000
+          },
+          "counters": {
+            "examined": 413056,
+            "joins": 1500000,
+            "improvements": 0
+          },
+          "before": 18,
+          "after": 18
+        },
+        {
+          "stage": "likelihood",
+          "limits": {
+            "candidates": 48,
+            "probes": 2800,
+            "shortCandidates": 4,
+            "joint": false
+          },
+          "before": 18,
+          "after": 18
+        },
+        {
+          "stage": "perimeter",
+          "limits": {
+            "radius": 8,
+            "maxPairs": 900000,
+            "maxTails": 8
+          },
+          "counters": {
+            "pairs": 3983876,
+            "matches": 295311,
+            "probes": 45049,
+            "tests": 6262902
+          },
+          "before": 18,
+          "after": 18
+        }
+      ],
+      "endpointCounterfactual": {
+        "ranks": [
+          3,
+          8,
+          9,
+          59,
+          193,
+          198
+        ],
+        "at7000": 17,
+        "at90000": 17
+      },
+      "shorterWindows": [
+        {
+          "cube": 72,
+          "start": 0,
+          "length": 17,
+          "shortest": 16
+        }
+      ]
+    },
+    {
+      "index": 74,
+      "draw": 7,
+      "id": "i005",
+      "signed": 18,
+      "optimal": 17,
+      "submittedMoves": "B' R F B R2 B U' L2 F2 D2 F B2 D' B2 D' B2 D' R2",
+      "optimalWitnesses": [
+        "B U' D' F' B R' B' D F' R U L' U' B' R' B2 U'"
+      ],
+      "stages": [
+        {
+          "stage": "fallback",
+          "before": null,
+          "after": 20
+        },
+        {
+          "stage": "initial",
+          "probes": 140000,
+          "target": 14,
+          "work": 2900000,
+          "workUsed": 1435720,
+          "actualProbes": 140000,
+          "wasFinished": false,
+          "finished": false,
+          "remainingWork": 1464280,
+          "phaseOneDepth": 13,
+          "searchLength": 13,
+          "before": 20,
+          "after": 18
+        },
+        {
+          "stage": "quick",
+          "limits": {
+            "rightDepth": 8,
+            "maxHits": 350000
+          },
+          "counters": {
+            "examined": 570234,
+            "joins": 575476,
+            "improvements": 0
+          },
+          "before": 18,
+          "after": 18
+        },
+        {
+          "stage": "balanced7",
+          "limits": {
+            "cap": 4500000,
+            "slack": 1
+          },
+          "counters": {
+            "trials": 8534432,
+            "survivors": 112472,
+            "matched": 327404,
+            "considered": 8534432
+          },
+          "before": 18,
+          "after": 18
+        },
+        {
+          "stage": "continuation",
+          "probes": 240000,
+          "target": 14,
+          "work": 3600000,
+          "workUsed": 2219559,
+          "actualProbes": 240000,
+          "wasFinished": false,
+          "finished": false,
+          "remainingWork": 1380441,
+          "phaseOneDepth": 13,
+          "searchLength": 13,
+          "before": 18,
+          "after": 18
+        },
+        {
+          "stage": "likelihood",
+          "limits": {
+            "candidates": 4,
+            "probes": 900,
+            "shortCandidates": 4,
+            "joint": false
+          },
+          "before": 18,
+          "after": 18
+        }
+      ],
+      "endpointCounterfactual": {
+        "ranks": [
+          125
+        ],
+        "at7000": 18,
+        "at90000": 18
+      },
+      "shorterWindows": []
+    },
+    {
+      "index": 103,
+      "draw": 10,
+      "id": "i004",
+      "signed": 17,
+      "optimal": 16,
+      "submittedMoves": "U B' D' B2 D' R D2 F2 U' R2 L2 F' R2 F' B2 D F2",
+      "optimalWitnesses": [
+        "B2 L' F B2 R L2 B' D R' L' U B' L F L D"
+      ],
+      "stages": [
+        {
+          "stage": "fallback",
+          "before": null,
+          "after": 20
+        },
+        {
+          "stage": "initial",
+          "probes": 140000,
+          "target": 14,
+          "work": 2900000,
+          "workUsed": 1477905,
+          "actualProbes": 140000,
+          "wasFinished": false,
+          "finished": false,
+          "remainingWork": 1422095,
+          "phaseOneDepth": 13,
+          "searchLength": 13,
+          "before": 20,
+          "after": 17
+        },
+        {
+          "stage": "quick",
+          "limits": {
+            "rightDepth": 7,
+            "maxHits": 350000
+          },
+          "counters": {
+            "examined": 570234,
+            "joins": 85120,
+            "improvements": 0
+          },
+          "before": 17,
+          "after": 17
+        },
+        {
+          "stage": "balanced7",
+          "limits": {
+            "cap": 4500000,
+            "slack": 1
+          },
+          "counters": {
+            "trials": 7218632,
+            "survivors": 26368,
+            "matched": 278629,
+            "considered": 7218632
+          },
+          "before": 17,
+          "after": 17
+        },
+        {
+          "stage": "continuation",
+          "probes": 228571,
+          "target": 14,
+          "work": 3428565,
+          "workUsed": 2267275,
+          "actualProbes": 228571,
+          "wasFinished": false,
+          "finished": false,
+          "remainingWork": 1161290,
+          "phaseOneDepth": 10,
+          "searchLength": 13,
+          "before": 17,
+          "after": 17
+        },
+        {
+          "stage": "likelihood",
+          "limits": {
+            "candidates": 4,
+            "probes": 900,
+            "shortCandidates": 4,
+            "joint": false
+          },
+          "before": 17,
+          "after": 17
+        }
+      ],
+      "endpointCounterfactual": {
+        "ranks": [
+          49
+        ],
+        "at7000": 17,
+        "at90000": 16
+      },
+      "shorterWindows": []
+    },
+    {
+      "index": 111,
+      "draw": 11,
+      "id": "i002",
+      "signed": 17,
+      "optimal": 16,
+      "submittedMoves": "L2 U' R F' U' F' D L F2 L2 B U2 L D L D' L",
+      "optimalWitnesses": [
+        "B' L D' R' F2 D R' B' U L' B2 U' B' R2 U' R'"
+      ],
+      "stages": [
+        {
+          "stage": "fallback",
+          "before": null,
+          "after": 21
+        },
+        {
+          "stage": "initial",
+          "probes": 140000,
+          "target": 14,
+          "work": 2900000,
+          "workUsed": 1526200,
+          "actualProbes": 140000,
+          "wasFinished": false,
+          "finished": false,
+          "remainingWork": 1373800,
+          "phaseOneDepth": 13,
+          "searchLength": 13,
+          "before": 21,
+          "after": 19
+        },
+        {
+          "stage": "quick",
+          "limits": {
+            "rightDepth": 8,
+            "maxHits": 350000
+          },
+          "counters": {
+            "examined": 570234,
+            "joins": 326088,
+            "improvements": 2
+          },
+          "before": 19,
+          "after": 17
+        },
+        {
+          "stage": "continuation",
+          "probes": 160000,
+          "target": 14,
+          "work": 2400000,
+          "workUsed": 1622753,
+          "actualProbes": 160000,
+          "wasFinished": false,
+          "finished": false,
+          "remainingWork": 777247,
+          "phaseOneDepth": 13,
+          "searchLength": 13,
+          "before": 19,
+          "after": 19
+        },
+        {
+          "stage": "likelihood",
+          "limits": {
+            "candidates": 4,
+            "probes": 900,
+            "shortCandidates": 4,
+            "joint": false
+          },
+          "before": 17,
+          "after": 17
+        }
+      ],
+      "endpointCounterfactual": {
+        "ranks": [
+          14
+        ],
+        "at7000": 17,
+        "at90000": 16
+      },
+      "shorterWindows": []
+    }
+  ]
+}
