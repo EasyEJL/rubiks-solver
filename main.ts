@@ -9,6 +9,8 @@ import probes from './research2/permutation-probes.cjs';
 import canonical from './research2/ru-fast-one.cjs';
 import likelihood from './research2/policy-final.cjs';
 import perimeter from './research2/perimeter-join.cjs';
+import patterns from './research2/policy-local.cjs';
+import anchors from './forensic-anchors.cjs';
 
 // The kit sets these directory overrides for local replays.
 const input = process.env.MAKEFUN_INPUT_DIR ?? '/input';
@@ -79,8 +81,9 @@ const ranked = cubes.filter(c => c.moves.length >= 17)
 // Several answers longer than the maximum scramble length identify an
 // unusually expensive draw. Limit it to the inexpensive prefix search.
 const crowded = ranked.filter(c => c.moves.length >= 19).length >= 3;
+const counts = ranked.length ? patterns.build('star,pair+', [13,14,15,16]) : null;
 if (ranked.length) {
-  const refine = likelihood.makeCandidateRefiner(table);
+  const refine = likelihood.makeCandidateRefiner(table,{likelihood:counts});
   for (const [index, c] of ranked.entries()) {
     c.moves = refine(c.facelets, c.moves, {
       candidates: !crowded && index < 2 ? 48 : 4, probes: !crowded && index < 2 ? 2800 : 900,
@@ -95,5 +98,11 @@ if (!crowded && remaining.length) {
   for (const c of remaining) {
     c.moves = shell.improve(c.facelets, c.moves, {radius: 8, maxPairs: 900000, maxTails: 8}).moves;
   }
+}
+if (!crowded && counts) {
+  const repair = anchors.create(table,counts);
+  const longest = cubes.filter(c => c.moves.length >= 17)
+    .sort((a,b) => b.moves.length-a.moves.length).slice(0,3);
+  for (const c of longest) c.moves=repair.improve(c.facelets,c.moves,{take:12,probes:-65000}).moves;
 }
 for (const c of cubes) writeFileSync(c.file, c.moves.join(' ') + '\n');

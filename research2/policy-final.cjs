@@ -27,7 +27,7 @@ function simplify(moves) {
 // Rank a cubie's remaining fourteen turns using the independent move counts
 // of two four-piece patterns and the three phase-one axes in each direction.
 function makeCandidateRefiner(tables, options = {}) {
-  const likelihood = buildPatterns('star,pair+', [13, 14, 15, 16]);
+  const likelihood = options.likelihood || buildPatterns('star,pair+', [13, 14, 15, 16]);
   const joint = require('./policy-mixed.cjs').build(tables, null, {mode:'joint',width:4,beam:250,shortlist:150,take:90,probes:3500,nodes:0,local:likelihood,pw:0,bw:1,lw:3,gate:17,filter:14});
   const axis = new CubieCube(), back = new CubieCube();
   const path = Array.from({length: 4}, () => new CubieCube());
@@ -86,5 +86,5 @@ function makeCandidateRefiner(tables, options = {}) {
     return best;
   };
 }
-module.exports = {makeCandidateRefiner};
+module.exports = {makeCandidateRefiner, simplify};
 
