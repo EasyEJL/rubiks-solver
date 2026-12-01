@@ -6,6 +6,7 @@ import joins from './join-seven.cjs';
 import short from './coset-join.cjs';
 import extended from './extend-coset.cjs';
 import probes from './research2/permutation-probes.cjs';
+import canonical from './research2/ru-fast-one.cjs';
 import likelihood from './research2/policy-final.cjs';
 import perimeter from './research2/perimeter-join.cjs';
 
@@ -25,7 +26,7 @@ const cubes = readdirSync(input)
   });
 
 const table = database.initialize(9);
-solver.initialize(table);
+solver.initialize(table, canonical.prepare);
 probes.install(2);
 for (const c of cubes) {
   c.moves = solver.improve(c.session, 140000, 14, 2900000);
