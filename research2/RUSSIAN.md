@@ -6,6 +6,8 @@ The CayleyPy authors report over 98% optimality for their 3×3×3 quarter-turn e
 
 ## Paired results
 
+A separate direct HTTP request to Yandex returned its Russian verification page. The Russian primary references above came from the general search index.
+
 Each row starts with the submitted solver's answers on independent `research-hour-v2` cubes. Timings average local Node search time across all rows, including skipped cubes, and exclude initialization. The 90-cube refinements attempted only incumbents of at least 18 moves. Independent sticker replay checked every output.
 
 | Experiment | Cubes | Additional mean score | Search time per cube |
