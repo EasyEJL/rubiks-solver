@@ -90,6 +90,8 @@ function sandbox(code,script,mounts) {
       throw Error('Container failed: '+JSON.stringify(state));
     }
     return ms;
+  } catch(error) {
+    throw Error((script==='main.ts'?'solver':'scorer')+' sandbox failed: '+error.message);
   } finally { run('docker',['rm','--force',id]); }
 }
 
