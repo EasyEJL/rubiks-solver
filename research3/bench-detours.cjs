@@ -5,7 +5,7 @@ const {checkSolution} = require('../dev/bench.cjs');
 const reports = require('../benchmarks/20261130.json');
 const {makeDetourBank} = require('./phase-detours.cjs');
 const {makeJoin} = require('../coset-join.cjs');
-const {makeCornerGate} = require('../corner-gate.cjs');
+const {makeCornerGate} = require('../research2/corner-fast.cjs');
 const {makeSymmetricBank} = require('../coset-bank.cjs');
 const opt = process.argv[2] === 'release' ? {release:true} : JSON.parse(process.argv[2] ?? '{}');
 const stages = process.argv[3], output = process.argv[4];
