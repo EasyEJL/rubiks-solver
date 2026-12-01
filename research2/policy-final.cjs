@@ -27,6 +27,7 @@ function simplify(moves) {
 // Rank a cubie's remaining fourteen turns using the independent move counts
 // of two four-piece patterns and the three phase-one axes in each direction.
 function makeCandidateRefiner(tables, options = {}) {
+  const observer = options.observer;
   const likelihood = buildPatterns('star,pair+', [13, 14, 15, 16]);
   const joint = require('./policy-mixed.cjs').build(tables, null, {mode:'joint',width:4,beam:250,shortlist:150,take:90,probes:3500,nodes:0,local:likelihood,pw:0,bw:1,lw:3,gate:17,filter:14});
   const axis = new CubieCube(), back = new CubieCube();
@@ -69,7 +70,9 @@ function makeCandidateRefiner(tables, options = {}) {
       }
       generate(0, 6, 0);
       ranked.sort((a,b) => b.value - a.value || a.code - b.code);
-      for (const {code} of ranked.slice(0, take)) {
+      budget.recordPrefixes?.(rev, ranked);
+      const selected = observer?.select?.(rev, ranked, take, probes) ?? ranked.slice(0, take);
+      for (const {code} of selected) {
         const prefix = [code / 324 | 0, (code / 18 | 0) % 18, code % 18];
         for (let i = 0; i < 3; i++) move(i, prefix[i]);
         const session = solver.start(path[3].toFaceCube(), {maxPreMoves: 4});
@@ -77,6 +80,7 @@ function makeCandidateRefiner(tables, options = {}) {
         solver.improve(session, probes, 11, probes * 22);
         let word = simplify(prefix.concat(session.moves.map(m => names.indexOf(m))));
         if (rev) word = word.reverse().map(inverse);
+        observer?.probe?.(rev, code, word, session, best.length, probes);
         if (word.length >= best.length) continue;
         const candidate = word.map(m => names[m]);
         if (solves(cube, candidate)) best = candidate;
@@ -86,5 +90,5 @@ function makeCandidateRefiner(tables, options = {}) {
     return best;
   };
 }
-module.exports = {makeCandidateRefiner};
+module.exports = {makeCandidateRefiner, simplify};
 

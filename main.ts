@@ -9,6 +9,7 @@ import probes from './research2/permutation-probes.cjs';
 import canonical from './research2/ru-fast-one.cjs';
 import likelihood from './research2/policy-final.cjs';
 import perimeter from './research2/perimeter-join.cjs';
+import rankedExact from './forensics/ranked-exact.cjs';
 
 // The kit sets these directory overrides for local replays.
 const input = process.env.MAKEFUN_INPUT_DIR ?? '/input';
@@ -84,7 +85,8 @@ if (ranked.length) {
   for (const [index, c] of ranked.entries()) {
     c.moves = refine(c.facelets, c.moves, {
       candidates: !crowded && index < 2 ? 48 : 4, probes: !crowded && index < 2 ? 2800 : 900,
-      shortCandidates: 4, joint: !crowded && index === 0
+      shortCandidates: 4, joint: !crowded && index === 0,
+      recordPrefixes: (side, ranking) => rankedExact.record(c, side, ranking)
     });
   }
 }
@@ -96,4 +98,5 @@ if (!crowded && remaining.length) {
     c.moves = shell.improve(c.facelets, c.moves, {radius: 8, maxPairs: 900000, maxTails: 8}).moves;
   }
 }
+rankedExact.improveSet(cubes);
 for (const c of cubes) writeFileSync(c.file, c.moves.join(' ') + '\n');
